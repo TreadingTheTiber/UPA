@@ -8,13 +8,15 @@
 
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
 
-- *Last Edit: April 2, 2025.*
+- *Last Edit: December 4, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.1*
 
 - *Selection pages: 127–147*
 
-*Editorial note: this text — including the col. 142 passage ("solum habetur ex humana prudentia... cui potest subesse falsum speculative") quoted by the later citation tradition — must be read with Báñez's own public clarification of 1602 (see the 1602 Báñez entry in this repository): at Valladolid, 2 July 1602, he explained that the col. 142 passage was a tentative solution to a conditional hypothesis (an unbaptized pope), expressly flagged as needing explanation and not his resolution; that his resolution is col. 143 § nihilominus (after the Church's acceptance, denial is punishable as heresy); that infused faith produces the assent "Clemens VIII est summus Pontifex" per se secundo; and that no falsehood, practical or speculative, can underlie what is de fide per se secundo.*
+*Classification (v1.1): **1/2** — the 1584 text supplies both schools. Fact-side: the whole Church's acceptance heals a null election (Martin V, col. 141). Effect-side: that this man is pope is known "ex humana prudentia... aut etiam ex infusa prudentia, cui potest subesse falsum speculative" (col. 142); faith inclines immediately to the Roman Church "sive iste homo singularis sit vere pontifex Romanus sive non" (col. 143); an unbaptized pope is excluded only morally, "neque iudicandus est moralis casus" (col. 143), whereas undiligent definition is "impossibile... non est admittendum" (col. 145); a putative pope's false definition "non recipietur ab Ecclesia, sed revelabitur" (col. 141). Báñez's 1602 reading of this passage (de fide per se secundo) is entered as 1b-i (see the 1602 Báñez entry). For the reading of the 1584 text as admitting the absolute possibility of error, see C. Pozo, S.J., *La teoría del progreso dogmático en los teólogos de la escuela de Salamanca, 1526–1644* (Madrid–Granada, 1959), 203–205.*
+
+*Text corrections (v1.1): cols. 142–146 collated against the page images of the linked copy; fourteen OCR readings corrected, notably "Neque iudicandus est moralis casus" (col. 143; formerly "Notissime disputandus..."), "interdum evidenter moraliter" (col. 143; formerly "credit &"), and "admittendum" (col. 145). Báñez's own 1602 quotation and Pozo (Douai 1615 ed., p. 63b) confirm the col. 143 reading.*
 
 
 ## Quaestio I, Art. X
@@ -41,8 +43,8 @@ In response to the first argument, **it should be noted that because of this the
   "editors": [],
   "publication_place": "Venetiis",
   "chicago_citation": "Báñez, Domingo. *Commentaria in Secundam Secundae Angelici Doctoris D. Thomae, Quibus, Quae ad Fidem, Spem, et Charitatem Spectant, Clarissime Explicantur*. Venetiis: Apud Bernardum Iuntam, 1587.",
-  "last_edit": "April 2, 2025",
-  "version": "1.0",
+  "last_edit": "December 4, 2026",
+  "version": "1.1",
   "selection_pages": "127–147",
   "OCR_by": "claude-3-7-sonnet-20250219",
   "translation_by": "claude-3-7-sonnet-20250219",
