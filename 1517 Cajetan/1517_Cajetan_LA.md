@@ -1,20 +1,26 @@
-# Commentaria in Summam Theologiae, IIᵃ-IIᵃᵉ q. 1 aa. 3 et 10 (*Commentary on the Summa Theologiae, II-II q. 1 aa. 3 and 10*)
+# Commentaria in Summam Theologiae, IIᵃ-IIᵃᵉ q. 1 aa. 3 et 10; Summula de peccatis, s.vv. Schisma et Absolutionis impedimenta (*Commentary on the Summa Theologiae, II-II q. 1 aa. 3 and 10; Little Summa of Sins, s.vv. Schism and Impediments to Absolution*)
 
-**by Thomas de Vio Cajetan, O.P. (1469–1534), commentary on the Secunda Secundae completed 1517**
+**by Thomas de Vio Cajetan, O.P. (1469–1534), commentary on the Secunda Secundae completed 1517; *Summula de peccatis* first printed 1525**
 
 [Online Location of Text Here](https://archive.org/details/operaomniaiussui08thom)
 
+[Online Location of the *Summula* text (Lyon, 1538)](https://archive.org/details/bub_gb_cmboFt7koysC) · [collated edition (Venice, 1571)](https://archive.org/details/bub_gb_iIrZyYw8Uu0C)
+
 - *Transcribed from the Leonine edition: Sancti Thomae Aquinatis Opera Omnia iussu impensaque Leonis XIII P.M. edita, Tomus VIII (Romae: Ex Typographia Polyglotta S.C. de Propaganda Fide, 1895), pp. 12–13 and 23–25.*
 
-- *OCR of the original text by AI (claude-fable-5), from page images.*
+- *The two Summula entries are transcribed from the page images of Reverendissimi D. Thomae de Vio Caietani, cardinalis sancti Sixti, perquam docta, resoluta ac compendiosa de peccatis Summula, nuper diligentissime recognita (Lugduni: Vaeneunt in vico Mercuriali, apud Vincentium de Portonariis, 1538), ff. 11v–12r and 216v–217v, and collated with Summula Caietani (Venetiis: Apud Franciscum, Gasparem Bindonum, & fratres, 1571), pp. 7–8 and 387–388. Abbreviations are expanded and the ampersand is given as et; spelling is as printed.*
 
-- *Last Edit: July 3, 2026.*
+- *OCR of the original text by AI (claude-fable-5), from page images. The Summula entries: transcription from the page images by AI (claude-opus-5-5).*
 
-- *Version: 1.0*
+- *Last Edit: December 5, 2026.*
 
-- *Selection pages: 12-13, 23-25 (Leonine pagination)*
+- *Version: 1.1*
+
+- *Selection pages: 12-13, 23-25 (Leonine pagination); Summula: ff. 11v-12r, 216v-217v (Lyon, 1538)*
 
 *Note: the sentence "non est de fide quod hic homo sit papa," attributed to this locus by the citation tradition from Suárez onward ("Caietanus 2.2. q. 1. art. 3. ad 4."), does not occur in the text. The Leonine text of both commentaries is given here in full so the reader may judge what Cajetan does and does not say.*
+
+*Version 1.1 adds two entries of the Summula de peccatis (s.vv. Schisma and Absolutionis impedimenta), transcribed from the Lyon 1538 edition and collated with the Venice 1571 edition; see the note in the English file.*
 
 ## In II-II q. 1 a. 3 — Commentaria Cardinalis Caietani (pp. 12–13)
 
@@ -59,3 +65,27 @@ V. Et quoniam constat quod determinatio constitutiva habens vim coactivam respec
 Et licet, ut in primo proponitur dubio, Papa ut singularis persona possit errare in fide; ut Papa tamen, iudicando et definiendo quid tenendum ab Ecclesia sit de fide, errare non potest. Quod ex eo convincitur quia omnes fatemur quod tota Ecclesia errare non potest, propter verbum Christi, Matth. ult., *Ecce ego vobiscum sum omnibus diebus usque ad consummationem saeculi*: et Papa determinante iudicialiter et definitive aliquid esse haereticum et ab Ecclesia pro haeresi habendum, constat quod omnes tenemur acceptare, et haereticus censeretur quicumque de cetero teneret oppositum pertinaciter: tota igitur Ecclesia errare posset sequens determinationem Papae, si Papa in tali definitione posset errare. Credendum est igitur quod promissionem Ecclesiae factam a Christo, scilicet, *Spiritus Sanctus docebit vos omnem veritatem*, Ioan. XIV, ipse, cui non est difficilius per unum quam per multitudinem adimplere, per unum caput totius Ecclesiae adimpleat, ut *lex divinitatis* servetur, quae inferiora per media et media per summa gubernat *[marg.: Dionys. Eccl. Hier., cap. V; Cael. Hier., cap. VII.]*. Et qua ratione dedit Ecclesiae principatum monarchicum supra totius Ecclesiae vires, eadem ratione monarchae illi potestatem definiendi quae opportuna sunt dedit absque defectu: Deum enim minus quam naturam deficere decet in necessariis.
 
 Ad id vero quod in primo dubio affertur, quod *par in parem non habet imperium*, etc.: — dicendum est quod Papa dupliciter definit: scilicet vel ex sola auctoritate papatus, et de his procedit argumentum, et regula quod *par in parem non habet imperium*; vel ex auctoritate papatus ut substat divinae assistentiae dirigenti in hoc certe et indubie. Et in his Papa ligat seipsum et successores, et definit irrevocabiliter: eo quod *sine poenitentia sunt dona Dei*, ut dicitur *ad Rom.* XI. Et ratio est quia in his Papa excedit seipsum: sicut David, in excedendo seipsum, se et omnes vere iudicavit mendaces, dicens: *Ego dixi in excessu meo: Omnis homo mendax.* Talia autem sunt ea quae sunt fidei: quod scilicet Papa non ex sola papatus auctoritate, sed ex papatu ut substat divinae assistentiae ad Ecclesiae fidem veram docendam, definit iudicialiter in materia fidei, excedens seipsum; et propterea determinat non respectu horum, sed simpliciter et irrevocabiliter, ac ligat se et alios.
+
+
+## Summula de peccatis, s.v. *Schisma* (Lugduni 1538, ff. 216v–217v; Venetiis 1571, pp. 387–388)
+
+*Textus: Lugduni 1538. Correcta: "inccurritur" (1538) → incurritur; "perspicacitet" (1538) → perspicaciter. Variae lectiones Venetiis 1571: titulus "Schismaticis crimen dupliciter incurritur"; "sed ipse velit habere" (om. se); "ita et non solum" pro "ita quòd non solum"; "tenere ageret" pro "temerè ageret".*
+
+Schisma, hoc est separatio ab ecclesiæ vnitate ex intentione, peccatum est mortale: vtpote contra vnitatem catholicæ ecclesiæ. Incurritur autem schismatis crimen dupliciter. Primo, siquis ex intentione non se habeat vt pars vnius vniuersalis ecclesiæ: ita quod operationes suas, credere, sperare, ministrare sacramenta, dare eleemosynas, orare, ieiunare etc. nolit facere vt pars vnius sanctæ ecclesiæ, sed ipse se velit habere tanquam sit quoddam totum seorsum: ita quod non sit alterius, id est vniuersalis ecclesiæ pars. Sumus enim omnes membra vnius corporis Christi mystici quod vocatur ecclesia catholica. Et similiter iuxta hunc quoque modum incurritur schisma siquis non se habeat ex intentione ad Christi vicarium in terris Romanum pontificem indubitatum vt caput vice Christi istius corporis: quoniam hoc est subtrahere se ab vnitate corporis in ordine ad vnum caput.
+
+Et aduerte perspicaciter quod horum vtrunque dupliciter incurrere homo potest. Primo stando infra limites voluntatis præcisè: hoc est quia non vult recognoscere vnitatem ecclesiæ seu capitis, quamuis credat illam. et tunc est schismatis crimen purum. Altero modo extendendo malam hanc voluntatem ad actus fidei: ita quòd non solum vult vnitatem ecclesiæ scindere, aut vnum caput non recognoscere, sed etiam credit non esse vnam omnium fidelium christianorum ecclesiam: aut si credit vnam ecclesiam in seipsa, non tamen vnam etiam secundum vnum caput Christi in terris vicarium. Et sic est non schisma purum, sed admixtum hæresi contra illum articulum, Et vnam sanctam ecclesiam catholicam. Et siquidem vnitatem ecclesiæ non credit, manifesta est hæresis. Si verò vnitatem capitis hoc est papæ non credit, quàmuis in dubium forte reuocetur an sit hęreticus propterea quia non inueniri videtur à sacris concilijs damnata hæc hæresis, communis tamen doctrina hæreticum reputat.
+
+Alio autem modo incurritur schisma cum aliquis mauult voluntatem suam implere, seu opus aliquod efficere vel perficere, quam seruare vnitatem ecclesiasticam: vt contingit ijs qui vniuersales synodos contempto capite celebrant aut celebrare volunt, quasi ipsi sint ecclesia catholica. Tunc enim secundum effectum schisma incurrunt, sicut homicidium secundum effectum incurritur ab illo qui etsi non intendit occidere, intendit tamen potius suam implere voluntatem sagittando in loco non deserto quàm homicidij periculum vitare, dum enim vsurpant isti ecclesiæ nomen, ab vnitate veræ ecclesiæ catholicæ quæ secundum vnitatem capitis est, seipsos separant. Vtroque autem modo schismatis crimen cum suis pœnis incurritur, sicut homicidij crimen vtroque simili modo incurritur.
+
+Si autem tempore dubiorum pontificum incertitudo veri pontificis hominem dubium reddat de certo Christi vicario, teneatur primo quod certum est: scilicet vt quilibet se reputet et habeat vt vnius ecclesiæ catholicæ, et ad vnum ipsius caput in cœlo Christum, et dubios vicarios Christi habeat vt dubios, nulli vt certo et indubitato pontifici inhæreat: quoniam errandi periculo non se tenetur exponere: nec dubia tenetur habere pro certis: imo temerè ageret inhærendo dubio pontifici tanquam certo. Deinde consulat peritos viros simul ac bonos: à quibus si certum consilium tutè se habendi habere poterit, sequatur illud. si verò in ambiguo consilium manet, eligat tutiorem partem. Et hoc ideo summariè pertranseo: quia longo opus est tractatu de modo se habendi quò ad obedientiam tempore schismatis propter multitudinem dubiorum ex vario facto causante schisma emergentium: quem si deus concesserit, intendimus seorsum condere.
+
+Aduerte tamen perspicaciter quod schismatis peccatum tendit contra vnitatem siue ecclesiæ siue capitis formaliter, et non contra vnitatem cum ista vel illa persona determinatè. Et propterea si rationabiliter dubitatur has personas esse partes seu membra ecclesiæ, et similiter si rationabiliter dubitatur hanc personam esse caput ecclesiæ, et propterea non habetur hîc pro papa certo, aut non habetur totaliter pro papa ratione ad hoc ducente, non incurritur crimen schismatis, etiam si error interueniret: quia non interuenit schisma formaliter. Et ratio probabilis excusat vt schisma materialiter non redeat in naturam suæ formæ, hoc est in formale schisma in casu quo sic erraretur.
+
+
+## Summula de peccatis, s.v. *Absolutionis impedimenta* (Lugduni 1538, ff. 11v–12r; Venetiis 1571, pp. 7–8)
+
+*Textus: Lugduni 1538. Venetiis 1571 legit "ex l. Barbarius. ff. de offi. praet." Sequitur in textu sententia de Extravaganti Concilii Constantiensis, hic omissa.*
+
+Absolutionis impedimenta multa sunt. Et ideo aduertendum est posse illam impediri vel ex parte absoluentis, vel ex parte absoluendi. Impedit autem ex parte absoluentis ecclesiastica censura, non quæcunque, sed irritans iudicis sententiam: ita vt quandiu reliqua gesta per confessorem tenent, absolutio valeat. Et propterea licet excommunicatio aut suspensio si confessor sit excommunicatus aut suspensus, annullet absolutionem absolutè loquendo: quia tamen aliqui sunt casus in quibus gesta per confessorem sic innodatum tenent, ideo scito quod ex iure communi secundum communem sententiam (ex lege Barbarius. ff. de offi. prætoris) tenent gesta per huiusmodi iudicem vbi duo simul concurrunt: scilicet communis error facti, et titulus. verbi gratia, si sacerdos excommunicatus datus est ab episcopo in curatum, et communiter non habetur ille pro excommunicato propter hoc quia nescitur illum esse excommunicatum: gesta omnia per ipsum tenent. Concurrunt enim ibi ambo simul: scilicet titulus publici officij, quia institutus est ab episcopo: et communis error facti, quia nescitur ipsum esse excommunicatum.
+
+Et hinc habes quod absolutus à legitimo aliâs confessore habente impedimentum occultum, quod si sciretur impediret absolutionem, est verè absolutus et coram deo et coram ecclesia. [...]
