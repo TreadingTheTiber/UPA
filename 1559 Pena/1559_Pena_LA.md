@@ -4,7 +4,7 @@
 
 [Online Location of Text Here](https://archive.org/details/A333053/page/n155/mode/2up)
 
-- *Transcribed from the page images of the manuscript Sevilla, Biblioteca de la Universidad, A 333/053 ("Incipiunt commentaria in Secundam Secundae S. Thomae", 1559: Peña on II-II qq. 1–22, ff. 1–250, and Pedro de Sotomayor, ff. 251–444), digitised by the library on archive.org, ff. 48r and 74v–77r. This is a student's reportatio of the lectures, in a rapid hand with heavy abbreviation. Abbreviations are expanded silently, spelling is normalised, doubtful readings are marked [?], words not read [...], and words added for sense are in square brackets; struck words are omitted and interlinear corrections adopted silently. The two passages printed by C. Pozo, La teoría del progreso dogmático en los teólogos de la Escuela de Salamanca (Madrid, 1959), pp. 153–154, nn. 88–89, agree with this reading.*
+- *Transcribed from the page images of the manuscript Sevilla, Biblioteca de la Universidad, A 333/053 ("Incipiunt commentaria in Secundam Secundae S. Thomae", 1559: Peña on II-II qq. 1–22, ff. 1–250, and Pedro de Sotomayor, ff. 251–444), digitised by the library on archive.org, ff. 48r, 49v and 74v–77r. This is a student's reportatio of the lectures, in a rapid hand with heavy abbreviation. Abbreviations are expanded silently, spelling is normalised, doubtful readings are marked [?], words not read [...], and words added for sense are in square brackets; struck words are omitted and interlinear corrections adopted silently. The two passages printed by C. Pozo, La teoría del progreso dogmático en los teólogos de la Escuela de Salamanca (Madrid, 1959), pp. 153–154, nn. 88–89, agree with this reading.*
 
 - *Transcription of the manuscript by AI (claude-opus-5-5), from the page images; a provisional transcription was checked line by line against them.*
 
@@ -12,9 +12,9 @@
 
 - *Version: 1.0*
 
-- *Selection pages: ff. 48r, 74v–77r (Sevilla BUS A 333/053)*
+- *Selection pages: ff. 48r, 49v, 74v–77r (Sevilla BUS A 333/053)*
 
-*Note: Peña on II-II q. 1 a. 10, from the student's copy in Sevilla BUS A 333/053: the objection on councils (f. 48r) and the objections and answers on the pope (ff. 74v–77r). See the notes in the English file.*
+*Note: Peña on II-II q. 1 a. 10, from the student's copy in Sevilla BUS A 333/053: the objection on councils (f. 48r), the objections and answers on the pope (ff. 74v–77r), and the opinions on the council and the pope (f. 49v). See the notes in the English file.*
 
 ## I. De concilio legitime congregato (f. 48r)
 
@@ -47,3 +47,7 @@ Respondeo quod portae inferi non praevalebunt adversus ecclesiam; hoc autem argu
 Ad argumentum. Ergo [?] demus gratis haereticis quod nullus esset verus cardinalis quando electus est Martinus 5. At vero hic [?] erat congregatum concilium Constantiense generale concilium, et depositis illis dubiis pontificibus tota ecclesia convenerat in unum, Hispania, Italia, Gallia, et tota ecclesia erat tunc uniformis. Hic ergo ex communi sententia totius ecclesiae illi qui tunc [f. 77r] erant cardinales ex communi sententia totius ecclesiae elegerunt Martinum 5. Unde elegerunt non dubium papam. Et certe multo minus dubius papa fuit Martinus quam quicumque alii; et ista solutio enervat totam difficultatem argumenti.
 
 2o respondeo quod quando est communis error facti et titulus, tunc acta per illum iudicem sunt valida; ut si in electione est aliquis cardinalis qui re vera non est, sed est communis error facti et titulus, ille habet suffragium in electione papae. Itaque in illis cardinalibus qui elegerunt Martinum 5 fuit communis error facti et titulus; unde electio fuit valida. Ex his sumitur conclusio pro certitudine quam habemus [de] papa: quia quando eligitur capax papatus, qui est homo, tunc postquam est electus a cardinalibus, licet in electione esset error, quia tamen tota ecclesia consentit et vult illum esse papam, iam re vera est papa. Sicut etiam reges aliquando habent [regnum] per tyrannidem, sed postea consentit regnum, et sic est verus rex. Denique fuit error Ioannis [?] Wiclef quod post Urbanum 6 nullus est recipiendus tamquam papa, sed vivendum est legibus propriis more Graecorum.
+
+## III. De concilio et papa: sententiae (f. 49v)
+
+[f. 49v] [...] In hac quaestione sunt apud catholicos varii modi dicendi, et ista difficultas pendet ex alia tacta in argumento 4o, utrum scilicet concilium sit supra papam an e contrario [?]. Et haec rursus pendet ex alia, scilicet cui immediate Christus dederit claves et regimen iurisdictionis. Dicunt enim quidam quod Christus immediate contulit claves omnibus Apostolis, et sic etiam episcopis eorum successoribus omnibus. Unde fit quod suprema potestas data a Christo sit in concilio congregato ex omnibus episcopis, et per consequens papa tamquam vexillifer manet subiectus concilio, sicut provincialis in capitulo, licet sit supremus praelatus in religione, manet subiectus definitoribus capituli. Istam sententiam tenent communiter Parisienses. Ita Gerson de potestate papae, et iste Gerson interfuit concilio Constantiensi. Habet etiam Ocham, Almain et Adrianus, et hoc tenet in q. ultima de sacramento confirmationis [?]. Et tenent etiam isti quod papa potest errare in definiendis rebus fidei. Opposita tamen sententia est certa et catholica. Ut ergo separemus certissima a minus certis: Dico primo: firma fide tenendum est quod papa est supremum caput in ecclesia Christi, et oppositum est haereticum; et etiam de fide est quod papa est vicarius Christi. [...]
