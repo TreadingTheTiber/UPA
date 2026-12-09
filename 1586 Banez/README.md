@@ -8,15 +8,17 @@
 
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
 
-- *Last Edit: December 4, 2026.*
+- *Last Edit: December 9, 2026.*
 
-- *Version: 1.1*
+- *Version: 1.2*
 
 - *Selection pages: 127–147*
 
 *Classification (v1.1): **1/2** — the 1584 text supplies both schools. Fact-side: the whole Church's acceptance heals a null election (Martin V, col. 141). Effect-side: that this man is pope is known "ex humana prudentia... aut etiam ex infusa prudentia, cui potest subesse falsum speculative" (col. 142); faith inclines immediately to the Roman Church "sive iste homo singularis sit vere pontifex Romanus sive non" (col. 143); an unbaptized pope is excluded only morally, "neque iudicandus est moralis casus" (col. 143), whereas undiligent definition is "impossibile... non est admittendum" (col. 145); a putative pope's false definition "non recipietur ab Ecclesia, sed revelabitur" (col. 141). Báñez's 1602 reading of this passage (de fide per se secundo) is entered as 1b-i (see the 1602 Báñez entry). For the reading of the 1584 text as admitting the absolute possibility of error, see C. Pozo, S.J., *La teoría del progreso dogmático en los teólogos de la escuela de Salamanca, 1526–1644* (Madrid–Granada, 1959), 203–205.*
 
 *Text corrections (v1.1): cols. 142–146 collated against the page images of the linked copy; fourteen OCR readings corrected, notably "Neque iudicandus est moralis casus" (col. 143; formerly "Notissime disputandus..."), "interdum evidenter moraliter" (col. 143; formerly "credit &"), and "admittendum" (col. 145). Báñez's own 1602 quotation and Pozo (Douai 1615 ed., p. 63b) confirm the col. 143 reading.*
+
+*Note on School 3a (v1.2): of the authors in this collection, Báñez 1584 comes closest to the shape of School 3a, closer than Peña, from whom his disjunction comes (see the [1559 Peña](https://github.com/TreadingTheTiber/UPA/tree/main/1559%20Pena) entry). Four features line up. (a) The fact is fallible: "etiam post summi pontificis & concilii definitionem solum habetur ex humana prudentia & evidenti inquisitione aut etiam ex infusa prudentia, cui potest subesse falsum speculative, quod hic est summus pontifex" (col. 142); Pozo reads him as admitting "la posibilidad absoluta de error en esta materia" (p. 204). (b) The whole Church's acceptance is how a definition is known to be of faith: "Sufficiet enim nobis, quod a tota Ecclesia acceptetur tanquam certa secundum fidem" (col. 142), so that, in Pozo's summary, "el criterio decisivo, para saber que una verdad definida es de fe, es la aceptación de la Iglesia" (p. 203). (c) A putative pope's false definition "non recipietur ab Ecclesia, sed revelabitur" (col. 141). (d) He grants Córdoba's conditional: "haec conditionalis vera est, si Papa non adhibuerit sufficientem diligentiam ad definiendas res fidei, errare poterit" (col. 145). He is nonetheless not School 3 on the conditions in the root README. The antecedent of (d) "est impossibile supposita Evangelica doctrina, & ideo non est admittendum", since the privilege is that Peter's successors "nullo modo possent negligentes esse in adhibenda necessaria diligentia"; (c) is one outcome of three, for a man who is not pope; and an unbaptized pope is not even a "moralis casus" (col. 143). So an erroneous definition never arises as a real case. In (b) the acceptance certifies, for us, a definition already true, without our first certifying the definer's title; it does not sort true from false. And his third answer on Martin V is School 1 in its causal form: "quia postmodum a tota Ecclesia acceptatus est ut pastor universalis, fuisset revera summus pontifex" (col. 141). Read with (a) and (b), Báñez gives 3a's answer to whether the whole Church could accept a non-pope, but never its answer to whether an erroneous definition could arrive in public; and even 3a would seal what the whole Church receives.*
 
 
 ## Quaestio I, Art. X
@@ -43,8 +45,8 @@ In response to the first argument, **it should be noted that because of this the
   "editors": [],
   "publication_place": "Venetiis",
   "chicago_citation": "Báñez, Domingo. *Commentaria in Secundam Secundae Angelici Doctoris D. Thomae, Quibus, Quae ad Fidem, Spem, et Charitatem Spectant, Clarissime Explicantur*. Venetiis: Apud Bernardum Iuntam, 1587.",
-  "last_edit": "December 4, 2026",
-  "version": "1.1",
+  "last_edit": "December 9, 2026",
+  "version": "1.2",
   "selection_pages": "127–147",
   "OCR_by": "claude-3-7-sonnet-20250219",
   "translation_by": "claude-3-7-sonnet-20250219",
