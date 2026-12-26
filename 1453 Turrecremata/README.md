@@ -8,13 +8,134 @@
 
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*  
 
-- *Last Edit: March 20, 2025.*  
+- *Last Edit: December 26, 2026.*  
 
-- *Version: 1.0*  
+- *Version: 1.1*  
 
 - *Selection pages: 381-383*
 
-- *Classification note (2026-08-28): reclassified* ***1b-i → 1b-iv***. *Torquemada does not hold the bare singular ("Thomas de Sarzana est papa") by mediate divine faith — his cap. IX places it in an eighth category "not absolutely Catholic," merely* ***savoring*** *of Catholic truth (*veritas catholicam sapiens*), which* ***becomes*** *Catholic truth when composed with the rationally undeniable fact of canonical election and reception: "Master Thomas of Sarzana, duly and canonically elected,* ***and received as pope by the universal Church***, *is the true pope — this proposition is Catholic* ***by determination of the universal Church***" (In nomine Domini; Constance's Inter cunctas, which he cites as placing the named pope pro tempore "among the things to be believed by every faithful person"). The fact-guarantee itself is affirmed through his sixth genus's axiom — approved doctrine is catholic "in that part which has been received by the universal Church; otherwise, the universal Church would seem to have erred in approving and accepting their doctrine as true," which cannot be said — and through his canonization argument (if such judgments could err, "there was error in the choice of the four Gospels"). His schema is pre-Tridentine: "Catholic truth" is wider than "formally revealed" (genera 4–6 are catholic by the Church's determination and reception), which is why Suárez, asking the post-Tridentine question, could file him among those who "deny it can be held immediately by divine faith" — a label answering a question the schema predates. His eighth category was transmitted nearly verbatim, with the reigning pope's name updated from Nicholas V to Julius III, by Arnaldo Albertini, De agnoscendis assertionibus (see that entry) — and note the worked example: Nicholas V (Thomas de Sarzana) is the pope in whom the Basel schism's divided obedience had just dissolved (Felix V's submission, 1449), so the "ab universali ecclesia susceptus" clause was written in the fresh memory of a reception completing itself.*  
+- *Classification: **W**, with a note (formerly 1b-iv). See the note below.*
+
+## Note on the classification: W, with a note
+
+*Corrected December 2026; formerly 1b-iv.*
+
+Torquemada is a witness to this doctrine, not a member of School 1, 2 or 3. He supplies the categories in which later writers argue the question, and he meets the hard case itself: a man whom all Catholics hold to be pope, but who is not. He never says what Christ guarantees in that case. He does not say that the acceptance proves the man pope (School 1), that the man's teaching is safe (School 2), or that the Church will reject his error (School 3).
+
+The letters in brackets refer to the passages printed below.
+
+### Why not 1b-iv
+
+The eighth genus makes a Catholic truth of the sentence "Master Thomas of Sarzana, duly and canonically elected, and received as pope by the universal Church, is the true pope" **[A]**. But the added truth "which cannot be denied" is the *election*: "namely that he was duly and canonically elected, as for instance by the entire college of cardinal lords or by two-thirds of them." The reception stands in the sentence. It is never said to prove the election, or to supply for one that was void.
+
+Elsewhere he denies that acceptance settles the matter. He takes it as established that "at one time a woman was thought by all Catholics to be pope," and concludes that a heretic too might "be held as pope though he is not true pope" **[B]**. School 1 says that this cannot happen.
+
+The former note also leaned on two texts that do not support it. The words about "error in the choice of the four Gospels" (II.112, fol. 258r) defend papal definitions, not the acceptance of a pope. The sixth genus concerns the *doctrine* of approved Doctors, not a man's title.
+
+### Why not School 2
+
+He says that while a secretly heretical pope was tolerated, his acts "would be reckoned valid" (*valida reputarentur*, IV.II.20, fol. 394r). That is a partial likeness to School 2. But in the same place he uses a gloss that calls such a man's excommunications null, and he holds that a heretic pope's judgment on faith has no "authority or weight" **[C]**. He states no divine guarantee over what such a man teaches. T. M. Izbicki concludes more broadly that in Torquemada the office "might be divinely guided, but there was no certainty that this gift could be translated into unerring decisions" ("Infallibility and the Erring Pope," in *Law, Church, and Society*, 1977, p. 105). Torquemada himself does say that for a true pope, judging on matters of faith, error "is not possible" (II.112, reply 6, fol. 259v).
+
+### Why not School 3
+
+This is the closest rival, and it needs the most explanation. The root README sets three conditions, each to be met in the author's own voice.
+
+| Condition | Torquemada |
+|---|---|
+| 1. The acceptance does not certify the fact | **Met** [B] |
+| 2. An accepted occupant can really issue an erroneous definition | **Partly met.** He considers a pope who has become a heretic and defines his heresy, but he does not say that this man is still accepted by all [C] |
+| 3. For that case, Christ's promise assures the Church's *response* | **Not met** |
+
+**The third condition decides the question.** Four things tell against it.
+
+1. **His safeguard is the title, not the reception.** In School 3 a false definition comes from the chair and the Church's contradiction stops it. In Torquemada it never comes from the chair at all. The heretic has already fallen, so his judgment "would not be a judgment of the apostolic see" **[C]**. It is void before anyone receives or rejects it, and the Church's response adds nothing to its nullity.
+
+2. **He was offered a safeguard of this kind and gave a different answer.** He reports that "some" hold that God would stop a heretic pope from defining heresy, among other ways "by the resistance of other faithful." He then says, "But to us it seems one should say otherwise," and gives the answer just described **[C]**. The "some" are Guido Terreni, as Izbicki shows by printing the two passages (p. 110, notes 48 and 55). On this point, he says, Torquemada is "visibly parting company with Terreni" (p. 104).
+
+3. **He says what Christ's promise covers, and this is not in it.** To the universal Church it means that the faith will always remain "in some, many or few." To the Apostolic See and a plenary council it means that God will not permit them to err in judgment **[D]**. The first is a promise that the faith survives. It is not a promise that the Church will detect and reject a false pope's error, whether generally and at once (3a, Córdoba) or through whichever part discerns it (3b, Ockham).
+
+4. **Where he does speak of reception, it is as a duty or a sign.** Brian Tierney has shown that reception matters a good deal to him ("Only the Truth Has Authority," 1977, pp. 69–96), and these texts are the best evidence for a School 3 reading:
+   - *A papal law against the faith "is not to be received"* (D.4 c.3) **[E]**. This says what the Church ought to do. The reason lies in "the bad quality of the law itself," not in the subjects' refusal; and if subjects refuse a *reasonable* law, he says with Huguccio and the Archdeacon, the pope can compel them, "otherwise his power would be illusory."
+   - *If two general councils conflicted on faith, the later should be presumed wrong,* since the older "would already have been approved by the acceptance of the whole Church" (D.50 c.28) **[F]**. Here acceptance is a sign of sound doctrine. The case concerns councils, and he thinks it more credible that the conflict is not real.
+
+   Tierney finds in him "a serene assurance" that "the truth always would come to be accepted by the church as a whole" (p. 89). That is Tierney's judgment of the whole, and it may be right. But he quotes no text in which Torquemada states it as a promise about a false pope, and he does not discuss a false pope whom all accept.
+
+**He is not Ockham's ally on the point that defines 3b.** He follows Ockham closely, often word for word, on how a pope falls through heresy (IV.II.16 and 20). But Ockham's principle that what is promised to the whole Church must not be attributed to any part appears in Torquemada as an *objection*, and he answers it: the Roman Church too has the promise (II.111, fourth objection; II.112, replies 4–5, fol. 259v). He names Ockham as the source of a like objection at III.59 and rejects that also (III.60, reply 1). Tierney draws the same line: Ockham used the canonists' arguments "to defend his assertion that the whole institutional church of his own day had fallen into heresy," an attitude "entirely untypical of Johannes de Turrecremata" (p. 89).
+
+**What can fairly be said for School 3.** The strongest text is his fourth reply in IV.II.20 **[H]**. If the pope were secretly a heretic, God "would provide for his Church by revealing to her the pope's faithlessness," or by preserving some bishops in another way. That is a promise about the Church's side of the matter. But he reports it as the view of "certain men of another opinion" (the wording is largely Ockham's); it is one of two alternatives; and it concerns invalid acts of jurisdiction, not false teaching. When he speaks for himself, he adopts Aquinas's more general answer.
+
+There is also an argument from his premises. Three of his statements, taken together, come near it: a non-pope may be held as pope by all [B]; his definition would carry no authority [C]; and the faith will survive in some, many or few [D]. A reader who classes authors by what their premises jointly entail could place him beside 3b. This repository classes them by what they say in their own voice, and Torquemada does not draw that conclusion.
+
+### What he does witness to
+
+- **The categories.** The eighth genus [A] passed almost unchanged to Arnaldo Albertini (see the 1555 entry), and its question, whether *this man is pope* belongs to faith, is the one the later schools dispute.
+- **The standing of a pope long held as undoubted.** At Florence in 1439 he argued that a man "canonically elected, and for many years held and revered as undoubted by the universal Church" cannot be bound to submit to a council that would depose him to end a schism **[G]**. This is his nearest approach to peaceful acceptance. Here acceptance has a real legal effect: it makes a pope "undoubted," and an undoubted pope is not open to judgment **[I]**. But election still comes first, the pope is assumed to be true, the case where he is known to have fallen is left open, and no divine guarantee is stated.
+- **Adherence as the mark of communion.** In 1440 he answered the assembly at Basel, which had called Eugenius IV a heretic and deposed him. He argues that Eugenius never left the faith of his fellow bishops, and that the men of Basel are the ones estranged from the body which "venerates our most holy lord as father of all Catholics and undoubted vicar of Christ" **[J]**. He argues the merits as well, and does not say that this adherence alone proves the title.
+- **Providence.** After the example of the woman he says that, "divine providence protecting his Church," the whole hierarchy was not thrown into confusion **[B]**. He adopts Aquinas's pious belief that God would not let such a defect "lie hidden in such a way that danger could threaten the Church" (IV.II.20, fol. 394r–v). Aquinas was speaking of an unbaptized man made bishop, and neither text applies the principle to doctrine.
+
+### Passages on which the classification rests
+
+*Summa de Ecclesia* is cited by folio of the Venice 1561 edition ([scan](https://archive.org/details/ARes19410)), and the *Decretum* commentary by page of the Venice 1578 edition ([scan of vol. 1](https://archive.org/details/ARes65201)). Abbreviations are expanded and punctuation is modernized. All were read on page images of the prints except [G]. By his own dedication and Binder's dates, [E] was written before the *Summa* and [F] after it.
+
+**[A]** *Summa* IV.II.9, fol. 383r: the eighth genus, printed in full below.
+
+**[B]** *Summa* IV.II.20, [fol. 394v](https://archive.org/details/ARes19410/page/n897)
+
+> Cum ergo constet quod aliquando mulier a cunctis catholicis putabatur papa, et eadem ratione aliquis paganus vel iudaeus retinens in corde infidelitatis perfidiam posset putari Christianus et in papam assumi, non est incredibile quod aliquando haereticus habeatur pro papa licet verus papa non sit, eo quod iure divino sit papatu privatus. […] Et ideo si in casu superiori, divina providentia ecclesiam suam protegente, non est secuta totius ecclesiasticae hierarchiae confusio, multominus sequeretur in casu praefato si papa occulte esset haereticus.
+
+"Since, then, it is established that at one time a woman was thought by all Catholics to be pope, and by the same reasoning some pagan or Jew, keeping in his heart the faithlessness of unbelief, could be thought a Christian and raised to be pope, it is not incredible that at some time a heretic should be held as pope though he is not true pope, because by divine law he is deprived of the papacy. […] And so if in the former case, divine providence protecting his Church, confusion of the whole ecclesiastical hierarchy did not follow, much less would it follow in the present case, if the pope were secretly a heretic."
+
+**[C]** *Summa* II.112, reply 7, [fol. 260r](https://archive.org/details/ARes19410/page/n628)–[260v](https://archive.org/details/ARes19410/page/n629)
+
+> Quidam enim volunt dicere quod casus non est possibilis quo ad hoc quod papa possit diffinire haeresim. Dicunt enim quod in hoc casu Deus non permitteret eum diffinire haeresim aut aliquid contra fidem, sed prohiberet eum aut per mortem aut per aliorum fidelium resistentiam aut per aliorum instructionem aut per internam inspirationem aut per alios modos […]. Nobis autem aliter videtur dicendum: videlicet quod ratio illa non sit ad propositum nostrum, quia si Romanus pontifex efficitur haereticus, ipso facto quo cadit a fide Petri cadit a cathedra et sede Petri, et per consequens iudicium quod faceret talis haereticus non esset iudicium apostolicae sedis, immo nec iudicium alicuius auctoritatis est dicendum aut momenti.
+
+"For some wish to say that the case is not possible, as regards the pope's being able to define heresy. They say that in this case God would not permit him to define heresy or anything against the faith, but would prevent him, by death, or by the resistance of other faithful, or by others' instruction, or by inward inspiration, or in other ways […]. But to us it seems one should say otherwise: namely that this argument is not to our point, because if the Roman pontiff becomes a heretic, by the very fact by which he falls from the faith of Peter he falls from the chair and see of Peter; and consequently the judgment which such a heretic would make would not be a judgment of the apostolic see, nor indeed is it to be called a judgment of any authority or weight."
+
+*Repeating this later in his* Decretum *commentary, he writes "si Romanus pontifex incideret in haeresim* damnatam*," "if the Roman pontiff should fall into a* condemned *heresy" (C.24 q.1 c.14, [p. 271](https://archive.org/details/ARes65203/page/n274)).*
+
+**[D]** *Summa* III.60, reply 2, [fol. 347r](https://archive.org/details/ARes19410/page/n802)
+
+> universali quidem ecclesiae attribuitur quia fides nunquam deficiet de ecclesia: quoniam semper in aliquibus multis aut paucis fides semper permanebit usque ad finem […] sedi vero apostolicae [*print:* apostolico] aut plenario concilio attribuitur quo ad iudicium, ita quod dicimus quod ipse omnipotens Deus hos quibus fidei magisterium commisit non permittet in his quae fidei sunt errare.
+
+"To the universal Church it [not to err] is attributed because the faith will never fail from the Church: for always in some, many or few, the faith will remain to the end […]. But to the apostolic see or a plenary council it is attributed as regards judgment, so that we say that almighty God himself will not permit those to whom he committed the magisterium of faith to err in matters of faith."
+
+**[E]** *Super Decreto*, D.4 c.3, pp. [62](https://archive.org/details/ARes65201/page/n65)–[63](https://archive.org/details/ARes65201/page/n66)
+
+> Sed quid si subditi nollent acceptare rationabilem constitutionem? Respond[ent] Hug[uccio] et Archi[diaconus] quod constituens potest ad hoc eos compellere […] alias eius potestas esset delusoria […]. Si vero contingat quod lex posita a domino Papa, sive constitutio, non habeat qualitates praedictas sed contrarias, recipienda non est; ut puta, primo, si non sit honesta, utpote non conveniens religioni sive fidei Christianae: ut si constitueret aliquid aut reformare vellet quod manifeste contra fidem esset, iudicio et sententiae episcoporum magis standum esset […]. Quod enim contradicere possint huiusmodi subditi suo superiori, non est ex maioritate autoritatis, sed ex ipsa mala qualitate legis.
+
+"But what if the subjects would not accept a reasonable constitution? Huguccio and the Archdeacon answer that the one who makes it can compel them to this […] otherwise his power would be illusory […]. But if it should happen that a law or constitution laid down by the lord Pope has not the said qualities but contrary ones, it is not to be received; for example, first, if it is not honourable, as not agreeing with religion or the Christian faith: so that if he established something, or wished to reform something, which was manifestly against the faith, one ought rather to stand by the judgment and sentence of the bishops […]. For that such subjects can contradict their superior comes not from any greater authority, but from the bad quality of the law itself."
+
+**[F]** *Super Decreto*, D.50 c.28, [p. 417](https://archive.org/details/ARes65201/page/n420)
+
+> Aut ergo controversia vera non est, quod magis credendum est, aut aliquod illorum catholicum non esset, quod magis de posteriori praesumendum esset, cum antiquum iam totius ecclesiae acceptatione fuisset approbatum.
+
+"Either, then, the conflict is not a real one, which is the more credible, or one of the two [councils] would not be Catholic, which should rather be presumed of the later, since the older would already have been approved by the acceptance of the whole Church."
+
+**[G]** *Oratio synodalis de primatu* (Florence, 1439), Mansi 31B, cols. 1982–1983
+
+> Sed in casu quo unus canonice est electus et per universalem ecclesiam per multos annos indubitatus habitus et veneratus pro tali, et eo superstite alius per nonnullos introizatur, non videtur esse veritas catholicae fidei, immo falsitas, quod papa qui verus et indubitatus est obedire teneretur universali synodo, quae pro extirpatione schismate [*read* schismatis] vellet disponere de depositione eius. Plane si haec consuetudo introduceretur, innumera schismata nascerentur in ecclesia. […] In casu ergo quod universalis ecclesia pro schismate huiusmodi tollendo congregaretur, non utique deberet procedere ad deponendum verum et indubitatum habitum Romanum Pontificem et quem nullo iure constat a papatu cecidisse.
+
+"But in the case where one man has been canonically elected, and for many years has been held and revered as undoubted by the universal Church as such, and while he still lives another is enthroned by some, it does not seem to be a truth of the Catholic faith, but rather a falsehood, that a pope who is true and undoubted would be bound to obey a universal synod which, to root out the schism, wished to arrange for his deposition. Plainly, if this custom were introduced, countless schisms would arise in the Church. […] In the case, then, that the universal Church were gathered to remove a schism of this kind, it certainly ought not to proceed to depose a Roman Pontiff who is true and held as undoubted, and who is not established by any law to have fallen from the papacy."
+
+*Source of [G]: the transcription of Mansi in Sister Mary Edith, "Juan de Torquemada, Exponent of Infallibility in the Fifteenth Century" (Ph.D. thesis, University of Ottawa, 1950), Tract B, pp. 42–43. It has not yet been compared with Mansi or with E. Candal's critical edition, where it should be no. 73, pp. 60–61. Ulrich Horst paraphrases it from Candal in* Freiburger Zeitschrift für Philosophie und Theologie *19 (1972), p. 367.*
+
+**[H]** *Summa* IV.II.20, reply 4, [fol. 394r](https://archive.org/details/ARes19410/page/n896)
+
+> respondetur negando consequentiam secundum quosdam alterius opinionis. dicunt enim quod cum universalis ecclesia regatur a spiritu sancto nunquam deficiet in his quae necessaria sunt ad salutem, licet in aliis deficere posset. unde si papa esset occultus haereticus, et per consequens papatu privatus, […] Deus ecclesiae suae provideret revelando ei perfidiam papae, et quod non valuerunt quantum ad ea quae iurisdictionis sunt illa quae fecit, vel praeservando aliquos episcopos per alium modum sibi possibilem licet nobis ignotum.
+
+"It is answered by denying the consequence, according to certain men of another opinion. For they say that since the universal Church is ruled by the Holy Spirit, she will never fail in the things necessary to salvation, though she could fail in others. Hence if the pope were a hidden heretic, and consequently deprived of the papacy, […] God would provide for his Church by revealing to her the pope's faithlessness, and that the things he did were not valid as regards jurisdiction, or by preserving some bishops in another way possible to him though unknown to us."
+
+**[I]** *Super Decreto*, D.21 c.7, third question, replies 2 and 3, [p. 203](https://archive.org/details/ARes65201/page/n206)
+
+> assumptum est verum de papa vero et indubitato, non autem de dubitato; et in hoc casu, in quo dubitatur probabiliter utrum papa sit haereticus, universalis ecclesia habet authoritatem conveniendi, si Papa nollet congregare eam, et inquirendi de veritate […] in casu in quo dubitatur probabiliter, et apud notabiles personas, an iste qui se gerit pro Papa sit verus pastor
+
+"The assumption [that a council has no power over a pope] is true of a true and undoubted pope, but not of a doubted one; and in this case, in which it is doubted with probability whether the pope is a heretic, the universal Church has authority to assemble, if the pope will not convoke her, and to inquire into the truth […] in the case in which it is doubted with probability, and among notable persons, whether this man who acts as pope is the true shepherd."
+
+**[J]** *Responsio in blasphemam et sacrilegam invectivam* (delivered at Bourges, 1440, according to Sister Mary Edith; Mansi's margin has 1441), Mansi 31A, cols. 105–106
+
+> Ecce articuli fidei, in quibus insani et stulti Basilienses sanctissimum dominum nostrum haereticum dicunt. […] nusquam tamen ipse recedens a suorum coepiscoporum et sacerdotum Christi collegio, in fide et doctrina, quam sancti patres in apostolica sede tenuerunt et praedicaverunt, semper mansit, et manet […]. Sed ipsi Basilienses sunt, licet hoc aut pro coecitate non videant, aut non intelligere se fingant, qui a collegio sacerdotum Christi, collegio, qui sanctissimum dominum nostrum ut patrem omnium catholicorum et Christi indubitatum vicarium colunt, sunt alienati.
+
+"Behold the articles of faith on which the mad and foolish men of Basel call our most holy lord a heretic. […] Yet he has never withdrawn from the college of his fellow bishops and of Christ's priests, but has always remained, and remains, in the faith and doctrine which the holy fathers held and preached in the apostolic see […]. Rather it is the men of Basel themselves, though either from blindness they do not see it or they pretend not to understand, who are estranged from the college of Christ's priests, the college which venerates our most holy lord as father of all Catholics and undoubted vicar of Christ."
 
 ## Liber Quartus, Pars II, Capitulum IX On the Multiple Kinds or Degrees of Catholic Truths
 
@@ -42,8 +163,8 @@ An eighth category can be distinguished of those truths which, although not abso
   "editors": [],
   "publication_place": "n/a",
   "chicago_citation": "Torquemada, Juan de. *Summa De Ecclesia*. Chapter 9.",
-  "last_edit": "March 20, 2025",
-  "version": "1.0",
+  "last_edit": "December 26, 2026",
+  "version": "1.1",
   "selection_pages": "381-383",
   "OCR_by": "claude-3-7-sonnet-20250219",
   "translation_by": "claude-3-7-sonnet-20250219",
