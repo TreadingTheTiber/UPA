@@ -75,7 +75,7 @@ There is also an argument from his premises. Three of his statements, taken toge
 
 ### Passages on which the classification rests
 
-*Summa de Ecclesia* is cited by folio of the Venice 1561 edition ([scan](https://archive.org/details/ARes19410)), and the *Decretum* commentary by page of the Venice 1578 edition ([scan of vol. 1](https://archive.org/details/ARes65201)). Abbreviations are expanded and punctuation is modernized. All were read on page images of the prints except [G]. By his own dedication and Binder's dates, [E] was written before the *Summa* and [F] after it.
+*Summa de Ecclesia* is cited by folio of the Venice 1561 edition ([scan](https://archive.org/details/ARes19410)), and the *Decretum* commentary by page of the Venice 1578 edition ([scan of vol. 1](https://archive.org/details/ARes65201)). Abbreviations are expanded and punctuation is modernized. All were read on page images of the prints. By his own dedication and Binder's dates, [E] was written before the *Summa* and [F] after it.
 
 **[A]** *Summa* IV.II.9, fol. 383r: the eighth genus, printed in full below.
 
@@ -111,13 +111,13 @@ There is also an argument from his premises. Three of his statements, taken toge
 
 "Either, then, the conflict is not a real one, which is the more credible, or one of the two [councils] would not be Catholic, which should rather be presumed of the later, since the older would already have been approved by the acceptance of the whole Church."
 
-**[G]** *Oratio synodalis de primatu* (Florence, 1439), Mansi 31B, cols. 1982–1983
+**[G]** *Oratio synodalis de primatu* (Florence, 1439), Labbé–Cossart, *Sacrosancta Concilia*, vol. 13 (Paris, 1672), col. 1703
 
-> Sed in casu quo unus canonice est electus et per universalem ecclesiam per multos annos indubitatus habitus et veneratus pro tali, et eo superstite alius per nonnullos introizatur, non videtur esse veritas catholicae fidei, immo falsitas, quod papa qui verus et indubitatus est obedire teneretur universali synodo, quae pro extirpatione schismate [*read* schismatis] vellet disponere de depositione eius. Plane si haec consuetudo introduceretur, innumera schismata nascerentur in ecclesia. […] In casu ergo quod universalis ecclesia pro schismate huiusmodi tollendo congregaretur, non utique deberet procedere ad deponendum verum et indubitatum habitum Romanum Pontificem et quem nullo iure constat a papatu cecidisse.
+> Sed in casu quo unus canonice est electus et per universalem ecclesiam per multos annos indubitatus habitus et veneratus pro tali, et eo superstite alius per nonnullos intronizatur, non videtur esse veritas catholicae fidei, immo falsitas, quod papa qui verus et indubitatus est obedire teneretur universali synodo, quae pro extirpando schismate vellet disponere de depositione eius. Plane si haec consuetudo introduceretur, innumera schismata nascerentur in ecclesia. […] In casu ergo quod universalis ecclesia pro schismate huiusmodi tollendo congregaretur, non utique deberet procedere ad deponendum verum et indubitatum habitum Romanum Pontificem et quem nullo iure constat a papatu cecidisse.
 
 "But in the case where one man has been canonically elected, and for many years has been held and revered as undoubted by the universal Church as such, and while he still lives another is enthroned by some, it does not seem to be a truth of the Catholic faith, but rather a falsehood, that a pope who is true and undoubted would be bound to obey a universal synod which, to root out the schism, wished to arrange for his deposition. Plainly, if this custom were introduced, countless schisms would arise in the Church. […] In the case, then, that the universal Church were gathered to remove a schism of this kind, it certainly ought not to proceed to depose a Roman Pontiff who is true and held as undoubted, and who is not established by any law to have fallen from the papacy."
 
-*Source of [G]: the transcription of Mansi in Sister Mary Edith, "Juan de Torquemada, Exponent of Infallibility in the Fifteenth Century" (Ph.D. thesis, University of Ottawa, 1950), Tract B, pp. 42–43. It has not yet been compared with Mansi or with E. Candal's critical edition, where it should be no. 73, pp. 60–61. Ulrich Horst paraphrases it from Candal in* Freiburger Zeitschrift für Philosophie und Theologie *19 (1972), p. 367.*
+*Source of [G]: [scan](https://archive.org/details/gri_33125010890511/page/n864/mode/1up). The speech is printed there from col. 1661 under the title "Apologia Eugenii papae IV." The same passage is at Mansi 31B, cols. 1982–1983, according to Sister Mary Edith, "Juan de Torquemada, Exponent of Infallibility in the Fifteenth Century" (Ph.D. thesis, University of Ottawa, 1950), Tract B, pp. 42–43. It has not been compared with E. Candal's critical edition, where it should be no. 73, pp. 60–61. Ulrich Horst paraphrases it from Candal in* Freiburger Zeitschrift für Philosophie und Theologie *19 (1972), p. 367.*
 
 **[H]** *Summa* IV.II.20, reply 4, [fol. 394r](https://archive.org/details/ARes19410/page/n896)
 
