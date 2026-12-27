@@ -1,16 +1,16 @@
-# Cum ex apostolatus officio, §§ 6–7 (*Since from the Office of the Apostolate*)
+# Cum ex apostolatus officio, §§ 3, 6–7 (*Since from the Office of the Apostolate*)
 
 **by Pope Paul IV, 15 February 1559**
 
 [Online Location of Text Here](https://archive.org/details/04672031.6.emory.edu/page/554/mode/2up)
 
-- *Transcription by AI (claude-opus-5-6) from the page images of the Turin edition of the Bullarium Romanum. Its spelling and punctuation are kept, except that words divided at line ends are joined and its footnote numbers are left out.*
+- *Transcription by AI (claude-opus-5-6) from the page images of the Turin Bullarium Romanum, keeping its spelling and punctuation. Line-end hyphens and footnote numbers are left out.*
 
 - *Last Edit: December 27, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.1*
 
-- *Selection pages: vol. 6, pp. 554-555; for comparison, vol. 5, p. 406*
+- *Selection pages: vol. 6, pp. 552-555; for comparison, vol. 5, p. 406*
 
 ## [A] The election of a man who had fallen into heresy
 
@@ -32,7 +32,17 @@ liceatque omnibus et singulis sic promotis et assumptis, si a fide antea non dev
 
 eisdem subditis personis fidelitati et obedientiae futurorum episcoporum, archiepiscoporum, patriarcharum, primatum, cardinalium et Romani Pontificis canonice intrantis nihilominus adstrictis remanentibus, et, ad maiorem ipsorum sic promotorum et assumptorum, si eorum regimen et administrationem continuare voluerint, confusionem, contra eosdem sic promotos et assumptos auxilium brachii saecularis implorare; nec propterea ab ipsorum sic promotorum et assumptorum fidelitate et obedientia, praemissorum occasione, recedentes, tamquam tunicae Domini scissores, aliquarum censurarum seu poenarum ultioni subiaceant.
 
-## [C] For comparison: Julius II on a simoniacal election
+## [C] No return to office, even for the repentant
+
+*Cum ex apostolatus officio*, § 3, pp. [552](https://archive.org/details/04672031.6.emory.edu/page/552/mode/2up)–[553](https://archive.org/details/04672031.6.emory.edu/page/553/mode/2up).
+
+§ 3. […] sancimus, statuimus, decernimus et definimus quod […] omnes et singuli episcopi, archiepiscopi, patriarchae, primates, cardinales, legati, comites, barones, marchiones, duces, reges et imperatores, qui hactenus, ut praefertur, deviasse aut in haeresim incidisse, seu schisma incurrisse, excitasse vel commisisse deprehensi aut confessi vel convicti fuerint, et in posterum deviabunt aut in haeresim incident […], sint etiam eo ipso, absque aliquo iuris aut facti ministerio, suis ordinibus et cathedralibus, etiam metropolitanis, patriarchalibus et primatialibus ecclesiis ac cardinalatus honore et cuiusvis legationis munere, necnon voce activa et passiva, omnique auctoritate, […] penitus et in totum perpetuo privati, et ad illa de cetero inhabiles et incapaces […];
+
+nec ullo umquam tempore ad eorum pristinum statum aut cathedrales, metropolitanas, patriarchales et primatiales ecclesias, seu cardinalatus vel alium honorem aut quamvis aliam maiorem vel minorem dignitatem, seu vocem activam vel passivam, aut auctoritatem, […] restitui, reponi, reintegrari aut rehabilitari possint,
+
+quinimmo saecularis relinquantur arbitrio potestatis, animadversione debita puniendi, nisi apparentibus in eis verae poenitentiae indiciis et condignae poenitentiae fructibus, ex ipsius Sedis benignitate et clementia in aliquo monasterio aut alio regulari loco, ad peragendum perpetuam in pane doloris et aqua mestitiae poenitentiam, retrudendi fuerint.
+
+## [D] For comparison: Julius II on a simoniacal election
 
 Julius II, *Cum tam divino* (14 January 1505), §§ 2–3, *Bullarium Romanum*, Turin edition, vol. 5, [p. 406](https://archive.org/details/04672031.5.emory.edu/page/406/mode/2up).
 
