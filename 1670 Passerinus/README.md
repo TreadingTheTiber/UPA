@@ -8,9 +8,9 @@
 
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*  
 
-- *Last Edit: March 29, 2025.*  
+- *Last Edit: December 27, 2026.*  
 
-- *Version: 1.0*  
+- *Version: 1.1*  
 
 - *Selection pages: 158-168*  
 
