@@ -32,8 +32,8 @@ The root README calls an author School 3 if three things are true of him, in his
 
 | Condition | Castro |
 |---|---|
-| 1. He says that acceptance does not prove the man is pope | **Supported, but not stated of peaceful acceptance by the whole Church.** The Church "can err in matters of fact" [E]; a woman was elected pope "and for some years was reputed such" [F]; and in the view he prefers, a secret heretic is no longer pope, though the faithful must still venerate him as pope [F] [G] |
-| 2. He says that a false definition by the accepted man can reach the Church | **Denied of a true pope:** "God will never permit the pope to command the whole Church to believe what he wrongly holds" [B] [C]. Of a false pope whom all accept, he says nothing either way |
+| 1. He does not hold the accepted man's title to be infallibly certain: he says that acceptance does not prove it, or that we have no more than moral certitude of it | **Supported, but not stated of peaceful acceptance by the whole Church.** The Church "can err in matters of fact" [E]; a woman was elected pope "and for some years was reputed such" [F]; and in the view he prefers, a secret heretic is no longer pope, though the faithful must still venerate him as pope [F] [G] |
+| 2. He says that a false definition by that man, whether or not he is truly pope, can be issued to the Church in public | **Denied of a true pope:** "God will never permit the pope to command the whole Church to believe what he wrongly holds" [B] [C]. Of a false pope whom all accept, he says nothing either way |
 | 3. What he names to keep the Church safe is that she will not be lost to the error as a whole, and he names nothing that would stop the false definition first | **No.** He names something that would stop a true pope's false definition first: God "will never permit" it [B]. He also trusts the pope judging with the college of cardinals [I], and the Church's own condemnation of an error [D] |
 
 **The evidence on the other side** is in his better-known work, and it is not slight.
