@@ -6,9 +6,9 @@
 
 - *Transcribed from the Paris 1564 printing (Olivarius de Harsy) of the final (1556 Antwerp) recension; copy of the Biblioteca Universitaria de Sevilla.*
 
-- *OCR of the original text by AI (claude-fable-5), from page images.*
+- *OCR of the original text by AI, from page images: the chapter (I.9) by claude-fable-5; passages [B] to [I] by claude-opus-5-6.*
 
-- *Translation of the original text performed by AI (claude-fable-5). A published English translation of the whole work exists: Alfonso de Castro, "Against All Heresies," trans. Paul M. Kimball (Dolorosa Press), against which this passage has been checked.*
+- *Translation of the original text performed by AI: the chapter (I.9) by claude-fable-5; passages [B] to [I] by claude-opus-5-6. A published English translation of the whole work exists: Alfonso de Castro, "Against All Heresies," trans. Paul M. Kimball (Dolorosa Press), against which the chapter has been checked; passages [B] to [I] have not been.*
 
 - *Last Edit: December 26, 2026.*
 
@@ -39,7 +39,7 @@ The root README calls an author School 3 if three things are true of him, in his
 **The evidence on the other side** is in his better-known work, and it is not slight.
 
 - *Pope Celestine.* In *Adversus omnes haereses* I.4 he says that Celestine erred about marriage, and that he erred not "as a private person, and not as pope," since "this definition of Celestine's" stood in the old Decretals **[H]**. This is a true pope erring in what Castro calls a definition. The passage is not in the Cologne edition of 1539. It is in the Venice edition of 1546, and he kept it in the final recension. *De iusta*, which was printed in between, teaches that the pope "cannot err" when he teaches the Church the faith **[B]**. We have found no place where he reconciles the two. He does not say that Celestine's error was commanded to the whole Church, or that the whole Church believed it.
-- *The duty to accept a pope's definition.* If the pope "really did err," he says, "all would still have to embrace his definition until the Church condemned it as erroneous," or until plain Scripture showed the error **[D]**. This describes an error that has reached the Church. But he puts it as a supposition. He says there that he will give his own view in the next chapter, and that chapter is **[B]**.
+- *The duty to accept a pope's definition.* If the pope "were really to err," he says, "all would still have to embrace his definition until the Church condemned it as erroneous," or until plain Scripture showed the error **[D]**. This describes an error that has reached the Church. But he puts it as a supposition. He says there that he will give his own view in the next chapter, and that chapter is **[B]**.
 
 Someone who read only *Adversus omnes haereses* could take him for School 3 of the first kind (i), in which even a true pope's definition can be false. *De iusta* I.6 excludes that, and he repeats it in Book II as what he has already settled **[C]**. A text in which he said that a false definition had been, or could be, imposed on the whole Church would change this.
 
@@ -73,7 +73,7 @@ He denies that "Leo or Clement" is known to be pope by Catholic faith, and gives
 
 > An autem in definitionibus fidei Papa errare possit, an non, res est inter theologos controversa, de qua re quid ego sentiam, cap. proxime sequenti paucis verbis declarabo. Hoc tamen dico, et firmissime teneo, quod licet Papa errare possit in fide, et re vera erraret: omnes tamen illius definitionem amplecti deberent, quousque ecclesia illam damnaret, ut erroneam, aut per aperta scripturae sacrae testimonia constaret de illius errore.
 
-"Whether the pope can err in definitions of faith or not is disputed among theologians, and what I think of it I shall declare briefly in the very next chapter. This however I say, and hold most firmly: that although the pope could err in faith, and really did err, all would still have to embrace his definition until the Church condemned it as erroneous, or his error were established by open testimonies of sacred Scripture."
+"Whether the pope can err in definitions of faith or not is disputed among theologians, and what I think of it I shall declare briefly in the very next chapter. This however I say, and hold most firmly: that even if the pope can err in faith, and were really to err, all would still have to embrace his definition until the Church condemned it as erroneous, or his error were established by open testimonies of sacred Scripture."
 
 **[E]** *Adversus omnes haereses*, "Ecclesia," second error, [fol. 93v](https://archive.org/details/ARes05207/page/n243)
 
@@ -146,8 +146,8 @@ Thirdly, in order that someone may truly be called a heretic there is required (
   "last_edit": "December 26, 2026",
   "version": "1.2",
   "selection_pages": "fol. 14r-14v",
-  "OCR_by": "claude-fable-5",
-  "translation_by": "claude-fable-5",
+  "OCR_by": "claude-fable-5 (chapter I.9); claude-opus-5-6 (passages [B] to [I], from page images)",
+  "translation_by": "claude-fable-5 (chapter I.9); claude-opus-5-6 (passages [B] to [I])",
   "url": "https://archive.org/details/ARes05207"
 }
 ```
