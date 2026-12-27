@@ -1,5 +1,7 @@
 # Summa De Ecclesia (*Summa of the Church*)
 
+> **Under review (December 2026).** This entry is being evaluated for a change of classification from W to School 3. It stays at W for now. The open question is whether Torquemada's texts, taken together, say that a false definition by a man whom the whole Church accepts as pope can reach the Church. The evidence on both sides is set out below, under [Why not School 3](#why-not-school-3).
+
 **by Juan de Torquemada [Turrecremata] (John of Torquemada), 1453**  
 
 [Online Location of Text Here](https://archive.org/details/bub_gb_GWP6pAt-ctEC/page/n779/mode/2up?view=theater)  
