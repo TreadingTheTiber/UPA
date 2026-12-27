@@ -28,13 +28,13 @@ The letters in brackets refer to the passages below.
 
 ### Why not School 3
 
-The root README calls an author School 3 if he says three things in his own voice.
+The root README calls an author School 3 if three things are true of him, in his own voice. Castro fails the second and the third.
 
 | Condition | Castro |
 |---|---|
-| 1. Acceptance does not prove the man is pope | **Supported, but not stated of peaceful acceptance by the whole Church.** The Church "can err in matters of fact" [E]; a woman was elected pope "and for some years was reputed such" [F]; and in the view he prefers, a secret heretic is no longer pope, though the faithful must still venerate him as pope [F] [G] |
-| 2. A false definition by the accepted man can reach the Church | **Denied of a true pope:** "God will never permit the pope to command the whole Church to believe what he wrongly holds" [B] [C]. Of a false pope whom all accept, he says nothing either way |
-| 3. The Church's safety then lies only in this, that she will not be lost to the error as a whole | **Not his view.** He names several safeguards that come before it: God's restraint of the pope [B], the pope judging with the college of cardinals [I], and the Church's own condemnation of the error [D] |
+| 1. He says that acceptance does not prove the man is pope | **Supported, but not stated of peaceful acceptance by the whole Church.** The Church "can err in matters of fact" [E]; a woman was elected pope "and for some years was reputed such" [F]; and in the view he prefers, a secret heretic is no longer pope, though the faithful must still venerate him as pope [F] [G] |
+| 2. He says that a false definition by the accepted man can reach the Church | **Denied of a true pope:** "God will never permit the pope to command the whole Church to believe what he wrongly holds" [B] [C]. Of a false pope whom all accept, he says nothing either way |
+| 3. What he names to keep the Church safe is that she will not be lost to the error as a whole, and he names nothing that would stop the false definition first | **No.** He names something that would stop a true pope's false definition first: God "will never permit" it [B]. He also trusts the pope judging with the college of cardinals [I], and the Church's own condemnation of an error [D] |
 
 **The evidence on the other side** is in his better-known work, and it is not slight.
 
