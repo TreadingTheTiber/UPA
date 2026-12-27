@@ -16,57 +16,7 @@
 
 - *Selection pages: vol. 1, cols. 8–9 and 23; vol. 2, cols. 71, 73, 221, 263–265 and 307–308*
 
-*Note on this selection: Gerson wrote no treatise on whether the acceptance of a pope proves that he is pope. What he says on it is scattered through writings on the Great Western Schism and on the authority of councils, so the entry gathers nine short passages. The main text is* De examinatione doctrinarum *(1423), because it is where he says, in his own name, that a pope can err in defining **[E]** **[F]**.*
-
-*Note on the dates:* De examinatione doctrinarum *is [dated to 1423](https://link.springer.com/chapter/10.1057/9781137488831_6); Du Pin's preface notes that one manuscript wrongly gives 1413. The Tarascon sermon was preached before Benedict XIII; Gerson's covering letter is dated from Tarascon "in the year of the Lord 1403, on the eve of Epiphany" (col. 74), which is 5 January 1404 by modern reckoning.* De auferibilitate *was written [while the Council of Pisa sat](https://ccel.org/ccel/schaff/hcc6/hcc6.iii.iv.v.html), so in 1409. The date of* De jurisdictione spirituali *is uncertain: Du Pin prints 1382, but he also heads it as the work of the chancellor, and Gerson became chancellor in 1395. The text treats the title of Clement VII (d. 1394) as a live question.*
-
-## Note on the classification: 3-i, outside UPA
-
-UPA proper is Schools 1 and 2. Gerson is School 3, of the first kind (**i**): he holds that even a true pope's definition can be false. He is neither 3a nor 3b, because the judgment he makes final belongs to the general council. The letters in brackets refer to the passages below.
-
-### The three School 3 conditions
-
-| Condition | Gerson |
-|---|---|
-| 1. He does not hold the accepted man's title to be infallibly certain: he says that acceptance does not prove it, or that we have no more than moral certitude of it | **Met.** He treats the question who is pope as one that turns on fact [A] [B], and in matters of fact the Church can be mistaken [E]. His example is that "for a long time she venerated a woman as pope" [B]. That Gregory was "duly elected and received as pope" rests on histories which "cannot reasonably be denied, although they are not of faith" [D] |
-| 2. He says that a false definition by that man, whether or not he is truly pope, can be issued to the Church in public | **Met, of a true pope.** Every single person in the Church, "of whatever dignity, even the papal," can go astray, and so "can deceive and be deceived" [E]. "The pope can deceive or be deceived in defining" [F]. The error reaches the Church: the pope's sentence forbids all the faithful to teach the contrary, and those who oppose it may be punished [F] |
-| 3. What he names to keep the Church safe is that she will not be lost to the error as a whole, and he names nothing that would stop the false definition first | **Met, on a reading explained below.** Christ, who is with the Church "even to the consummation of the world," had to leave her an infallible rule "for keeping the faith," and the only one on earth is a general council [E]. If the pope errs in declaring the faith, "the judgment of the council remains" [F]. He names nothing that would stop the pope's error before it is issued |
-
-**Two cautions about the wording.**
-
-- *Condition 1.* In the sermon he writes that in such matters the Church "is said to deceive and to be deceived" **[B]**. The phrase reports a common opinion. But he gives the example of the woman pope as a fact, and he draws his own conclusion from it. In 1423 he grants the same point when he answers an objection **[E]**.
-- *Condition 2.* The words "the pope can deceive or be deceived in defining" are the premise of an argument that he rejects: "therefore he is not a fit judge" **[F]**. He rejects the inference, and not the premise. The premise is his own first consideration **[E]**, and he provides for the case in the sentence before: "or erred in declaring them."
-
-**The third condition is a judgment call.** The root README does not count as School 3 an author whose remedy is correction by a later pope. Gerson's remedy also comes after the error, and also comes from an authority. It is counted here because of what the council is for him. He founds its power on the words "if he will not hear *the Church*" **[F]**, and he makes it the one infallible rule that Christ left to her **[E]**. Its judgment is therefore the Church's own, and not that of another holder of the see. Someone who thinks that a council's sentence is one more act of authority, like a later pope's, would say that the third condition fails. The entry would then be W.
-
-### Why kind i, and not kind ii
-
-In kind ii, only the definition of an accepted man who is *not* truly pope can be false. A true pope's definition is protected, so a false one shows that its author was no pope. Gerson denies that protection to the pope himself **[E]** **[F]**. Nor does he think that error unmakes a pope. A pope who is a heretic remains "head of the Church until he has been deposed by a definitive sentence" **[G]**, though Gerson offers this view as probable. So nobody can argue from Gerson that a man who defined an error had never been pope, or that he had already ceased to be.
-
-### Why neither 3a nor 3b
-
-- **Not 3a.** [Córdoba](https://github.com/TreadingTheTiber/UPA/tree/main/1569%20Corduba) promises that the Church will contradict an erroneous definition generally and at once, so that her silence proves the teaching true. Gerson promises no such thing. He expects that some will see the error, that their silence would give scandal, and that they may be punished for speaking **[F]**.
-- **Not 3b, though he comes near it.** Those who detect a manifest error against the faith are not bound by the pope's sentence, and may oppose it **[F]**. That resembles [Ockham](https://github.com/TreadingTheTiber/UPA/tree/main/1334%20Ockham). But in 3b the discernment of a part outweighs the general judgment. In Gerson those who object may refuse and suffer for it, while the "final, authoritative and judicial power" is the council's **[F]**. He also holds that a general council does not err in determining matters of faith **[C]** **[E]**.
-
-### Why not School 1 or School 2
-
-**Not School 1.** The accepted man's title is not infallibly certain for him. Even those who held Clement to be duly elected should say that "Clement is not pope" *savors* of heresy, but "in no way" that it is heretical; and Gerson will not call a man who denies it a heretic **[A]**. That was a disputed claim. But he reasons in the same way about Gregory, whom nobody disputes: to deny that Gregory was pope savors of heresy, because the histories cannot reasonably be denied, and yet the whole compound "remains outside what pertains to the faith" **[D]**.
-
-**Not School 2.** He has part of its machinery. What a pope does by his jurisdiction can be called valid "as long as he is tolerated by the Church" **[H]**, and "common error would make law" **[C]**. But the first is said of a man once duly elected, and the second of a council's choice between claimants. Neither protects teaching. School 2 holds that God guards what the accepted man teaches the whole Church, and Gerson says the contrary even of a true pope **[F]**.
-
-### What he does not say
-
-He never puts the question on which the schools divide: what happens if a man whom the whole Church peacefully accepts is not pope, and then defines. The woman pope **[B]** is the nearest he comes, and he says nothing there about her teaching. His class rests on what he says of the pope as such.
-
-One text that seems to say all this more strongly is not used as evidence. The tract of 1418 on appeals from the pope states that no judge on earth is infallible in causes of faith except the universal Church or a general council **[I]**. But it presents its propositions as those of "some, as it is said," and it closes by saying that they were argued "rather to inquire into the truth." It is printed here so that it is not mistaken for his own assertion.
-
-*Pastor Aeternus* (1870) has since closed kind i for definitions *ex cathedra*.
-
-### Where he appears elsewhere in this repository
-
-- Passage **[D]** became a standard text. The [1602 Alcalá Memorial](https://github.com/TreadingTheTiber/UPA/tree/main/1602%20Alcala%20Memorial) (n. 4) quotes it word for word, and [Córdoba](https://github.com/TreadingTheTiber/UPA/tree/main/1569%20Corduba) (1569) names Gerson first among his sources for the proposition that "savors of faith," with the same example of Gregory. [Arnaldo Albertini](https://github.com/TreadingTheTiber/UPA/tree/main/1555%20Albertini%20%28Arnaldo%29) (1555) reasons in the same way about the pope of his day, but goes further. For Albertini the compound becomes a Catholic truth by the Church's determination; for Gerson it stays outside what pertains to the faith.
-- [Peña](https://github.com/TreadingTheTiber/UPA/tree/main/1559%20Pena) (1559) names him, with Ockham, Almain and Adrian, among those who hold that the pope can err in defining.
-- The question whether there was a woman pope is treated in the [Torquemada](https://github.com/TreadingTheTiber/UPA/tree/main/1453%20Turrecremata) entry (1453).
+*Summary: Gerson wrote no treatise on whether the acceptance of a pope proves that he is pope. These nine passages gather what he says on it. He treats who is pope as a question that turns on fact, in which the Church can be mistaken **[B]** **[E]**. He holds that even a true pope can err in defining **[E]** **[F]**, and that against such an error "the judgment of the council remains" **[F]**. He is therefore classed* ***3-i***, *outside UPA: "i" because the error can be a true pope's, and neither 3a nor 3b because the last word belongs to a general council. The third School 3 condition is a judgment call: if a council's sentence is only one more act of authority, like a later pope's, the class would be W. Passage **[I]** reports the view of "some" and is not counted as his own.*
 
 ## The passages
 
