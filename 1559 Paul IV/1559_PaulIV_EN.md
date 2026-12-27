@@ -1,4 +1,4 @@
-# Cum ex apostolatus officio, §§ 6–7 (*Since from the Office of the Apostolate*)
+# Cum ex apostolatus officio, §§ 3, 6–7 (*Since from the Office of the Apostolate*)
 
 **by Pope Paul IV, 15 February 1559**
 
@@ -12,9 +12,9 @@
 
 - *Version: 1.1*
 
-- *Selection pages: vol. 6, pp. 554-555; for comparison, vol. 5, p. 406*
+- *Selection pages: vol. 6, pp. 552-555; for comparison, vol. 5, p. 406*
 
-*Summary: Paul IV makes a law against heretics in office. If it ever appears that a man raised to the papacy had earlier fallen into heresy, his election is null, and neither enthronement, nor "the obedience rendered to him by all," nor any lapse of time can make it valid. Whatever he says and does "shall lack force" **[A]**, and his subjects may withdraw from him **[B]**. Julius II had made nearly the same law against simony, but his clause names the obedience of the cardinals only **[C]**. Theologians dispute what Paul IV's clause means for the Church's acceptance of a pope. [Muratori](https://github.com/TreadingTheTiber/UPA/tree/main/1714%20Muratori) (1714) argues from it that the whole Church is not immune from error in this matter. [Passerinus](https://github.com/TreadingTheTiber/UPA/tree/main/1670%20Passerinus) (1670) answers that God will either prevent his election or expose his heresy before the whole Church receives him; [Moraes](https://github.com/TreadingTheTiber/UPA/tree/main/1748%20Moraes) (1748), against Muratori, that Paul IV only sets out the form of a sure election; and [Kirsch](https://github.com/TreadingTheTiber/UPA/tree/main/1767%20Kirsch) (1767), that he speaks of the cardinals' election and not of the whole Church's acceptance. [Wilmers](https://github.com/TreadingTheTiber/UPA/tree/main/1897%20Wilmers) (1897), writing of Julius II's law, says of papal election laws in general that their makers meant to annul only the cardinals' election, and "wanted to punish the guilty one, not the Church." [Cappello](https://github.com/TreadingTheTiber/UPA/tree/main/1912%20Cappello) (1912) directly contradicts the bull: he counts a heretic's election valid if the man renounces his heresy once chosen, an exception the bull never makes. Paul IV himself does not ask whether God would let the whole Church peacefully accept such a man, or whether such a man could issue a false definition to her. The bull is therefore entered as a witness (**W**) and in none of the schools.*
+*Summary: Paul IV makes a law against heretics in office. If it ever appears that a man raised to the papacy had earlier fallen into heresy, his election is null, and neither enthronement, nor "the obedience rendered to him by all," nor any lapse of time can make it valid. Whatever he says and does "shall lack force" **[A]**, and his subjects may withdraw from him **[B]**. Julius II had made nearly the same law against simony, but his clause names the obedience of the cardinals only **[D]**. Theologians dispute what Paul IV's clause means for the Church's acceptance of a pope. [Muratori](https://github.com/TreadingTheTiber/UPA/tree/main/1714%20Muratori) (1714) argues from it that the whole Church is not immune from error in this matter. [Passerinus](https://github.com/TreadingTheTiber/UPA/tree/main/1670%20Passerinus) (1670) answers that God will either prevent his election or expose his heresy before the whole Church receives him; [Moraes](https://github.com/TreadingTheTiber/UPA/tree/main/1748%20Moraes) (1748), against Muratori, that Paul IV only sets out the form of a sure election; and [Kirsch](https://github.com/TreadingTheTiber/UPA/tree/main/1767%20Kirsch) (1767), that he speaks of the cardinals' election and not of the whole Church's acceptance. [Wilmers](https://github.com/TreadingTheTiber/UPA/tree/main/1897%20Wilmers) (1897), writing of Julius II's law, says of papal election laws in general that their makers meant to annul only the cardinals' election, and "wanted to punish the guilty one, not the Church." [Cappello](https://github.com/TreadingTheTiber/UPA/tree/main/1912%20Cappello) (1912) directly contradicts the bull: he counts a heretic's election valid if the man renounces his heresy once chosen, whereas the bull makes no such exception, and bars even repentant prelates from office for good **[C]**. Paul IV himself does not ask whether God would let the whole Church peacefully accept such a man, or whether such a man could issue a false definition to her. The bull is therefore entered as a witness (**W**) and in none of the schools.*
 
 ## [A] The election of a man who had fallen into heresy
 
@@ -36,7 +36,17 @@ and each and every person who would have been subject to those so promoted and r
 
 while these same subjects remain bound nonetheless to fidelity and obedience to the future bishops, archbishops, patriarchs, primates and cardinals, and to the Roman Pontiff who enters canonically. And, to the greater confusion of those so promoted and raised, if they should wish to continue their government and administration, the subjects may call upon the help of the secular arm against them; nor shall those who for this reason withdraw from their fidelity and obedience be liable to any censures or penalties, as though they were tearing the garment of the Lord.
 
-## [C] For comparison: Julius II on a simoniacal election
+## [C] No return to office, even for the repentant
+
+*Cum ex apostolatus officio*, § 3, pp. [552](https://archive.org/details/04672031.6.emory.edu/page/552/mode/2up)–[553](https://archive.org/details/04672031.6.emory.edu/page/553/mode/2up).
+
+§ 3. […] we ordain, establish, decree and define that […] each and every bishop, archbishop, patriarch, primate, cardinal, legate, count, baron, marquis, duke, king and emperor who, as said above, has until now been caught, or has confessed, or been convicted of having deviated, or fallen into heresy, or incurred, stirred up or committed schism, and those who in future shall deviate or fall into heresy […], shall also by that very fact, without any process of law or fact, be wholly and entirely deprived for ever of their orders and of their cathedral churches, even metropolitan, patriarchal and primatial, and of the honor of the cardinalate and the office of any legation, and also of the right to vote and to be elected, and of all authority […], **and shall from then on be unfit for these things and incapable of them** […];
+
+**nor can they ever at any time be restored, replaced, reinstated or rehabilitated to their former state**, or to cathedral, metropolitan, patriarchal and primatial churches, or to the honor of the cardinalate or any other honor, or to any other greater or lesser dignity, or to the right to vote or to be elected, or to authority […];
+
+rather, they shall be left to the judgment of the secular power, to be punished with the penalty due, **unless, when signs of true repentance and the fruits of worthy penance appear in them, they are, by the kindness and clemency of that See, to be shut away in some monastery or other house of regulars, to do perpetual penance** on the bread of sorrow and the water of grief.
+
+## [D] For comparison: Julius II on a simoniacal election
 
 Julius II, *Cum tam divino* (14 January 1505), §§ 2–3, *Bullarium Romanum*, Turin edition, vol. 5, [p. 406](https://archive.org/details/04672031.5.emory.edu/page/406/mode/2up).
 
