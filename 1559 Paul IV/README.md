@@ -4,17 +4,17 @@
 
 [Online Location of Text Here](https://archive.org/details/04672031.6.emory.edu/page/554/mode/2up)
 
-- *Transcription by AI (claude-opus-5-6) from the page images of the Turin edition of the Bullarium Romanum. Its spelling and punctuation are kept, except that words divided at line ends are joined and its footnote numbers are left out.*
+- *Transcription by AI (claude-opus-5-6) from the page images of the Turin Bullarium Romanum, keeping its spelling and punctuation. Line-end hyphens and footnote numbers are left out.*
 
 - *Translation of the original text performed by AI (claude-opus-5-6). It has not been checked by a second reader.*
 
 - *Last Edit: December 27, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.1*
 
 - *Selection pages: vol. 6, pp. 554-555; for comparison, vol. 5, p. 406*
 
-*Summary: Paul IV makes a law against heretics in office. If it ever appears that a man raised to the papacy had earlier fallen into heresy, his election is null, and neither enthronement, nor "the obedience rendered to him by all," nor any lapse of time can make it valid. Whatever he says and does "shall lack force" **[A]**, and his subjects may withdraw from him **[B]**. Julius II had made nearly the same law against simony, but his clause names the obedience of the cardinals only **[C]**. Paul IV's clause tells against the view that the Church's acceptance proves the man to be pope. But he does not ask whether God would let the whole Church peacefully accept such a man, or whether such a man could issue a false definition to her. The bull is therefore entered as a witness (**W**) and in none of the schools. For the argument drawn from it, see [Muratori](https://github.com/TreadingTheTiber/UPA/tree/main/1714%20Muratori) (1714); for the replies, [Passerinus](https://github.com/TreadingTheTiber/UPA/tree/main/1670%20Passerinus) (1670), [Moraes](https://github.com/TreadingTheTiber/UPA/tree/main/1748%20Moraes) (1748) and [Kirsch](https://github.com/TreadingTheTiber/UPA/tree/main/1767%20Kirsch) (1767).*
+*Summary: Paul IV makes a law against heretics in office. If it ever appears that a man raised to the papacy had earlier fallen into heresy, his election is null, and neither enthronement, nor "the obedience rendered to him by all," nor any lapse of time can make it valid. Whatever he says and does "shall lack force" **[A]**, and his subjects may withdraw from him **[B]**. Julius II had made nearly the same law against simony, but his clause names the obedience of the cardinals only **[C]**. Theologians dispute what Paul IV's clause means for the Church's acceptance of a pope. [Muratori](https://github.com/TreadingTheTiber/UPA/tree/main/1714%20Muratori) (1714) argues from it that the whole Church is not immune from error in this matter. [Passerinus](https://github.com/TreadingTheTiber/UPA/tree/main/1670%20Passerinus) (1670) answers that God will either prevent his election or expose his heresy before the whole Church receives him; [Moraes](https://github.com/TreadingTheTiber/UPA/tree/main/1748%20Moraes) (1748), against Muratori, that Paul IV only sets out the form of a sure election; and [Kirsch](https://github.com/TreadingTheTiber/UPA/tree/main/1767%20Kirsch) (1767), that he speaks of the cardinals' election and not of the whole Church's acceptance. Paul IV himself does not ask whether God would let the whole Church peacefully accept such a man, or whether such a man could issue a false definition to her. The bull is therefore entered as a witness (**W**) and in none of the schools.*
 
 ## [A] The election of a man who had fallen into heresy
 
@@ -61,7 +61,7 @@ Julius II, *Cum tam divino* (14 January 1505), §§ 2–3, *Bullarium Romanum*, 
   "publication_place": "Turin",
   "chicago_citation": "Paul IV. Cum ex apostolatus officio, 15 February 1559. In Bullarum, diplomatum et privilegiorum sanctorum Romanorum Pontificum Taurinensis editio, vol. 6, 551-556. Turin, 1860.",
   "last_edit": "December 27, 2026",
-  "version": "1.0",
+  "version": "1.1",
   "selection_pages": "vol. 6, pp. 554-555; vol. 5, p. 406",
   "OCR_by": "claude-opus-5-6",
   "translation_by": "claude-opus-5-6",
