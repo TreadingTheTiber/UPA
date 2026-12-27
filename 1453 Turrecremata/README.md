@@ -6,9 +6,9 @@
 
 [Online Location of Text Here](https://archive.org/details/bub_gb_GWP6pAt-ctEC/page/n779/mode/2up?view=theater)  
 
-- *OCR of the original text by AI (claude-3-7-sonnet-20250219).*  
+- *OCR of the original text by AI: the chapter (IV.II.9) by claude-3-7-sonnet-20250219; passages [B] to [V] by claude-opus-5-6, from page images.*  
 
-- *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*  
+- *Translation of the original text performed by AI: the chapter (IV.II.9) by claude-3-7-sonnet-20250219; passages [B] to [V] by claude-opus-5-6.*  
 
 - *Last Edit: December 26, 2026.*  
 
@@ -119,7 +119,7 @@ This repository classes authors by what they say in their own voice. Torquemada 
 
 > Cum ergo constet quod aliquando mulier a cunctis catholicis putabatur papa, et eadem ratione aliquis paganus vel iudaeus retinens in corde infidelitatis perfidiam posset putari Christianus et in papam assumi, non est incredibile quod aliquando haereticus habeatur pro papa licet verus papa non sit, eo quod iure divino sit papatu privatus. […] Et ideo si in casu superiori, divina providentia ecclesiam suam protegente, non est secuta totius ecclesiasticae hierarchiae confusio, multominus sequeretur in casu praefato si papa occulte esset haereticus.
 
-"Since, then, it is established that at one time a woman was thought by all Catholics to be pope, and by the same reasoning some pagan or Jew, keeping in his heart the faithlessness of unbelief, could be thought a Christian and raised to be pope, it is not incredible that at some time a heretic should be held as pope though he is not true pope, because by divine law he is deprived of the papacy. […] And so if in the former case, divine providence protecting his Church, confusion of the whole ecclesiastical hierarchy did not follow, much less would it follow in the present case, if the pope were secretly a heretic."
+"Since, then, it is established that at one time a woman was thought by all Catholics to be pope, and by the same reasoning some pagan or Jew, keeping in his heart the faithlessness of unbelief, could be thought a Christian and raised to be pope, it is not incredible that at some time a heretic should be held as pope though he is not true pope, because by divine law he is deprived of the papacy. […] And so if in the former case, divine providence protecting his Church, confusion of the whole ecclesiastical hierarchy did not follow, much less would it follow in the aforesaid case, if the pope were secretly a heretic."
 
 **[C]** *Summa* II.111, objection 7, [fol. 257v](https://archive.org/details/ARes19410/page/n623)
 
@@ -143,7 +143,7 @@ The same objection and answer in his *Decretum* commentary, C.24 q.1 c.14, pp. [
 
 > universali quidem ecclesiae attribuitur quia fides nunquam deficiet de ecclesia: quoniam semper in aliquibus multis aut paucis fides semper permanebit usque ad finem […] sedi vero apostolicae [*print:* apostolico] aut plenario concilio attribuitur quo ad iudicium, ita quod dicimus quod ipse omnipotens Deus hos quibus fidei magisterium commisit non permittet in his quae fidei sunt errare.
 
-"To the universal Church it [not to err] is attributed because the faith will never fail from the Church: for always in some, many or few, the faith will remain to the end […]. But to the apostolic see or a plenary council it is attributed as regards judgment, so that we say that almighty God himself will not permit those to whom he committed the magisterium of faith to err in matters of faith."
+"To the universal Church it [not to err] is attributed because the faith will never fail from the Church: for always in some, many or few, the faith will always remain to the end […]. But to the apostolic see or a plenary council it is attributed as regards judgment, so that we say that almighty God himself will not permit those to whom he committed the magisterium of faith to err in matters of faith."
 
 **[E]** *Super Decreto*, D.4 c.3, pp. [62](https://archive.org/details/ARes65201/page/n65)–[63](https://archive.org/details/ARes65201/page/n66)
 
@@ -290,8 +290,8 @@ An eighth category can be distinguished of those truths which, although not abso
   "last_edit": "December 26, 2026",
   "version": "1.1",
   "selection_pages": "381-383",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219 (chapter IV.II.9); claude-opus-5-6 (passages [B] to [V], from page images)",
+  "translation_by": "claude-3-7-sonnet-20250219 (chapter IV.II.9); claude-opus-5-6 (passages [B] to [V])",
   "url": "https://archive.org/details/bub_gb_GWP6pAt-ctEC/page/n779/mode/2up?view=theater"
 }
 ```
