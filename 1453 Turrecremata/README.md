@@ -6,19 +6,19 @@
 
 [Online Location of Text Here](https://archive.org/details/bub_gb_GWP6pAt-ctEC/page/n779/mode/2up?view=theater)  
 
-- *OCR of the original text by AI: the chapter (IV.II.9) by claude-3-7-sonnet-20250219; passages [B] to [AA] by claude-opus-5-6, from page images.*  
+- *OCR of the original text by AI: the chapter (IV.II.9) by claude-3-7-sonnet-20250219; passages [B] to [BB] by claude-opus-5-6, from page images.*  
 
-- *Translation of the original text performed by AI: the chapter (IV.II.9) by claude-3-7-sonnet-20250219; passages [B] to [AA] by claude-opus-5-6.*  
+- *Translation of the original text performed by AI: the chapter (IV.II.9) by claude-3-7-sonnet-20250219; passages [B] to [BB] by claude-opus-5-6.*  
 
-- *Last Edit: December 26, 2026.*  
+- *Last Edit: December 27, 2026.*  
 
-- *Version: 1.1*  
+- *Version: 1.2*  
 
 - *Selection pages: 381-383*
 
 - *Classification: **W** (formerly 1b-iv)*
 
-*Summary: Torquemada supplies the categories in which later writers argue whether it belongs to the faith that this man is pope. In the eighth category he makes a Catholic truth of the sentence that this man, duly elected and received by the universal Church, is the true pope; but he does not say that the reception proves the election **[A]**. He accepts that all Catholics once took a woman for pope, and infers that a heretic too might be held as pope without being pope **[B]**. A true pope cannot err in defining the faith **[Z]**, but the judgment of a pope who has fallen into heresy has no authority **[C]**. He does not say that such a man could issue a false definition to the Church in public, nor, in his own name, that God would prevent it. He therefore guarantees neither the man's title (School 1) nor his teaching (School 2), and he does not state the second School 3 condition.*
+*Summary: Torquemada supplies the categories in which later writers argue whether it belongs to the faith that this man is pope. In the eighth category the bare sentence "Thomas of Sarzana is pope" is only one "savoring of Catholic truth." It becomes a Catholic truth when his due election is added; the sentence he then calls Catholic is that Thomas, "duly and canonically elected, and received as pope by the universal Church, is the true pope." He does not say that the reception proves the election **[A]**. He accepts that all Catholics once took a woman for pope, and infers that a heretic too might be held as pope without being pope **[B]**. While a secretly heretical pope was tolerated, he says, his acts "would be reckoned valid" **[BB]**. A true pope cannot err in defining the faith **[Z]**, but the judgment of a pope who has fallen into heresy has no authority **[C]**. He does not say that such a man could issue a false definition to the Church in public, nor, in his own name, that God would prevent it. He therefore guarantees neither the man's title (School 1) nor his teaching (School 2), and he does not state the second School 3 condition.*
 
 ## Liber Quartus, Pars II, Capitulum IX On the Multiple Kinds or Degrees of Catholic Truths
 
@@ -214,6 +214,26 @@ The same objection and answer in his *Decretum* commentary, C.24 q.1 c.14, pp. [
 
 *"Those authors" are not Torquemada. They are "some Catholic writers," whom he does not name, who "denied that whatever the Pontiff determines must be infallibly true" (col. 232). He cites Torquemada only for the opinion before.*
 
+**[BB]** The acts of a secretly heretical pope while he is tolerated. The objection, *Summa* IV.II.19, third argument, [fol. 393r](https://archive.org/details/ARes19410/page/n894)
+
+> Tertio sic. Si sic esset quod papa propter occultam haeresim caderet a papatu, cum dubitari possit de papa an occulte esset haereticus, dubium nasceretur an robur haberent ea quae ipse facit; sed hoc videtur inconveniens et posset esse causa multorum errorum.
+
+"Thirdly. If it were so, that a pope fell from the papacy because of hidden heresy, then, since it can be doubted of a pope whether he is secretly a heretic, a doubt would arise whether the things he does have force. But this seems unfitting, and could be the cause of many errors."
+
+His answer, *Summa* IV.II.20, reply 3, [fol. 394r](https://archive.org/details/ARes19410/page/n896)
+
+> Ad tertiam rationem, cum arguitur quod dubitari posset etc., respondetur negando consequentiam: quoniam quamdiu toleraretur valida reputarentur ea quae agit, iuxta glossam superius inductam de cap. Audivimus, 24. q. 1.
+
+"To the third argument, that it could be doubted, and so on, it is answered by denying the consequence: for **as long as he was tolerated, the things he does would be reckoned valid**, according to the gloss cited above on the chapter *Audivimus*, C.24 q.1."
+
+The gloss, as he quotes it in reply 1 on the same page
+
+> Sed tu dic indistincte quod sive veterem sive novam haeresim sequatur, excommunicatus est, licet sit occultus, et ideo alium non potest excommunicare […]. Alia tamen quae agit tenent interim dum toleratur […], et sententia excommunicationis quam tulit toleranda est dum ipse est occultus, licet sit nulla.
+
+"But say without distinction that, whether he follows an old heresy or a new one, he is excommunicated, even if he is hidden, and therefore cannot excommunicate another […]. Yet the other things he does hold meanwhile, while he is tolerated […]; and the sentence of excommunication that he has passed is to be tolerated while he is hidden, although it is null."
+
+*The gloss speaks of any prelate; Torquemada applies it to the pope. Neither text speaks of what such a man teaches, for which see [C].*
+
 ```json
 {
   "title_original_long": "Summa De Ecclesia",
@@ -230,11 +250,11 @@ The same objection and answer in his *Decretum* commentary, C.24 q.1 c.14, pp. [
   "editors": [],
   "publication_place": "n/a",
   "chicago_citation": "Torquemada, Juan de. *Summa De Ecclesia*. Chapter 9.",
-  "last_edit": "December 26, 2026",
-  "version": "1.1",
+  "last_edit": "December 27, 2026",
+  "version": "1.2",
   "selection_pages": "381-383",
-  "OCR_by": "claude-3-7-sonnet-20250219 (chapter IV.II.9); claude-opus-5-6 (passages [B] to [V], from page images)",
-  "translation_by": "claude-3-7-sonnet-20250219 (chapter IV.II.9); claude-opus-5-6 (passages [B] to [V])",
+  "OCR_by": "claude-3-7-sonnet-20250219 (chapter IV.II.9); claude-opus-5-6 (passages [B] to [BB], from page images)",
+  "translation_by": "claude-3-7-sonnet-20250219 (chapter IV.II.9); claude-opus-5-6 (passages [B] to [BB])",
   "url": "https://archive.org/details/bub_gb_GWP6pAt-ctEC/page/n779/mode/2up?view=theater"
 }
 ```
