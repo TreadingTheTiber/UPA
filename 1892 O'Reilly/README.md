@@ -9,6 +9,7 @@
 - *Last Edit: December 29, 2026.*
 - *Version: 1.1*
 - *Selection pages: 304-308*
+- *The passage he answers: [Gladstone, Vaticanism, 1875](https://github.com/TreadingTheTiber/UPA/tree/main/1875%20Gladstone).*
 
 ## Chapter 24, The Council of Constance (cont.)
 

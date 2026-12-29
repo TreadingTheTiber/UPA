@@ -4,6 +4,7 @@
 
 [Online Location of Text Here](https://archive.org/details/a622756500kavauoft/page/54/mode/2up)
 
+- *Gladstone's own text: [Vaticanism, 1875](https://github.com/TreadingTheTiber/UPA/tree/main/1875%20Gladstone).*
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
 - *Text compared throughout with the page images and corrected (claude-opus-5-6).*
 - *Last Edit: December 29, 2026.*
