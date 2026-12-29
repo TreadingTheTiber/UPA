@@ -2,7 +2,7 @@
 
 **Laurentius Neesen, Canonicus Theologalis Metropolitanae Ecclesiae Mechliniensis et Seminarii Archi-Episcopalis Praeses — Coloniae Agrippinae, sumptibus Balth. ab Egmont & Sociorum, 1678**
 
-*Diplomatic transcription from the page images (400 dpi), the machine layer used only as a cross-check. Printed page = PDF page − 20, verified from the running head of every page transcribed. Long-s normalised; æ and ę as the printer sets them; u/v and i/j as printed; printed marginal rubrics given as {marg. *…*} at the line beside which they stand. Blocks lettered A, B, D–J as excerpted. 86 sic-notes follow the text.*
+*Diplomatic transcription from the page images (400 dpi), the machine layer used only as a cross-check. Printed page = PDF page − 20, verified from the running head of every page transcribed. Long-s normalised; æ and ę as the printer sets them; u/v and i/j as printed; printed marginal rubrics given as {marg. *…*} at the line beside which they stand. Blocks lettered A, B, D–J as excerpted. 85 sic-notes follow the text.*
 
 ## BLOCK A — Tractatus I, Quæstio I, **Dubium VI**
 ### *An ut revelatio sit objectum formale fidei debeat esse immediata, an vero sufficiat mediata; consequenter an propositio, quæ non est in se revelata sed tantum sequitur ex revelata, sit de fide.*
@@ -66,7 +66,7 @@ positiones definit, tantum declarat illas esse certas; contrarias verò erroneas
 
 ## BLOCK B — Tractatus I, Quæstio I, **Dubium IX**
 ### *An Fidei possit subesse falsum.*
-**PDF 41–46 = printed 21–26.** *(The commission specified PDF 41–44 = printed 21–24; but the dubium in fact runs on to the foot of col. a and the head of col. b of printed p. 26, where it ends immediately before* DUBIUM. X. *Pages 25–26 were therefore rendered from the source PDF at the same 400 dpi and are transcribed here so that the block runs "heading to the end, immediately before DUBIUM X." as instructed. See sic-note B-1.)* Running heads verified: p. 21 *De fide Theologica & ejus objecto.*; p. 22 *Tractatus Primus*; p. 23 *De fide Theologica & ejus objecto.*; p. 24 *Tractatus Primus*; p. 25 *De fide Theologica & ejus objecto.*; p. 26 *Tractatus Primus*.
+**PDF 41–46 = printed 21–26.** *(The dubium ends at the head of col. b of printed p. 26, immediately before* DUBIUM. X. *See sic-note B-1.)* Running heads verified: p. 21 *De fide Theologica & ejus objecto.*; p. 22 *Tractatus Primus*; p. 23 *De fide Theologica & ejus objecto.*; p. 24 *Tractatus Primus*; p. 25 *De fide Theologica & ejus objecto.*; p. 26 *Tractatus Primus*.
 
 ---
 
@@ -254,7 +254,7 @@ Resp. neg. ut probari potest ex jam dictis: probari etiam potest ex decreto Leon
 
 ## BLOCK F — Tractatus I, Quæstio II, **Dubium VII**
 ### *An possit Pontifex errare in Canonizatione item in Beatificatione Sanctorum.*
-**PDF 85–86 = printed 65–66.** *(The commission gave PDF 85–87 = printed 65–67; but the dubium ends at the foot of col. b of printed p. 66, with the catchword* Dub. 8. *DUBIUM VIII begins at the head of col. a of printed p. 67 — see sic-note F-1.)* Running heads verified: p. 65 *De Ecclesiâ.*; p. 66 *Tractatus Primus*.
+**PDF 85–86 = printed 65–66.** *(The dubium ends at the foot of col. b of printed p. 66, with the catchword* Dub. 8. *DUBIUM VIII begins at the head of col. a of printed p. 67 — see sic-note F-1.)* Running heads verified: p. 65 *De Ecclesiâ.*; p. 66 *Tractatus Primus*.
 
 ---
 
@@ -366,7 +366,7 @@ Porrò depositio Pontificis in casu hæresis seu potius declaratio quâ declarat
 
 ## BLOCK I — Tractatus I, Quæstio III, **Dubium IV**
 ### *An Concilium generale habeat authoritatem infallibilem non accedente authoritate Pontificis.*
-**PDF 98–100 = printed 78–80.** *(The commission gave PDF 98–99 = printed 78–79; but the dubium runs on across the page-turn and ends two lines into col. b of printed p. 80, immediately before* QUÆSTIO IV. *Printed p. 80 was rendered from the source PDF at the same 400 dpi and is transcribed here — see sic-note I-1.)* Running heads verified: p. 78 *Tractatus Primus*; p. 79 *De Authoritate Concilii.* [the Quæstio-III recto head]; p. 80 *Tractatus Primus*.
+**PDF 98–100 = printed 78–80.** *(The dubium runs on across the page-turn and ends two lines into col. b of printed p. 80, immediately before* QUÆSTIO IV. *See sic-note I-1.)* Running heads verified: p. 78 *Tractatus Primus*; p. 79 *De Authoritate Concilii.* [the Quæstio-III recto head]; p. 80 *Tractatus Primus*.
 
 ---
 
@@ -432,7 +432,7 @@ Resp. negan. conseq. sed tenebitur sequi majorem evidentiam credibilitatis: nam 
 
 ## BLOCK J — one paragraph: *Resp. omnem hæreticum esse schismaticum…*
 ### Quæstio on heresy and schism (Q. …, Dubium III, immediately before DUBIUM IV *Quibus pœnis afficiantur hæretici*)
-**PDF 182 = printed 162.** Running heads verified: p. 162 (verso) *Tractatus Primus*; the facing rectos (pp. 161, 163) read *De Hæresis.* **The commission described this as "Tractatus III"; the page in fact stands in Tractatus I (De Fide), in its treatment De Hæresi — see sic-note J-1.**
+**PDF 182 = printed 162.** Running heads verified: p. 162 (verso) *Tractatus Primus*; the facing rectos (pp. 161, 163) read *De Hæresis.* **The page stands in Tractatus I (De Fide), in its treatment De Hæresi — see sic-note J-1.**
 
 ---
 
@@ -452,13 +452,13 @@ Petes, quid ergo sit schisma.
 
 # SIC-NOTES
 
-Every reading below was checked against the 400 dpi page image at 2.4×–10× magnification with the crop tool. Where the machine OCR layer (`Theologia.ocr.txt`) differs, the **image** has been followed and the disagreement is recorded. "**Uncertain**" marks the readings a reader should re-check against the original.
+Every reading below was checked against the 400 dpi page image at 2.4×–10× magnification. Where the machine OCR layer differs, the **image** has been followed and the disagreement is recorded. "**Uncertain**" marks the readings a reader should re-check against the original.
 
 ## Whole-book / material
 
 - **W-1.** Every page of the digital surrogate carries the "Digitized by Google" watermark across the foot. Not transcribed.
 - **W-2.** Signature marks at the foot of the page are not transcribed. Those observed on the transcribed leaves: **B3** (p. 13), **D** (p. 25), **H2** (p. 59), **H3** (p. 61), **I** (p. 65), **I 2** (p. 67), **I 3** (p. 69).
-- **W-3.** Catchwords at the foot of each page are not transcribed. Those that bear on the reconstruction of a block are noted individually (A-13, D-13, F-7, G-6, H-5).
+- **W-3.** Catchwords at the foot of each page are not transcribed. Those that bear on the reconstruction of a block are noted individually (D-13, F-7, G-6, H-5).
 - **W-4.** Several leaves show a heavy black band across the foot of the scan — the edge of the tightly opened volume: pp. 12, 61, 62, 65, 71, 78, 162. No text is lost on any of them.
 - **W-5.** Light show-through from the reverse is visible on pp. 60, 68 and 88; nowhere does it obscure a reading.
 - **W-6.** The printer's terminal-numeral practice is inconsistent and is preserved throughout: a descending **J** for a final I (DUBIUM **VJ**, p. 12; DUBIUM **VIJ**, p. 65), but a plain I elsewhere (DUBIUM VIII, p. 67; DUBIUM IX, p. 69), and twice a wrong-sort capital **L** (A-2, E-4).
@@ -477,13 +477,12 @@ Every reading below was checked against the 400 dpi page image at 2.4×–10× m
 - **A-9.** p. 15 col. b: between "non" and "tamen ita definit" stands a small raised mark; at 2.2× it is an ink speck or broken sort, **not** punctuation. Transcribed as a plain space.
 - **A-10.** p. 15 running head reads **"De fide Teologica & ejus objecto."** — *Teologica* without the h, where pp. 13, 21, 23, 25 read *Theologica*. Retained.
 - **A-11.** p. 16 col. a: a small mark stands between "talis" and "foret consecutivè"; taken as an ink speck and not transcribed.
-- **A-12.** p. 12 heading: the heading as printed inserts an **&** ("mediata; **&** consequenter") that the commission's quotation of the title omits. The printed form is given.
-- **A-13.** Image supplied: PDF 32 (printed 12) was **not** among the images provided; it was rendered from the source PDF at the same 400 dpi so that the block could begin at the dubium heading as instructed.
-- **A-14.** Silent expansions in this block: *revelatū* → revelatum (marginal rubric, p. 13); *dā net* → damnet (p. 15).
+- **A-12.** p. 12 heading: the heading as printed inserts an **&** ("mediata; **&** consequenter") that the title at the head of this block omits. The printed form is given in the text.
+- **A-13.** Silent expansions in this block: *revelatū* → revelatum (marginal rubric, p. 13); *dā net* → damnet (p. 15).
 
 ## Block B (printed 21–26)
 
-- **B-1.** **Extent corrected.** The commission gave PDF 41–44 = printed 21–24. The dubium in fact runs on and ends at the head of col. b of printed **p. 26** ("…& tandem à fide totaliter deficiant."), immediately before *DUBIUM. X.* Printed pp. 25–26 (PDF 45–46) were rendered from the source PDF at 400 dpi and are transcribed, so that the block runs "heading to the end" as instructed. Running heads on the added leaves verified: p. 25 *De fide Theologica & ejus objecto.*, p. 26 *Tractatus Primus*.
+- **B-1.** The dubium ends at the head of col. b of printed **p. 26** ("…& tandem à fide totaliter deficiant."), immediately before *DUBIUM. X.*
 - **B-2.** p. 21 col. a: "quia habitus non fertur **iu** aliquod objectum" — a **turned n** (*iu* for *in*). Verified at 2.5×. Retained; the OCR normalises to "in".
 - **B-3.** p. 21 col. a: "ratio **est**;" — the *st* ligature is heavily inked and can be misread as "eit" (as it nearly is in the OCR). The ligature is certain at 2.5×.
 - **B-4.** p. 24 col. a: "dans **elëmosinam** alicui pauperi" — the third letter carries a **diaeresis**; this is the printer's form for *eleemosynam*. Retained exactly.
@@ -522,7 +521,7 @@ Every reading below was checked against the 400 dpi page image at 2.4×–10× m
 
 ## Block F (printed 65–66)
 
-- **F-1.** **Extent corrected.** The commission gave PDF 85–87 = printed 65–67. The dubium in fact ends at the foot of col. b of printed **p. 66** (catchword *Dub. 8.*), and DUBIUM VIII opens col. a of printed p. 67 — which is Block G. Block F is therefore printed 65–66.
+- **F-1.** The dubium ends at the foot of col. b of printed **p. 66** (catchword *Dub. 8.*), and DUBIUM VIII opens col. a of printed p. 67 — which is Block G. Block F is therefore printed 65–66.
 - **F-2.** p. 65: the dubium number is set **VIJ.** (see W-6).
 - **F-3.** p. 66 col. a: "celebrandum & colendum ab **omnibes** fidelibus" — printer's error for *omnibus*. Verified at 3×. Retained; the OCR silently normalises.
 - **F-4.** pp. 65–66: the rubric *Non potest Pontifex errare in Canonizatione SS.* is split across the page-turn ("…in Canoni-" in the outer margin of p. 65, "zatione SS." in the outer margin of p. 66).
@@ -551,7 +550,7 @@ Every reading below was checked against the 400 dpi page image at 2.4×–10× m
 
 ## Block I (printed 78–80)
 
-- **I-1.** **Extent corrected.** The commission gave PDF 98–99 = printed 78–79. The dubium in fact ends **two lines into col. b of printed p. 80**, immediately before *QUÆSTIO IV. — De Scripturâ Canonicâ.* Printed p. 80 (PDF 100) was rendered from the source PDF at 400 dpi and is transcribed, so that the block runs to the end as instructed. Running head of the added leaf verified: p. 80 *Tractatus Primus*.
+- **I-1.** The dubium ends **two lines into col. b of printed p. 80**, immediately before *QUÆSTIO IV. — De Scripturâ Canonicâ.*
 - **I-2.** p. 78: the rubric *Concilij generalis decreta non sunt infallibilia nisi à Pontifice confirmata sint.* is split between the **outer (left)** margin at the **foot** of the page ("Concilij generalis") and the **inner (right)** margin at the **head** of the page (the remaining seven lines). This is the same expedient as at p. 60 (D-3).
 - **I-3.** p. 78 marginal: *Concilij* is set with a **terminal j** (the italic marginal fount's form for final -ii), whereas the roman body type sets *Concilii*. Both retained as printed, per the u/v–i/j convention.
 - **I-4.** p. 78 col. b: "sess. 2. **il lius** Concilii" — *illius* is broken by loose quadding. Retained with the space. Verified at 3×.
@@ -565,7 +564,7 @@ Every reading below was checked against the 400 dpi page image at 2.4×–10× m
 
 ## Block J (printed 162)
 
-- **J-1.** **Tractate mis-assigned in the commission.** The passage was described as "Tractatus III". It is not: printed p. 162 stands in **Tractatus I** (*De Fide*), in its treatment *De Hæresi*. The verso head reads *Tractatus Primus* and the facing rectos (pp. 161, 163) read *De Hæresis.* In this edition Tractatus II (*De Spe*) begins around PDF 194 and Tractatus III (*De Charitate*) around PDF 238 — both far beyond p. 162.
+- **J-1.** **Place in the book.** Printed p. 162 stands in **Tractatus I** (*De Fide*), in its treatment *De Hæresi*. The verso head reads *Tractatus Primus* and the facing rectos (pp. 161, 163) read *De Hæresis.* In this edition Tractatus II (*De Spe*) begins around PDF 194 and Tractatus III (*De Charitate*) around PDF 238 — both far beyond p. 162.
 - **J-2.** p. 162: no marginal rubric stands beside the transcribed paragraph. The dubium heading later on the same page is "DUBIUM IV. / *Quibus pœnis afficiantur hæretici.*"
 - **J-3.** p. 162: the recto running head of this section is set *De Hæresis.* (thus, with the genitive-looking form) — noted as the printer sets it.
 - **J-4.** p. 162 col. a: the paragraph is set without abbreviation or damage; the reading is secure throughout at 2×.
@@ -582,7 +581,7 @@ No other contraction types occur — no *q̄*, no *p̄*, no *ꝓ*, no nomina sac
 
 ## Systematic image / OCR disagreements
 
-The machine layer at `/mnt/d/0_Projects/upa-more/treatises/READY13/Theologia.ocr.txt` was used only as a cross-check; the images are authoritative throughout. Its recurrent faults, observed across all nine blocks:
+The machine layer was used only as a cross-check; the images are authoritative throughout. Its recurrent faults, observed across all nine blocks:
 
 - **(a) Accents dropped.** It records none of the printed accents (*verò, quòd, humanâ, divinâ, sæpè, adeòque, quándo, à, è*). Every accent in this transcript comes from the image.
 - **(b) Printer's errors silently normalised.** It "corrects" *qnælibet, aitera, iu, qnod, omnibes, Qantum, Scriptuta, gerale, infallibiter, Scientia, IL., QUÆSIO* — precisely the readings this transcript is meant to preserve.
