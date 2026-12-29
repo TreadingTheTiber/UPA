@@ -8,11 +8,13 @@
 
 - *Translation of the original text performed by AI (o1-2024-12-17).*
 
+- *One paragraph (p. 257) corrected from the page image (claude-opus-5-6).*
+
 - *First printed at Rieti in 1732 ([record](http://id.sbn.it/bid/BVEE111236)). This text is from the second printing, Rieti 1737.*
 
-- *Last Edit: April 1, 2025.*
+- *Last Edit: December 29, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.1*
 
 - *Selection pages: 253–263*
 
@@ -24,9 +26,9 @@
 
 Furthermore, the Church must be certain that she cannot be deceived by the Pope in matters of faith and must also be certain that the Pope is legitimate and has the infallible assistance of the Holy Spirit. Therefore, there must be on earth a judge who can infallibly determine that the one elected as Pope is truly and legitimately the Pope. **But this judge can only be the Church, to whom Christ entrusted the election of the Pontiff, and consequently He also entrusted to her a certain and infallible judgment regarding the legitimacy of the papal election, whether this is done judicially through a Council or extra-judicially by the common and peaceful acceptance of the Pope. Thus, the Church cannot err in peacefully receiving a Pope elected by the Cardinals, and no exception can be raised against a legitimately elected and accepted Pope.**
 
-It must be noted, to remove all ambiguity, that no exception can be brought against the election of a Pope peacefully received by the Church not because the consensus or acceptance of the Church is itself an election or by its force can elect one who was not elected, for the faculty of election belongs only to the Cardinals; nor because the consent or acceptance of the faithful acts as a confirmation of the election, for a papal election does not require confirmation; nor because the value of the election depends on the consent and acceptance of the people, since a pope canonically elected by the Cardinals is already a true and legitimate Pope by virtue of that election alone, prior to the acceptance by the Church.
+It must be noted, to remove all ambiguity, that no exception can be brought against the election of a Pope peacefully received by the Church not because the consensus or acceptance of the Church is itself an election or by its force can elect one who was not elected, for the faculty of election belongs only to the Cardinals; nor because the consent or acceptance of the faithful acts as a confirmation of the election, for a papal election does not require confirmation; nor because the value of the election depends on the consent and acceptance of the people, since a pope canonically elected by the Cardinals is already a true and legitimate Pope by virtue of that election alone, prior to the acceptance by the Church, and has entire and full authority, by the chapter *In nomine Domini* (dist. 23) and the chapter *Si quis pecunia* (dist. 63);
 
-**Rather, the faithful consensus and the total acceptance by the Church is an infallible manifestation that the election was valid; it infallibly proves its value a posteriori.** Hence, given the infallibility of this acceptance, no exception can be raised against it. Nor does it matter that, despite the infallibility of the Church’s judgment in the peaceful reception of the Pope, one might think there is still room for an exception against a Pope elected and received by the Church, not indeed in the forum of conscience and before God, but only in the external forum, so that the election might be invalidated there.
+**but because this consensus of the faithful and acceptance by the whole Church is an infallible effect of a valid election, and infallibly proves its validity a posteriori.** Hence, given the infallibility of the election, no exception can be raised against it. Nor does it matter that, despite the infallibility of the Church’s judgment in the peaceful reception of the Pope, one might think there is still room for an exception against a Pope elected and received by the Church, not indeed in the forum of conscience and before God, but only in the external forum, so that the election might be invalidated there.
 
 I say this does not stand, because neither in the internal nor in the external forum, once the election and peaceful reception of the Pope by the Church is established, can any exception be given. There should be no doubt whatsoever about the truth of a papal election, because the Church needs certain faith, without any fear that the elected person is not simply the true Pope, and that his acts are infallible. This could not be verified if there were the slightest room for exception. I admit that before the election and peaceful reception of the Pope it is possible to raise an exception both in law and in fact against him; but because the papal election is carried out by the special guidance of the Holy Spirit, and because the Church cannot err in accepting the living rule of faith (which the Pope is), once a legitimate papal election and acceptance has occurred, no exception can be raised—neither in the internal nor the external forum.
 
@@ -78,8 +80,8 @@ I respond that if this defect is entirely certain and notorious, an exception ca
   "editors": [],
   "publication_place": "Reate (Rieti)",
   "chicago_citation": "Camarda, Antonino Seraphino. *Constitutionum Apostolicarum una cum Caeremoniali Gregoriano de pertinentibus ad electionem Papae: Synopsis accurata et plana*. Reate: Apud Angelum Mancin Typographum Episcopalem, 1737.",
-  "last_edit": "April 1, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "253–263",
   "OCR_by": "o1-2024-12-17",
   "translation_by": "o1-2024-12-17",
