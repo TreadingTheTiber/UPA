@@ -1,6 +1,6 @@
 # Jus Ecclesiasticum Universum Brevi Methodo ad Discentium Utilitatem Explicatum seu Lucubrationes Canonicae in Quinque Libros Decretalium Gregorii IX Pontificis Maximi (*The Entire Body of Ecclesiastical Law Explained by a Brief Method for the Benefit of Learners, or Canonical Dissertations on the Five Books of the Decretals of Pope Gregory IX*)
 
-**by Franz Xaver Schmalzgrueber, S.J., 1845**
+**by Franz Xaver Schmalzgrueber, S.J., 1710**
 
 [Online Location of Text Here](https://archive.org/details/pt1jusecclesiast01schm/page/372/mode/2up)
 
@@ -31,7 +31,7 @@
   "excerpt_title": "Title VI, Section X",
   "author": "Franz Xaver Schmalzgrueber",
   "author_anglicized": "Francis Xavier Schmalzgrueber, S.J.",
-  "year_written": "before 1735 (the author lived 1663–1735); 1845 is the year of this Roman edition",
+  "year_written": "1710 (first printed in the author's Judex Ecclesiasticus, Ingolstadt 1710, pp. 193-198; this text is from the Rome edition of 1845)",
   "year_published": "1845",
   "volume": "I",
   "edition": "Editio Romana",
