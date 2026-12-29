@@ -1,6 +1,6 @@
 | *Latin* | | *English* |
 |-------|---|--------|
-| # QUÆSTIO III. | | # QUESTION III. |
+| **QUÆSTIO III.** | | **QUESTION III.** |
 | *Sitne de Fide, Clementem XI. esse verum Christi Vicarium?* | | *Is it a matter of Faith that Clement XI is the true Vicar of Christ?* |
 | I. EX dictis sequitur resolutio hujus celeberrimæ quæstionis. An scilicet sit objectum materiale fidei ista veritas, quod Clemens XI. sit verus Papa, & Petri successor? Communiter affirmant apud Amic. disp. 3. sect. 5. contra Cajet. 2. 2. quæst. 1. art. 3., Bagnes, Canum, Cordubam. | | I. FROM what has been said follows the resolution of this most celebrated question. Namely, whether this truth—that Clement XI is the true Pope and successor of Peter—is a material object of faith? This is commonly affirmed — the defenders being cited in Amicus [Franciscus Amicus], disputation 3, section 5 — against Cajetan [Thomas de Vio Cajetan] in his commentary on the Summa Theologica II-II, question 1, article 3, Báñez [Domingo Báñez], Cano [Melchor Cano], and Córdoba [Antonio de Córdoba]. |
 | Dicendum itaque, esse materiale Fidei objectum, quod Clemens XI. sit verus Christi Domini Vicarius. | | It must therefore be said that it is a material object of Faith that Clement XI is the true Vicar of Christ our Lord. |

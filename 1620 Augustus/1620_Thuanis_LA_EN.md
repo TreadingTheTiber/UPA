@@ -1,6 +1,6 @@
 | *Latin* | | *English* |
 |-------|---|--------|
-| ## HISTORIARUM LIB CXXXI. | | ## HISTORIES, BOOK CXXXI. |
+| **HISTORIARUM LIB CXXXI.** | | **HISTORIES, BOOK CXXXI.** |
 | TOM. VI. | | TOME VI. |
 | CIƆ IƆCIV. | | 1604. |
 | HENRICUS IV. | | HENRY IV. |
