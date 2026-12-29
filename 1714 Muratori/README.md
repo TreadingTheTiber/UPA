@@ -1,18 +1,20 @@
 # Lamindi Pritanii de Ingeniorum Moderatione in Religionis Negotio (*On the Moderation of Reason in Religious Matters*)
 
-**by Ludovico Antonio Muratori (Pseudonym "Lamindi Pritanii") (Louis Anthony Muratori), 1714**
+**by Ludovico Antonio Muratori (Pseudonym "Lamindi Pritanii") (Louis Anthony Muratori), 1714; with his defences of 1717**
 
-[Online Location of Text Here](https://archive.org/details/bub_gb_c_qOXhVIF8AC/page/134/mode/2up)
+[Online Location of Text Here](https://archive.org/details/bub_gb_c_qOXhVIF8AC/page/134/mode/2up); [Defences of 1717](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n82)
 
 - *OCR of the original text by AI (claude-sonnet-4-5-20250929).*
 
 - *Translation of the original text performed by AI (claude-sonnet-4-5-20250929).*
 
-- *Last Edit: November 17, 2025.*
+- *Passages of 1717 (Italian) transcribed from page images and translated by AI (claude-opus-5-6).*
 
-- *Version: 1.0*
+- *Last Edit: December 29, 2026.*
 
-- *Selection pages: 134-142*
+- *Version: 1.1*
+
+- *Selection pages: 134-142; Opere X/2 (1770): VIII–IX, XI, 29–42*
 
 - *A Lutheran answer to this chapter: [Chladni and Werner, 1717](https://github.com/TreadingTheTiber/UPA/tree/main/1717%20Chladni%20%26%20Werner).*
 
@@ -38,27 +40,45 @@ Evidence, however, as I have said, is of one kind Natural, of another Moral. To 
 
 [...]
 
+## Lettera a Monsignor Battelli, 2 March 1717 (*Opere*, tomo X, parte II, Arezzo 1770, pp. VIII–IX)
+
+Printed pp. [VIII](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n11), [IX](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n12); date and address on p. [XI](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n14). *Muratori's letter in Italian, on the complaints made at Rome against the* De ingeniorum moderatione.
+
+{p. VIII} [...] Secondly: it is indeed true that I have inclined to hold that it is not of divine faith to believe that such a Pope is the true Pope. But please observe that I have spoken of it with all modesty, and with submitting my every sentiment to the Holy See, since it is a question not yet decided. See Lib. I. Cap. XVIII. pag. 147. But why let oneself be carried into such an opinion? Not indeed from little affection for that Sky of yours, but precisely because I believe that, when my reasons are weighed with all love of the truth, it ought to be welcome there that I have spoken thus. For if the contrary opinion were admitted, one of the firm principles of Roman Catholic Theology would be thrown down, which lays down that there are not, and cannot be admitted in the Church of God, new articles of Faith: See Lib. I. Cap. XIII. pag. 101. and Cap. XVI. pag. 134. Besides this, **in such an opinion I have followed the Decrees of a Supreme Pontiff, namely of Paul IV.**, and if one had not to hold thus, it seems to me that the Maimbourgs and others could object to us that that Pope erred in dogma, and in a dogma pronounced from the Chair. The same holds for the canonization of the Saints, and for so many other facts: on which I beg you to reflect that into articles of Faith there can never fall either falsity or change, and consequently, if {p. IX} it were of faith that such a canonized Saint was in Heaven, and such a Pope a true Pope, these truths would be most indubitable, and always immutable. But it is not impossible that it be found in time that that canonized person was not a true Saint, and **Paul IV. likewise puts it as not impossible to discover to be a favorer of heresy one already elected, and recognized as Pope, in which case He declares him to be not a true Pope**, besides that the Theologians grant that a Pope can fall privately into Heresy, and thereby cease to be the successor of St. Peter. Therefore neither the one nor the other of these Propositions can be asserted as an article of Faith.
+
+## Risposta alle Osservazioni critiche di Monsignor Giusto Fontanini, 1717 (*Opere*, tomo X, parte II, Arezzo 1770, pp. 29–42)
+
+Printed pp. [29](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n72), [30](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n73), [31](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n74), [32](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n75), [33](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n76), [34](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n77), [35](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n78), [36](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n79), [37](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n80), [38](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n81), [39](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n82), [40](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n83), [41](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n84), [42](https://archive.org/details/bub_gb_69z35JQxeJYC/page/n85). *Fontanini's remark on p. 153 of the* De ingeniorum moderatione*, and Muratori's reply in Italian, in which he calls himself Pritanio (Pritanius).*
+
+{p. 29} OBSERVATIONS. Pag. 153. He spreads himself in showing that today this proposition: *Clement XI. is the true Roman Pontiff, does not pertain to Faith*. His reason is this, pag. 155.: *because it depends on a Fact, of whose truth we are in no way taught from Heaven.*
+
+{p. 34} [...] Evidence and Certainty, either Moral or Physical, suffices to save everything here. It suffices to form this argument in the present question, and so in proportion in so many other like ones. *We are bound to believe with Faith all that which is decreed by the Infallible Ministers of God, that is, by the true Successors of {p. 35} St. Peter, and by the true General Councils, whenever we evidently know that those are true Popes, and these legitimate General Councils, and that this has been decreed by them.* ***But we with Evidence and Certainty know that that man is the true Pope, that that is a true Council, and we cannot deny it to our conscience;*** *and likewise we know that that has been decreed by them as of Faith. Therefore we must believe with Faith this or that Decree made by them in a matter of Dogma.* [...]
+
+{p. 37} [...] Nay, another particular is well to be observed, which altogether justifies it from every suspicion of temerity: namely, that Pritanius maintains nothing else but that the aforesaid Proposition *does not IMMEDIATELY pertain to Faith*. And thereby he leaves room to hold that *it pertains Mediately*, as he has {p. 38} also insinuated at pag. 159. and foll.; and he comes to say that **whoever should deny such a Proposition can be called, if not a Heretic, at least a Schismatic.** [...]
+
+{p. 39} [...] Pope Stephen VII., not as a private person, but as Pope, and in the Roman Council, declared that Formosus, although before then recognized by all as legitimate Pope, had not been such. **Paul IV. too, cited by Pritanius at pag. 156., solemnly declared in a Bull of his that the case could occur that one elected and enthroned as Pope, for whatever time he had enjoyed the Papacy, should be discovered not to have been, nor to be, a true Pope.** I omit to mention other Popes, and those especially who were deposed in 1044. and 1046. I omit to recall the opinion of those who admit that the Pope can become a Heretic, in which case they hold him to have immediately fallen from the Papacy. Let us stand firm on the Decisions of the two aforesaid Supreme Pontiffs. If we should wish the Proposition which is now in the field to be of Faith, Heaven {p. 40} and Earth might well fall; but it could never be that a Pope elected and enthroned was not a true Pope. And yet those two Popes taught the contrary. Therefore, if that Proposition were admitted today as an Article of Faith: what else will the enemies, or the lukewarm friends, of the Holy See say, but that two Popes will have clearly erred in a matter pertaining to Divine Faith? So let the Censor finally see, and let others see, whether Pritanius in his Work serves well, or ill, the interests of the Holy See. The Opinion of the said Pritanius is useful, nay necessary, to It. [...]
+
 ```json
 {
   "title_original_long": "Lamindi Pritanii de Ingeniorum Moderatione in Religionis Negotio",
   "title_english_long": "On the Moderation of Reason in Religious Matters",
   "title_original_short": "De Ingeniorum Moderatione",
   "title_english_short": "On Moderation of Reason",
-  "excerpt_title": "Caput Decimum Octavum",
+  "excerpt_title": "Caput Decimum Octavum; Letter to Msgr. Battelli (1717); Reply to the Osservazioni critiche of Giusto Fontanini (1717)",
   "author": "Ludovico Antonio Muratori",
   "author_anglicized": "Louis Anthony Muratori",
-  "year_written": "1714",
-  "year_published": "1727",
+  "year_written": "1714; 1717",
+  "year_published": "1727; 1770",
   "volume": "n/a",
-  "edition": "Editio precedentibus accuratior, & castigatior",
+  "edition": "Editio precedentibus accuratior, & castigatior; Opere, tomo X, parte II, Arezzo, Michele Bellotti, 1770",
   "editors": ["n/a"],
   "publication_place": "Venetiis",
   "chicago_citation": "Pritanii, Lamindi. De Ingeniorum Moderatione in Religionis Negotio. Venetiis: Apud Sebastianum Coleti, 1727.",
-  "last_edit": "November 17, 2025",
-  "version": "1.0",
-  "selection_pages": "134-142",
-  "OCR_by": "claude-sonnet-4-5-20250929",
-  "translation_by": "claude-sonnet-4-5-20250929",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
+  "selection_pages": "134-142; Opere X/2 (1770): VIII-IX, XI, 29-42",
+  "OCR_by": "claude-sonnet-4-5-20250929; 1717 passages: claude-opus-5-6",
+  "translation_by": "claude-sonnet-4-5-20250929; 1717 passages: claude-opus-5-6",
   "url": "https://archive.org/details/bub_gb_c_qOXhVIF8AC/page/134/mode/2up"
 }
 ```
