@@ -413,8 +413,8 @@ citation formulae rather than contracted words.
 1. **fol. 4v** — `Romanus Puntifex uicarius esse Christi` — **`Puntifex` sic**, for *Pontifex*.
    Verified at 6× magnification; the *u* is unambiguous, no macron. The OCR layer reads the same.
    (Translated simply as "the Roman Pontiff".)
-2. **fol. 4v** — the chapter's opening sentence reads `CIRCA authoritatem uero condentium hoc
-   **derretum** aduertendum est…` — **`derretum` sic**, for *decretum*. Verified at 7×; the double
+2. **fol. 4v** — the chapter's opening sentence reads `CIRCA authoritatem uero condentium hoc`
+   **`derretum`** `aduertendum est…` — **`derretum` sic**, for *decretum*. Verified at 7×; the double
    *r* is unmistakable. (This falls just outside the excerpt translated, but is recorded because it
    bears on the printer's accuracy in this forme.) The OCR layer reads the same.
 3. **fol. 5r** — `Cardinalis sante crucis` — **`sante` sic**, for *sanctæ* (Marcello Cervini,
@@ -536,15 +536,15 @@ citation formulae rather than contracted words.
     error), `sungi` for `fungi`, `impersecta`/`impersectio` for `imperfecta`/`imperfectio`,
     `mortiserum` for `mortiferum`, `secerint` for `fecerint`. Each of the following was re-verified
     on the image at 6–8×, and the **image reading** is the one translated:
-    * fol. 4v `causa **fuit** diuturna quædam ægritudo` (OCR `suit`) — "the cause was a certain long
+    * fol. 4v `causa` **`fuit`** `diuturna quædam ægritudo` (OCR `suit`) — "the cause was a certain long
       illness";
-    * fol. 144v `hunc uel illum rite suo **fungi** ministerio` (OCR `sungi`) — the *f* crossbar is
+    * fol. 144v `hunc uel illum rite suo` **`fungi`** `ministerio` (OCR `sungi`) — the *f* crossbar is
       plainly visible and contrasts with the long-*s* of `suo` two letters earlier — "that this or
       that man duly performs his ministry";
-    * fol. 200r `certitudo scientię comparata ad certitudinem fidei **imperfecta** est` and
-      `**imperfectio** est, & debilitas fidei` (OCR `impersecta`, `impersectio`) — "is imperfect",
+    * fol. 200r `certitudo scientię comparata ad certitudinem fidei` **`imperfecta`** `est` and
+      **`imperfectio`** `est, & debilitas fidei` (OCR `impersecta`, `impersectio`) — "is imperfect",
       "is an imperfection";
-    * fol. 5r `& expensa **fuerunt** ab omnibus Concilij patribus` (OCR `suerunt`) — "was… weighed by
+    * fol. 5r `& expensa` **`fuerunt`** `ab omnibus Concilij patribus` (OCR `suerunt`) — "was… weighed by
       all the Fathers of the Council".
 27. **fol. 144v line 1** — OCR `& factum de eis dubitare`; image **`& fatuum de eis dubitare`**
     (verified at 1.6×; *fatuum* is also what the sense requires — "they would think it stupid and
@@ -554,7 +554,7 @@ citation formulae rather than contracted words.
 29. **fol. 144v** — OCR `Tameti enim hunc uel illum`; image **`Tametsi enim…`** — "For although…".
 30. **fol. 4v** — OCR `non quoscuius`; image **`non quosuis`** (word divided `quos-|uis` across
     lines) — "not just anyone".
-31. **fol. 199v** — OCR (in the surviving fragment) `quique **uere** diligit ipsum` without accent;
+31. **fol. 199v** — OCR (in the surviving fragment) `quique` **`uere`** `diligit ipsum` without accent;
     the image has the **grave accent**, `uerè`. Similarly `quàm`, `palàm`, `Nónne` all carry printed
     accents that the OCR drops. Cf. fol. 216r `consecrare uerè Eucharistiam`, accent verified at 6×.
     (The accents are prosodic marks only and have no counterpart in the English.)

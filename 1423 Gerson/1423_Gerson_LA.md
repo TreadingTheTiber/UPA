@@ -4,7 +4,7 @@
 
 [Online Location of Text Here](https://archive.org/details/JoannisGersoniiOperaOmnia17061/page/n235)
 
-- *Transcribed from* Joannis Gersonii Opera omnia*, ed. L. Ellies du Pin, [vol. 1](https://archive.org/details/JoannisGersoniiOperaOmnia17061) (Antwerp 1706) and [vol. 2](https://archive.org/details/IoannisGersoniiOperaOmnia17282) (1728 issue), cited by column. Accents are dropped, abbreviations and “&” are expanded, and Du Pin's italics are kept.*
+- *Transcribed from* Joannis Gersonii Opera omnia, *ed. L. Ellies du Pin, [vol. 1](https://archive.org/details/JoannisGersoniiOperaOmnia17061) (Antwerp 1706) and [vol. 2](https://archive.org/details/IoannisGersoniiOperaOmnia17282) (1728 issue), cited by column. Accents are dropped, abbreviations and “&” are expanded, and Du Pin's italics are kept.*
 
 - *Transcription by AI (claude-opus-5-6) from the page images, compared word by word with the machine-read text of the scans.*
 

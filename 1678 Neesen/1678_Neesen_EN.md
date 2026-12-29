@@ -216,7 +216,7 @@ You will ask, whether then pontifical definitions in a matter of faith are not o
 
 {marg. *Whether and how far the decisions of the Pontiffs are of faith.*} I answer: yes; although nevertheless they do not have the same degree of authority with Sacred Scripture and the Apostolic traditions, for the reason that these rest immediately upon divine revelation, but pontifical definitions only mediately, inasmuch namely as they are drawn by a certain and evident consequence from things revealed, that is, from Scripture or tradition. But for this it is necessary that the conclusion to be defined by the Pontiff have on the side of the thing an identity with the things previously revealed, so namely that it have the character of one concept with them; for otherwise the ancient revelation could not reach it, and therefore neither could it be infallibly declared to be of faith.
 
-*[Block E follows immediately: the catchword at the foot of this column is* Petes*.]*
+*[Block E follows immediately: the catchword at the foot of this column is* Petes.*]*
 
 ---
 

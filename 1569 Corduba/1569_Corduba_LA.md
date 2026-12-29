@@ -86,4 +86,4 @@ Similiter sapit fidem hæc propositio.B. Gregor.fuit Papa,quia bene Sequitur.fui
 
 Et talis propositio sapiens fidem, est etiam, & dicitur accedens, & pertinens ad fidem.Hæc Gerson.Turecremata,Gabriel, & alij vbi sup. & Medina de confessione. q. 4. de his etiam videatur, infra.§.8.
 
-*[§ 2 ends. The next paragraph, not transcribed, opens § 3:]* {marg. *§. 3. Propositio de probabilitate fidei.*} Propositio de probabilitate fidei est q̄ ex diffinitis per papam, vel ecclesiam, vel per omnes Doct. sacros, vel scholasticos in reb. fidei, & morum sequitur solū probabiliter, vel in cōsequētia | *(catchword* tia*, continued on p. 152)*
+*[§ 2 ends. The next paragraph, not transcribed, opens § 3:]* {marg. *§. 3. Propositio de probabilitate fidei.*} Propositio de probabilitate fidei est q̄ ex diffinitis per papam, vel ecclesiam, vel per omnes Doct. sacros, vel scholasticos in reb. fidei, & morum sequitur solū probabiliter, vel in cōsequētia | *(catchword* tia, *continued on p. 152)*

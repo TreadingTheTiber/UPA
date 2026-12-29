@@ -30,7 +30,7 @@ Dixi in conclusione:*quando non esset rationabilis causa dubitandi*;quia illa si
 
 ### CONCLVSIO II.
 
-**3.** {marg. In his non requiritur authoritas infallibilis, etiam moraliter.} *NOn requiritur authoritas infallibilis,etiam moraliter in huiusmodi,vt quis aut crędat,aut teneatur credere.*Hęc videtur communis cõtra Connink disp.5.de fide s.1.Patet,quia illi possent moraliter errare in hoc,& mentiri,& potest cognosci,quod possẽt moraliter errare,ac mentiri, etiam tum,cum quis credit ipsis;quia nulla sunt principia , ex quibus vllum ex his impediatur : Vnde etiam,quando quis credit,& tenetur credere propter rationes præcedẽtis conclusionis,adhuc potest habere dubitationem speculatiuam de veritate rei,quam credit.
+**3.** {marg. In his non requiritur authoritas infallibilis, etiam moraliter.} *NOn requiritur authoritas infallibilis,etiam moraliter in huiusmodi,vt quis aut crędat,aut teneatur credere*.Hęc videtur communis cõtra Connink disp.5.de fide s.1.Patet,quia illi possent moraliter errare in hoc,& mentiri,& potest cognosci,quod possẽt moraliter errare,ac mentiri, etiam tum,cum quis credit ipsis;quia nulla sunt principia , ex quibus vllum ex his impediatur : Vnde etiam,quando quis credit,& tenetur credere propter rationes præcedẽtis conclusionis,adhuc potest habere dubitationem speculatiuam de veritate rei,quam credit.
 
 *Obiicies* pro Connink:Quæ creduntur fide diuina,debent credi certò, & absque dubio: sed non possunt sic credi dependenter à propositione,quæ cognoscitur nõ esse,saltem moraliter,infallibilis: ergo debet propositio cognosci,vt talis,vt aliquis credat, aut teneatur credere fide diuina.
 
@@ -38,7 +38,7 @@ Dixi in conclusione:*quando non esset rationabilis causa dubitandi*;quia illa si
 
 ### CONCLVSIO III.
 
-**4.** {marg. Necessaria est aliqua regula infallibilis, qua cognoscantur mysteria fidei esse reuelata.} *NEcessaria est aliqua regula infallibilis proponẽdi ea,quæ sũt reuelata à Deo vt necessariò credenda cui omnes debent se conformare , quando proponitur ipsis.*Hæc est communis.
+**4.** {marg. Necessaria est aliqua regula infallibilis, qua cognoscantur mysteria fidei esse reuelata.} *NEcessaria est aliqua regula infallibilis proponẽdi ea,quæ sũt reuelata à Deo vt necessariò credenda cui omnes debent se conformare , quando proponitur ipsis*.Hæc est communis.
 
 *Probatur*,quia sine tali facilè posset deficere cognitio sufficiens mysteriorum fidei necessariorum ad salutem , dum aliquis v. g.posset negare Confessionem esse necessariam ad salutem,alius asserere,& paulatim successu temporis contingere posset,vt cõuenientibus in hoc pluribus Doctoribus, pars erronea redderetur magis probabilis ; quod maximè locũ habet in mysteriis,ad quæ cognoscenda non sufficit ratio humana vlla;sed quorum veritas totaliter dependet à reuelatione diuina,facta à Deo antiquitus. *Confirmatur*, quia eo quod nòn conueniant omnes de facto in hac regula,variæ hæreses exortæ sunt, & adhuc continuantur: ergo multo magis exorirentur, & propagarentur, si Deus non prouidisset de huiusmodi regula.
 

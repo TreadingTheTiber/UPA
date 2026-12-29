@@ -38,7 +38,7 @@ Petes III. An, ubi Congregatum est Generale Concilium, electio novi Papae compet
 
 ### PUNCTUM XXVII.
 
-* Quisnam eligi possit in summum Pontificem?*
+*Quisnam eligi possit in summum Pontificem?*
 
 **126.** RESOL. I. Eligi in summum Pontificem valide potest quicunque homo Viator, si modo sit mas, mentis compos, atque fidelis, hoc est, baptizatus, neque haereticus. Ita communis cum Fagnano in *cap. nobis, de Simon. n. 40. & seqq.* ubi ponderans verba *cit. cap. licet 6. h. t.* quibus statuitur ut *ille absque ulla exceptione ab universali Ecclesia Romanus Pontifex habeatur, qui a duabus partibus concordantibus electus fuit, & receptus*: distinguit inter defectus intrinsecos atque substantiales, & inter defectus extrinsecos atque accidentales, aitque contra priores posse quidem etiam in electione Papae exceptionem opponi, non autem contra posteriores; quianempe electio propter priores ex ipso Jure naturali & Divino irritatur, propter posteriores autem ex Jure tantum humano, cujus irritationem quoad Pontificem Jus ipsum sustulit in *cit. cap. Licet*, exceptis iis, quae vel in Corpore Juris, vel extra illud in Constitutionibus pontificiis specialiter inveniuntur expressa, praesertim circa electionis formam, ut patebit.  
 

@@ -20,7 +20,7 @@
 
 **7. (4)** After all these things which Liberius had either done or promised, once sent into exile he brought them all to nothing, writing to the prevaricating Arian heretics who had unjustly passed sentence against the holy and orthodox bishop Athanasius.
 
-**Doubtful letters.** *(Feder's rubric.)* *(Apparatus at this hinge — see the end-section: after* deduxit *the H² corrector inserts* nam tribulationum tedio fatigatus scribit *["worn out by the weariness of his tribulations, he writes"]; after* sententiam *the FH¹H²m1 add* istam*, and H²m2H³H⁴ add* ut exilio absolueretur et hereticae prauitati suum accomodaret assensum *["so that he might be released from exile and accommodate his assent to the heretical depravity"] — the transmission simultaneously softening and sharpening the charge.)* 
+**Doubtful letters.** *(Feder's rubric.) (Apparatus at this hinge — see the end-section: after* deduxit *the H² corrector inserts* nam tribulationum tedio fatigatus scribit *["worn out by the weariness of his tribulations, he writes"]; after* sententiam *the FH¹H²m1 add* istam, *and H²m2H³H⁴ add* ut exilio absolueretur et hereticae prauitati suum accomodaret assensum *["so that he might be released from exile and accommodate his assent to the heretical depravity"] — the transmission simultaneously softening and sharpening the charge.)* 
 
 ## First 'fall' letter — Pro deifico timore, to the Eastern bishops (STATUS: DUBIA; pp. 168–170)
 
