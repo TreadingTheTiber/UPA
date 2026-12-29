@@ -8,6 +8,7 @@
 - *Last Edit: April 3, 2025.*
 - *Version: 1.0*
 - *Selection pages: 54*
+- *Gladstone's own text: [Vaticanism, 1875](https://github.com/TreadingTheTiber/UPA/tree/main/1875%20Gladstone).*
 
 ## Chapter V
 
