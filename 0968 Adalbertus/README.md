@@ -22,7 +22,7 @@ In that same year, Lord Pope Leo died. Then the legates of the Romans, namely Az
 
 [...]
 
-*Note: This contemporary notice — "Tunc ab omni plebe Romana Iohannes, Narniensis ecclesiae episcopus, eligitur et sedi apostolicae pontifex intronizatur" — is the same acceptance-idiom the Formosan dossier employs (see the 0914 Auxilius entry: "the entire world celebrated his renowned name"), and it is cited as such by Franciscus Wasner (see the 1936 Wasner entry), who groups Marinus, Formosus, and John XIII as elections "always justified by the fact of a common and universal election by the people."*
+*Note: This contemporary notice — "Tunc ab omni plebe Romana Iohannes, Narniensis ecclesiae episcopus, eligitur et sedi apostolicae pontifex intronizatur" — is the same acceptance-idiom the Formosan dossier employs (see the 0914 Auxilius entry: "the entire world celebrated his renowned name"), and it is cited as such by Franciscus Wasner (see the 1935 Wasner entry), who groups Marinus, Formosus, and John XIII as elections "always justified by the fact of a common and universal election by the people."*
 
 ```json
 {
