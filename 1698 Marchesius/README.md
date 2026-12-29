@@ -1,6 +1,6 @@
 # De Capite Visibili Ecclesiae (*On the Visible Head of the Church*)  
 
-**by Fr. Dominicus Mariae Marchesius (Fr. Dominic Mary Marchesi), 1698**  
+**by Fr. Dominicus Maria Marchesius (Fr. Dominic Mary Marchesi), 1698**  
 
 [Online Location of Text Here](https://archive.org/details/bub_gb_XcEZHlb2lWoC/page/800/mode/2up)  
 
@@ -8,11 +8,13 @@
 
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*  
 
-- *Last Edit: March 29, 2025.*  
+- *Text and translation compared throughout with the page images and corrected (claude-opus-5-6).*  
 
-- *Version: 1.0*  
+- *Last Edit: December 29, 2026.*  
 
-- *Selection pages: 801-802*  
+- *Version: 1.1*  
+
+- *Selection pages: 801-803*  
 
 ## Disputatio V, Dubium Ultimum (Dub. IV), Sectio II
 
@@ -22,7 +24,7 @@ The second reason for the distinction, which is assigned by our Ferre, lies in t
 
 **And if against this distinction of Master Ferre you should object: The acceptance by which the Church concordantly accepts a newly elected Pontiff, in the more probable opinion which we have followed, renders it a matter of faith that the man whom the Cardinals elected is the Supreme Pontiff; and yet this acceptance is made only by the body of the Church as distinct from the head, for the head himself cannot accept himself as Pope; therefore, the body of the Church as distinguished from the head can establish matters of faith.**
 
-I respond with Master Ferre himself by denying the minor premise. **For the acceptance of the Church, which makes it a matter of faith that the one elected is Pope, also includes the Pope himself. Indeed, it would not be a matter of faith that this man is Pope, and indeed he would not be Pope, unless the one elected accepts himself as Pope; for in accepting himself as Pope, he believes himself to be the true Pope, and thus proceeds to make definitions.**
+I respond with Master Ferre himself by denying the minor premise. **For the acceptance of the Church, by which she makes it a matter of faith that the one elected is Pope, also includes the Pope himself. For it would not be a matter of faith that this man is Pope, and indeed he would not be Pope, unless the one elected accepts himself as Pope; for in accepting himself as Pope, he believes himself to be the true Pope, and thus proceeds to make definitions.**
 
 [...]
 
@@ -33,20 +35,20 @@ I respond with Master Ferre himself by denying the minor premise. **For the acce
   "title_original_short": "De Capite Visibili Ecclesiae",
   "title_english_short": "On the Visible Head of the Church",
   "excerpt_title": "Disputatio V, Dubium Ultimum (Dub. IV), Sectio II",
-  "author": "Fr. Dominicus Mariae Marchesius",
+  "author": "Fr. Dominicus Maria Marchesius",
   "author_anglicized": "Fr. Dominic Mary Marchesi",
-  "year_written": "1698",
+  "year_written": "under Innocent XI (1676-1689)",
   "year_published": "1698",
   "volume": "9",
   "edition": "n/a",
   "editors": [],
   "publication_place": "Rome",
   "chicago_citation": "Marchesius, Domenico. *De Capite Visibili Ecclesiae*, Disputation V, Final Doubt. In *Bibliotheca Maxima Pontificia*, Volume IX. Rome, 1698.",
-  "last_edit": "March 29, 2025",
-  "version": "1.0",
-  "selection_pages": "801-802",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
+  "selection_pages": "801-803",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6",
   "url": "https://archive.org/details/bub_gb_XcEZHlb2lWoC/page/800/mode/2up"
 }
 ```

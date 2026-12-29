@@ -6,21 +6,24 @@
 
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
-- *Last Edit: April 3, 2025.*
-- *Version: 1.0*
+- *Text and translation compared throughout with the page images and corrected (claude-opus-5-6).*
+- *Last Edit: December 29, 2026.*
+- *Version: 1.1*
 - *Selection pages: 436, 554–558*
 
-## Sede Vacante, Chapter 7, Article 1, n. 10–11
+## Sede Vacante, Chapter 4, Article 4, n. 3
 
 **3. Whether a Heretic or a Schismatic or an Excommunicated Person Can Be Elected**
 
-Heretics and schismatics can never be validly elected, since they are not members of the Church in the proper and strict sense. Indeed, they are subjects of the Church because they have been washed with the water of baptism, yet nonetheless they remain outside the mystical Body of Christ due to the guilt of heresy or schism (2). This doctrine, however, must be understood in such a way that the person chosen remains in heresy even after his nomination. For if, once the deed is done, he renounces his heresy or schism, we must undoubtedly consider the election valid.
+Heretics and schismatics can never be validly elected, since they are not members of the Church in the proper and strict sense. Indeed, they are subjects of the Church because they have been washed with the water of baptism, yet nonetheless they remain outside the mystical Body of Christ due to the guilt of heresy or schism. This doctrine, however, must be understood in such a way that the person chosen remains in heresy even after his nomination. For if, once the deed is done, he renounces his heresy or schism, we undoubtedly think that the election will be valid.
 
-There is no doubt that those who are suspended or irregular, as well as “tolerated” excommunicates, can be validly elected. The controversy concerns “to-be-avoided” excommunicates. At first glance, they would seem to be ineligible, since by judicial authority they are separated from the Body of the Church; but upon more careful consideration, it appears they are indeed eligible. This is because such separation or severance from the Mystical Body of Christ entirely depends on ecclesiastical authority, which can curtail or extend it, and likewise determine the effects accompanying it. Since no nullifying clause exists in canon law for such a case, one must necessarily conclude that the election of an excommunicate-to-be-avoided is valid in itself.
+There is no doubt that those who are suspended or irregular, as well as “tolerated” excommunicates, can be validly elected. The controversy concerns “to-be-avoided” excommunicates. At first glance, they would seem to be ineligible, since by judicial authority they have been declared separated from the Body of the Church; but upon more careful consideration, it appears they are indeed eligible. This is because such separation or severance from the Mystical Body of Christ entirely depends on ecclesiastical authority, which can curtail or extend it, and likewise determine the effects accompanying it. Since no nullifying clause exists in canon law for such a case, one must necessarily conclude that the election of an excommunicate-to-be-avoided is valid in itself.
+
+## Sede Vacante, Chapter 7, Article 1, n. 10–11
 
 [...]
 
-Formerly, there existed the faculty of objection against one elected simoniacally according to the Constitution *"Cum tam divino"* of Julius II, and likewise against one elected who was a heretic according to the Constitution "Cum ex Apostolo" of Paul IV. Today, however, no objection whatsoever can be made against one simoniacally elected, since simony, although prohibited by both divine and human law, nevertheless does not invalidate the election.
+Formerly, there existed the faculty of objection against one elected simoniacally according to the Constitution *"Cum tam divino"* of Julius II, and likewise against one elected who was a heretic according to the Constitution "Cum ex Apostolo" of Paul IV. Today no objection whatsoever can be made against one simoniacally elected, since simony, although prohibited by both divine and human law, nevertheless does not invalidate the election.
 
 [...]
 
@@ -60,21 +63,21 @@ Concerning the third argument, there is no reason for us to discuss it, since it
   "title_english_long": "On the Roman Curia According to the Wise Reform of Pius X, Vol. II. On the Roman Curia During the Vacant See",
   "title_original_short": "De Curia Romana",
   "title_english_short": "On the Roman Curia",
-  "excerpt_title": "Sede Vacante, Chapter 7, Article 1, n. 10-11",
+  "excerpt_title": "Sede Vacante, Chapter 4, Article 4, n. 3; Chapter 7, Article 1, n. 10-11",
   "author": "Felix Cappello",
   "author_anglicized": "Felix Cappello",
-  "year_written": "1911",
+  "year_written": "n/a",
   "year_published": "1912",
   "volume": "II",
   "edition": "First Edition",
   "editors": [],
   "publication_place": "Rome, Ratisbona, New York, Cincinnati",
   "chicago_citation": "Cappello, Felix. *De Curia Romana iuxta reformationem a Pio X sapientissime inductam*. Vol. II: De Curia Romana «Sede Vacante». Rome: Fridericus Pustet, 1912.",
-  "last_edit": "April 3, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "436, 554–558",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6",
   "url": "https://isidore.co/calibre#book_id=9115&library_id=CalibreLibrary&panel=book_details"
 }
 ```

@@ -1,4 +1,4 @@
-## Pars II, Caput II — Corollaria generalia (nn. 497–502, pp. 492–495)
+## Pars II, Caput III, Art. II — Corollaria generalia (nn. 497–502, pp. 493–496)
 
 **497.** I. Concilium non est supra Papam. — 1. Ex dictis luculenter ostenditur *concilium cum Papa non* esse superius ipso Pontifice seorsim accepto ; in utroque *eadem* omnino adest auctoritas suprema, eadem infallibilitas, et nil amplius [c. 228, § 1]. Episcopi enim, per se potestate tantum subordinata pollentes, suprema autem in concilio, prout ipsi Pontifici uniti, nec ex se, nec ratione adunationis in concilio, aliquid addunt potestati Papæ, quæ, *per se et ex se sola*, plena est et suprema.
 
@@ -6,7 +6,7 @@
 
 3.\ Quapropter, *Sede vacante*, tametsi, propter promissiones perennis indefectibilitatis et permanentiam in ea Spiritus veritatis, Ecclesia *una* remaneat, nec a fide tradita deficere possit nec a communione cum Sede Petri, in hæresim aut in schisma universaliter labendo attamen *neque nova dogmata definire potest, neque decreta pro Ecclesia universali* obligatoria ferre valet. *Sede enim vacante*, episcoporum collegium *non est œcumenicum*, et deest subjectum in quo potestas supra universam Ecclesiam resideat[^2].
 
-**498.** II. Quid de decretis Constantiensibus? — Falso provocant adversarii ad decreta, a conc. *Basileensi* innovata, sed a conc. *Constantiensi* lata, quibus declaratur se « *potestatem a Christo immediate habere, cui quilibet cujuscumque status vel dignitatis, etiamsi papalis exsistat, obedire tenetur in his quæ pertinent ad fidem et exstirpationem dicti schismatis* »[^3].
+**498.** II. Quid de decretis Constantiensibus? — Falso provocant adversarii ad decreta, a conc. *Basileensi* innovata, sed a conc. *Constantiensi* lata, quibus declarat se « *potestatem a Christo immediate habere, cui quilibet cujuscumque status vel dignitatis, etiamsi papalis exsistat, obedire tenetur in his quæ pertinent ad fidem et exstirpationem dicti schismatis* »[^3].
 
 1°\ Namque hæc decreta non fuerunt *conciliariter* facta, quia edita fuerunt a *sola* obedientia Joannis XXIII et quidem *non integra*, quæ profecto universam Ecclesiam non repræsentabat ; sed et *tumultuose*, suffragiis *per nationes* datis, laicis ipsis et presbyteris votum edentibus ; insuper non inter decreta fidei, sed inter meras *constitutiones synodales* ab ipso concilio collocata sunt.
 
@@ -34,7 +34,7 @@ a)\ *Non ratione pravitatis morum* : Papa enim scandalosus, *verus est papa* cui
 
 b)\ *Non ratione hæreseos* : Nam posito quod, ut *persona privata*, hæreticus publice quidem, *notorie* et *contumaciter* fieri possit Pontifex, — quod generatim negant theologi, suavem Christi Providentiam erga Ecclesiam et promissiones ejus divinas spectantes[^8], — *ipso facto* hæreseos a pontificali potestate excideret, « *dum propria voluntate transferretur extra corpus Ecclesiæ, factus infidelis* ». Tunc Concilium [Ecclesia] jus tantum haberet sedem vacantem declarandi, ut ad electionem tuto procedere possent consueti electores[^9].
 
-c)\ *Non ratione Pontificis dubii* : Pontificem dubium Ecclesiæ judicio subjici simpliciter statuerunt PP. Constantienses, juxta illud : « Papa dubius, Papa nullus ». Porro « verum istud, ait « Franzelin (th. 13), verum est duntaxat, si dubium et propter « dubium secessio est *totius* Ecclesiæ ; non autem potest admitti, « si, postquam Pontifex legitime est constitutus, in parte, imo in « parte etiam majori Ecclesiæ, propter inductas perturbationes « dubia et secessiones oriantur ». Unde, *si universalis Ecclesia* a Pontifice quodam *secedit*, signum est infallibile, juxta superius dicta, non illum, antea Papam, nunc a potestate sua privari ista defectione, sed illum *nunquam* fuisse verum et legitimum Pontificem, cum Christus, in promissis fidelis, permittere non possit ut tota Ecclesia falso adhæreat Pontifici aut verum rejiciat.
+c)\ *Non ratione Pontificis dubii* : Pontificem dubium Ecclesiæ judicio subjici simpliciter statuerunt PP. Constantienses, juxta illud : « Papa dubius, Papa nullus ». Porro « axioma istud, ait *Franzelin* (th. 13), verum est duntaxat, si dubium et propter dubium secessio est *totius* Ecclesiæ ; non autem potest admitti, si, postquam Pontifex legitime est constitutus, in parte, imo in parte etiam majori Ecclesiæ, propter inductas perturbationes dubia et secessiones oriantur ». Unde, si *universalis Ecclesia* a Pontifice quodam *secedit*, signum est infallibile, juxta superius dicta, non illum, antea Papam, nunc a potestate sua privari ista defectione, sed illum *nunquam fuisse verum et legitimum Pontificem*, cum Christus, in promissis fidelis, permittere non possit ut tota Ecclesia falso adhæreat Pontifici aut verum rejiciat.
 
 Quoad autem alios casus, amplectenda videtur sententia optimorum theologorum, qui censent solutionem dubii de vero Pontifice quærendam esse, non in potestate concilii in ordine ad depositionem Papæ, sed *in benigna Dei providentia*, quæ in posterum, si opus fuerit, sicuti tempore Magni Schismatis, *salvis omnibus legibus*, perturbationibus finem imponere dignabitur.
 
@@ -42,13 +42,13 @@ Quoad autem alios casus, amplectenda videtur sententia optimorum theologorum, qu
 
 Probatur : a) *Ex natura primatus* : Potestas, a Christo Petro collata, est potestas ei unice propria, omnino illimitata, universalissima, ex se efficax, et *a quavis alia potestate*, quæ non sit Dei, prorsus *independens*. Ergo, nedum a canonibus ecclesiasticis moderari possit aut impediri, circa eos etiam absolute exerceri potest.
 
-b)\ *Ratione* : Canones isti procedunt, vel ab *episcopis* absque Pontifice, et eum non ligant, siquidem superior ab inferiore non ligatur ; — vel ab *ipso Pontifice*, nec illum obligant, quia nemo in seipsum vim coactivam habet ; nec successores ligant qui eadem potentur auctoritate ; — vel a *Pontifice simul et ab episcopis*, nec majorem habent vim in illum quam si ab ipso solo procederent[^10].
+b)\ *Ratione* : Canones isti procedunt, vel ab *episcopis* absque Pontifice, et eum non ligant, siquidem superior ab inferiore non ligatur ; — vel ab *ipso Pontifice*, nec illum obligant, quia nemo in seipsum vim coactivam habet ; nec successores ligant qui eadem potientur auctoritate ; — vel a *Pontifice simul et ab episcopis*, nec majorem habent vim in illum quam si ab ipso solo procederent[^10].
 
 Attamen vim *directivam* habent in Pontificem, quatenus *honeste* agit *recteque* munus suum implet, eos sequendo. Imo non licite ageret, illos arbitrarie et sine ulla ratione mutando aut abrogando. Lex naturæ enim et divina postulat ut Pontifex, qui ex officio Ecclesiæ bonum procurare debet, canones in hunc finem prolatos exsequatur, quoadusque conditiones et circumstantiæ omnino diversæ et novæ exoriantur, quæ abrogationem eorum aut mutationem exigant.
 
 **502.** V. Etiam in extraneos et dissidentes influxum beneficum exercet Ecclesia per magisterium et jurisdictionem[^11]. — 1. Anima Ecclesiæ scilicet Spiritus S. *vitam divinam* effundere potest et reapse effundit in multos homines, qui *mentaliter tantum seu invisibiliter* aut *voto* ad Ecclesiam catholicam pertinent, et vivunt sive inter paganos sive inter dissidentes [Protestantes orthodoxos aut Græco-Russos].
 
-2.\ Item, licet infallibile Ecclesiæ magisterium sit regulare medium, a Deo institutum et revelatio *integra* proponatur et *absque errore*, multis tamen *aliis viis*, cum motivis credibilitatis relative sufficientibus[^12], revelatio proponi potest hominibus *bonæ voluntatis*, etiam ab hæreticis et schismaticis, dummodo hæc propositio retineat saltem minimum illud veritatis, quod necessitate medii explicite credendum docet Apostolus, Heb. 11, 6 : « *Credere*... oportet accedentem ad Deum quia est, et quia inquirentibus se remunerator sit ». Potest quidem fieri et sæpe accidit ut cum veris dogmatibus falsa quædam proponantur etiam tanquam revelata, tunc adultus, cui hæc proponuntur, veris articulis adhæret vera fide supernaturali infusa, falsis autem per accidens assentitur fide mere naturali et humana[^13].
+2.\ Item, licet infallibile Ecclesiæ magisterium sit regulare medium, a Deo institutum ut {the print has *et*} revelatio *integra* proponatur et *absque errore*, multis tamen *aliis viis*, cum motivis credibilitatis relative sufficientibus[^12], revelatio proponi potest hominibus *bonæ voluntatis*, etiam ab hæreticis et schismaticis, dummodo hæc propositio retineat saltem minimum illud veritatis, quod necessitate medii explicite credendum docet Apostolus, Heb. 11, 6 : « *Credere*... oportet accedentem ad Deum quia est, et quia inquirentibus se remunerator sit ». Potest quidem fieri et sæpe accidit ut cum veris dogmatibus falsa quædam proponantur etiam tanquam revelata, tunc adultus, cui hæc proponuntur, veris articulis adhæret vera fide supernaturali infusa, falsis autem per accidens assentitur fide mere naturali et humana[^13].
 
 At hæc propositio fidei quæ fit apud hæreticos et schismaticos, ab Ecclesiæ Catholicæ cathedra aliqualiter descendit : a) quia quidquid veritatis revelatæ sectæ, sese separando a vera Ecclesia, asportaverunt, illud certe tulerunt *e fidei deposito* soli infallibili *Ecclesiæ* commisso ; b) quia continua Ecclesiæ catholicæ *prædicatio* adhuc multum influit ad *conservanda hæc fidei reliqua* apud dissidentes, necnon, saltem indirecte, ad *alendam prædicationem* ecclesiarum omnium, quæ se dicunt christianas. Hacque ratione, Ecclesia Catholica, etiam apud dissidentes et extraneos, nuntium veritatis diffundit et ita viam salutis eis *faciliorem reddit*.
 
@@ -74,11 +74,11 @@ At hæc propositio fidei quæ fit apud hæreticos et schismaticos, ab Ecclesiæ 
 
 [^10]: {org. 3} Nicolaus I, Ep. *ad Mich. imp.* ; Bonifacius VIII, Bulla « *Unam sanctam* », 18 nov. 1302 ; art. 3 *Decl. Cler. Gallic.* ; *Vat.*, s. 4, cp. 3 ; D. 333, 469, 1324, 1830.
 
-[^11]: {org. 1} Cf. Conc. Vat., s. 3, cp. 3 et 4 ; D. 1793, 1821.
+[^11]: {org. 1} Billot, th. 16, § 3 ; Journet, t. 1, cp. 9, p. 622-624.
 
-[^12]: {org. 2} Cf. n. 372.
+[^12]: {org. 2} *Manuale*, t. 3, n. 307.
 
-[^13]: {org. 3} Cf. n. 226.
+[^13]: {org. 3} *Manuale*, t. 3, n. 322.
 
 ## Pars II, Caput III, Articulus III, 3° De factis dogmaticis
 
@@ -92,7 +92,7 @@ Ecclesiam infallibilem esse in his duobus dijudicandis, *probatur*:
 
 **a) Ex ipsa infallibilitatis natura** : Ecclesia enim infallibilis est in quæstione *juris*, ut omnes concedunt ; sed, nisi infallibilis sit etiam in quæstione *facti*, depositum fidei integrum servare et fideles efficaciter ab erroribus præcavere nequiret et prorsus vana esset et illusoria ejus infallibilitas, cum quilibet falsas doctrinas impune spargere posset et condemnationem effugere, dicendo Ecclesiam non recte intellexisse sensum ejus libri. Ergo.
 
-**b) Ex praxi Ecclesiæ** : Ecclesia non errat in determinando infallibilitatis suæ objecto. Atqui, jam ab antiquis temporibus, de doctrina orthodoxa vel heterodoxa multorum scriptorum, infallibile judicium protulit Ecclesia, illud ut *definitivum et absolutum* omnibus imponendo fidelibus ; v. g. concilium *Nicænum* damnavit *Arii librum*, qui « Thalia » inscriptus erat ; Conc. *Ephesinum Nestorii scripta* rejecit et Cyrilli opera approbavit ; Conc. *Constantinopolitanum* II *tria capitula* proscripsit ; conc. *Constantiense* quemlibet suspectum errorum *Wiclef, Hieronymi de Praga et Huss* interrogari jussit : « utrum credat, quod condemnationes... factæ de personis eorum, libris et documentis fuerint rite et juste factæ. et a *quolibet catholico* pro talibus *tenendæ et firmiter asserendæ* »[^15].
+**b) Ex praxi Ecclesiæ** : Ecclesia non errat in determinando infallibilitatis suæ objecto. Atqui, jam ab antiquis temporibus, de doctrina orthodoxa vel heterodoxa multorum scriptorum, infallibile judicium protulit Ecclesia, illud ut *definitivum et absolutum* omnibus imponendo fidelibus ; v. g. concilium *Nicænum* damnavit *Arii librum*, qui « Thalia » inscriptus erat ; Conc. *Ephesinum Nestorii scripta* rejecit et Cyrilli opera approbavit ; Conc. *Constantinopolitanum* II *tria capitula* proscripsit ; conc. *Constantiense* quemlibet suspectum errorum *Wiclef, Hieronymi de Praga et Huss* interrogari jussit : « utrum credat, quod condemnationes... factæ de personis eorum, libris et documentis fuerint rite et juste factæ, et a *quolibet catholico* pro talibus *tenendæ et firmiter asserendæ* »[^15].
 
 Pius IX alienam a Doctrina Ecclesiæ, reprobandam et damnandam declaravit doctrinam a *Frohschammer* assertam, item Leo XIII confirmavit decretum *S. Officii*, quo prop. A. *Rosmini* « in proprio auctoris sensu reprobandas ac proscribendas esse judicavit »[^16].
 
@@ -102,7 +102,7 @@ Pius IX alienam a Doctrina Ecclesiæ, reprobandam et damnandam declaravit doctri
 
 [^14]: {org. 1} Van Noort, n. 89 ; cf. D. 212, 657, 658, 674, etc.
 
-[^15]: {org. 1} D. 214-247, 225, 387, 659 sq.
+[^15]: {org. 1} D. 214-217, 225, 387, 659 sq.
 
 [^16]: {org. 2} D. 1667, 1669, 1673, 1675 ; D. 1930 a.
 

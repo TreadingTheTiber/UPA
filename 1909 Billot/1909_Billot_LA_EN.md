@@ -6,8 +6,9 @@
 
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
-- *Last Edit: April 3, 2025.*
-- *Version: 1.0*
+- *Text and translation compared throughout with the page images; no corrections were needed (claude-opus-5-6).*
+- *Last Edit: December 29, 2026.*
+- *Version: 1.1*
 - *Selection pages: 620–621*
 
 ## Quaestio XIV - De Romano Pontifice, Thesis XXIX, §3

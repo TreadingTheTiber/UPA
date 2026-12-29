@@ -5,15 +5,16 @@
 [Online Location of Text Here](https://archive.org/details/bwb_W9-DBA-910/page/144/mode/2up?view=theater)
 
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
-- *Last Edit: April 7, 2025.*
-- *Version: 1.0*
+- *Text compared throughout with the page images and corrected (claude-opus-5-6).*
+- *Last Edit: December 29, 2026.*
+- *Version: 1.1*
 - *Selection pages: 145–147*
 
 ## Part I, Tract IV, Chapter II
 
-255 d. **The Church is infallible in regard to dogmatic facts.** A *dogmatic* fact is one which is *so much connected with a doctrine of the Church that knowledge of it is necessary in order to understand the doctrine and to preserve it safely*.
+255 d. **The Church is infallible in regard to *dogmatic facts*.** A *dogmatic* fact is one which is *so much connected with a doctrine* of the Church that knowledge of it is necessary in order to understand the doctrine and to preserve it safely.
 
-Dogmatic facts can be *threefold*: historical, doctrinal and hagiographical. Thus, dogmatic facts are **the legitimacy of the Holy Pontiff**, the *ecumenical (universal) nature of a Council*.
+Dogmatic facts can be *threefold*: historical, doctrinal and hagiographical. Thus, dogmatic facts are **the legitimacy *of the Holy Pontiff***, the *ecumenical (universal) nature of a Council*.
 
 That the Church is infallible in regard to dogmatic facts is certain. **For if the Church could make a mistake concerning the authority of the Holy Pontiff or of a Council, then there would always be grounds for doubting whether their decisions were infallible and accordingly for rejecting these decisions.** So, too, for the question of whether a certain book contains orthodox teaching or heretical doctrine. Theologians commonly teach that the Church can infallibly determine what sense or meaning the words of a book convey once the context has been considered; also whether this sense is orthodox or not. Otherwise, the Church would not be able to prevent heretics from spreading their errors and from avoiding condemnation.
 
@@ -33,11 +34,11 @@ That the Church is infallible in regard to dogmatic facts is certain. **For if t
   "editors": ["Msgr. J. Byrnes (translator)"],
   "publication_place": "New York; Tournai; Paris; Rome",
   "chicago_citation": "Tanquerey, A. *A Manual of Dogmatic Theology*, Vol. I. Translated by Msgr. J. Byrnes. New York; Tournai; Paris; Rome: Desclée Company, 1959.",
-  "last_edit": "April 7, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "145–147",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "Msgr. J. Byrnes",
   "url": "https://archive.org/details/bwb_W9-DBA-910/page/144/mode/2up?view=theater"
 }
 ```
