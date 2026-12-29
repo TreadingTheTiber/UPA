@@ -6,8 +6,9 @@
 
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
-- *Last Edit: April 3, 2025.*
-- *Version: 1.0*
+- *Text and translation compared throughout with the page images; no corrections were needed (claude-opus-5-6).*
+- *Last Edit: December 29, 2026.*
+- *Version: 1.1*
 - *Selection pages: 620–621*
 
 ## Quaestio XIV - De Romano Pontifice, Thesis XXIX, §3
@@ -33,11 +34,11 @@ But whatever you may still think about the possibility or impossibility of the a
   "editors": [],
   "publication_place": "Prati",
   "chicago_citation": "Billot, Louis. *Tractatus de Ecclesia Christi sive continuatio theologiae de verbo incarnato*. Tomus Prior. 3rd ed. Prati: Ex Officina Libraria Giachetti, Filii et Soc., 1909.",
-  "last_edit": "April 3, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "620–621",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; checked against page images by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; checked by claude-opus-5-6",
   "url": "https://archive.org/details/tractatusdeeccle01bill/page/620/mode/2up"
 }
 ```

@@ -1,6 +1,6 @@
 # Verità della Fede: Opera data fuori dall'Illustrissimo e Reverendissimo Monsignor D. Alfonso de Liguori, Vescovo di Sant'Agata de' Goti, e Rettor Maggiore della Congregazione del SS. Redentore (*Truth of the Faith: A Work Published by the Most Illustrious and Reverend Monsignor St. Alphonsus Liguori, Bishop of Sant'Agata de' Goti and Superior General of the Congregation of the Most Holy Redeemer*)
 
-**by St. Alphonsus Liguori (St. Alphonsus Liguori), 1767**
+**by St. Alphonsus Liguori, 1767**
 
 [Online Location of Text Here](https://www.google.com/books/edition/Verit%C3%A0_della_fede_Opera_data_fuori_dall/In3wgpb6mLoC?hl=en&gbpv=1&pg=PA99&printsec=frontcover)
 
@@ -8,11 +8,13 @@
 
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
 
-- *Last Edit: April 2, 2025.*
+- *Text and translation compared throughout with the page images and corrected (claude-opus-5-6).*
 
-- *Version: 1.0*
+- *Last Edit: December 29, 2026.*
 
-- *Selection pages: 99-104*
+- *Version: 1.1*
+
+- *Selection pages: 99-105*
 
 ## Volume II, Part III, Ch. VIII
 
@@ -38,11 +40,11 @@
   "editors": [],
   "publication_place": "Bassano",
   "chicago_citation": "Liguori, St. Alphonsus. *Verità della Fede*. Edizione Novissima. Volume II. Bassano: A spese Remondini, 1767.",
-  "last_edit": "April 2, 2025",
-  "version": "1.0",
-  "selection_pages": "99-104",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
+  "selection_pages": "99-105",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6",
   "url": "https://www.google.com/books/edition/Verit%C3%A0_della_fede_Opera_data_fuori_dall/In3wgpb6mLoC?hl=en&gbpv=1&pg=PA99&printsec=frontcover"
 }
 

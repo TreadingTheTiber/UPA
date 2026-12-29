@@ -5,8 +5,9 @@
 [Online Location of Text Here](https://isidore.co/calibre#book_id=9181&library_id=CalibreLibrary&panel=book_details)
 
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
-- *Last Edit: April 7, 2025.*
-- *Version: 1.0*
+- *Text compared throughout with the page images and corrected (claude-opus-5-6).*
+- *Last Edit: December 29, 2026.*
+- *Version: 1.1*
 - *Selection pages: 481–482*
 
 ## Chapter VIII, Excursus VIII
@@ -15,7 +16,7 @@
 
 But the peaceful acceptance of the universal Church given to an elect as to a head to whom it submits is an act in which the Church engages herself and her fate. It is therefore an act in itself infallible and is immediately recognizable as such. (Consequently, and mediately, it will appear that all conditions prerequisite to the validity of the election have been fulfilled.)
 
-Acceptance by the Church operates either negatively, when the election is not at once contested; or positively, when the election is first accepted by those present and then gradually by the rest (cf. John of St. Thomas, II-II, qq. I-7; disp. 2, a. 2, nos. I, 15, 28, 34, 40; pp. 228 et seq.).
+Acceptance by the Church operates either negatively, when the election is not at once contested; or positively, when the election is first accepted by those present and then gradually by the rest (cf. John of St. Thomas, II-II, qq. 1-7; disp. 2, a. 2, nos. 1, 15, 28, 34, 40; pp. 228 et seq.).
 
 The Church has the right to elect the Pope, and therefore the right to certain knowledge as to who is elected. As long as any doubt remains and the tacit consent of the universal Church has not yet remedied the possible flaws in the election, there is no Pope, *papa dubius, papa nullus*. As a matter of fact, remarks John of St. Thomas, in so far as a peaceful and certain election is not apparent, the election is regarded as still going on. And since the Church has full control, not over a Pope certainly elected, but over the election itself, she can take all measures needed to bring it to a conclusion. The Church can therefore judge a Pope to be doubtful. Thus, says John of St. Thomas, the Council of Constance judged three Popes to be doubtful, of whom two were deposed, and the third renounced the pontificate (loc. cit., a. 3, nos. 10-11; vol. VII, p. 254).
 
@@ -43,11 +44,11 @@ Let us single out this passage from the constitution *Vacante Sede Apostolica*: 
   "editors": ["A. H. C. Downes (translator)"],
   "publication_place": "London and New York",
   "chicago_citation": "Journet, Charles. *The Church of the Word Incarnate*. Vol. I. Translated by A. H. C. Downes. London and New York: Sheed and Ward, 1955.",
-  "last_edit": "April 7, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "481–482",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "A. H. C. Downes",
   "url": "https://isidore.co/calibre#book_id=9181&library_id=CalibreLibrary&panel=book_details"
 }
 ```

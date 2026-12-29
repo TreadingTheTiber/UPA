@@ -6,8 +6,9 @@
 
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
-- *Last Edit: April 3, 2025.*
-- *Version: 1.0*
+- *Text and translation compared throughout with the page images and corrected (claude-opus-5-6).*
+- *Last Edit: December 29, 2026.*
+- *Version: 1.1*
 - *Selection pages: 330–335*
 
 ## Quaestio IX, Art. VI
@@ -18,7 +19,7 @@
 
 [...]
 
-Nevertheless, a contingent fact is sometimes so certain that it manifestly excludes any doubt whatsoever. In which case the conclusion, as a certain *part* of the major premise, seems to be a matter of faith. **Thus that proposition: *Leo XIII was duly elected as Roman Pontiff*, with the Church's acceptance following—by which even an illegitimate election becomes valid—cannot be called into question. Therefore the Salamancan theologians, Billuart, and others consider it more probable that a conclusion is a matter of faith when it follows from reasoning of this kind: *Every man duly elected as successor of Peter is the Supreme Pontiff of the Church. But Leo XIII was duly elected as successor of Peter. Therefore he is the Supreme Pontiff of the Church*.**
+Nevertheless, a contingent fact is sometimes so certain that it manifestly excludes any doubt whatsoever. In which case the conclusion, as a sure *part* of the major premise, seems to be a matter of faith. **Thus that proposition: *Leo XIII was duly elected as Roman Pontiff*, with the Church's acceptance following—by which even an illegitimate election becomes valid—cannot be called into question. Therefore the Salamancan theologians, Billuart, and others consider it more probable that a conclusion is a matter of faith when it follows from reasoning of this kind: *Every man duly elected as successor of Peter is the Supreme Pontiff of the Church. But Leo XIII was duly elected as successor of Peter. Therefore he is the Supreme Pontiff of the Church*.**
 
 [...]
 
@@ -38,11 +39,11 @@ Nevertheless, a contingent fact is sometimes so certain that it manifestly exclu
   "editors": [],
   "publication_place": "Ratisbonae",
   "chicago_citation": "Groot, Vincens. *Summa apologetica de Ecclesia Catholica ad mentem S. Thomae Aquinatis*, Vol. I. Ratisbonae: Manz, 1890.",
-  "last_edit": "April 3, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "330–335",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6",
   "url": "https://archive.org/details/summaapologetic1v2groo/page/n345/mode/2up?view=theater"
 }
 ```

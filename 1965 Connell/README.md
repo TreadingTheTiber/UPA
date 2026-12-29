@@ -6,13 +6,15 @@
 
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
 
-- *Last Edit: April 9, 2025.*
+- *Text compared throughout with the page images and corrected (claude-opus-5-6).*
 
-- *Version: 1.0*
+- *Last Edit: December 29, 2026.*
+
+- *Version: 1.1*
 
 - *Selection pages: 422-423*
 
-## Fr. O'Connell's Q&A
+## Fr. Connell's Q&A
 
 ### Certainty of the Pope's Status
 
@@ -38,11 +40,11 @@
   "editors": ["n/a"],
   "publication_place": "Washington, D.C.",
   "chicago_citation": "Connell, Francis J., C.SS.R. “Answers to Questions.” *American Ecclesiastical Review* 153, no. 6 (December 1965): 422–423. Washington, D.C.: The Catholic University of America Press.",
-  "last_edit": "April 9, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "422-423",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "n/a",
   "url": "https://archive.org/details/sim_american-ecclesiastical-review_1965-12_153_6/page/422/mode/2up?view=theater"
 }
 ```
