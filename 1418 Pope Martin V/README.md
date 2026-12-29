@@ -8,9 +8,10 @@
   
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*  
   
-- *Last Edit: March 19, 2025.*  
+- *Text and translation compared throughout with the page images and corrected (claude-opus-5-6).*  
+- *Last Edit: December 29, 2026.*  
   
-- *Version: 1.0*  
+- *Version: 1.1*  
   
 - *Selection pages: 665-677*  
   
@@ -34,11 +35,11 @@
   "editors": ["R. P. D. Aloysius Tomassetti"],
   "publication_place": "Augustae Taurinorum",
   "chicago_citation": "Bullarium Diplomatum et Privilegiorum Sanctorum Romanorum Pontificum, Taurinensis Editio, Vol. IV. Edited by R. P. D. Aloysius Tomassetti. Augustae Taurinorum: Seb. Franco, H. Fory et H. Dalmazzo Editoribus, 1859.",
-  "last_edit": "March 19, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "665-677",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6",
   "url": "https://archive.org/details/04672031.4.emory.edu/page/667/mode/2up?view=theater"
 }
 ```
