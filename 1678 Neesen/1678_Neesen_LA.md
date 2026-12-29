@@ -216,7 +216,7 @@ Petes, an ergo definitiones Pontificiæ in materia fidei non sint de fide.
 
 {marg. *An & quatenus decisiones Pontificum sint de fide.*} Resp. affirm. quamvis tamen non polleant eodem authoritatis gradu cum Sacra Scriptura & Apostolicis traditionibus; eo quod hæ innitantur immediatè, divinæ revelationi; definitiones verò Pontificiæ solum mediatè, quatenus nimirum per certam & evidentem consequentiam de revelatis, scilicet è Scriptura vel traditione educuntur. Ad hoc autem necesse est, ut conclusio à Pontifice definienda habeat à parte rei identitatem cum prius revelatis, ita scilicet ut habeat rationem unius conceptus cum illis; nam alioquin antiqua revelatio eam non posset attingere; adeoque nec posset infallibiliter declarare de fide.
 
-*[Block E follows immediately: the catchword at the foot of this column is* Petes*.]*
+*[Block E follows immediately: the catchword at the foot of this column is* Petes.*]*
 
 ---
 

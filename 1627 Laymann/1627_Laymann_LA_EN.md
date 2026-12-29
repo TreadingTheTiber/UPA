@@ -14,7 +14,7 @@
 
 - *Version: 1.1*
 
-- *Selection pages: 23–24 (1714); the text follows the same chapter in Laymann's* Theologia moralis*, 7th ed., vol. II, pp. 421–422, compared with the 1714 printing*
+- *Selection pages: 23–24 (1714); the text follows the same chapter in Laymann's* Theologia moralis, *7th ed., vol. II, pp. 421–422, compared with the 1714 printing*
 
 ## CHAPTER XII. ON THE ELECTION OF THE SUPREME PONTIFF.
 

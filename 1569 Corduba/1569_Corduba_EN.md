@@ -86,4 +86,4 @@ Likewise this proposition savors of faith: Blessed Gregory was Pope. For it righ
 
 And such a proposition savoring of faith is also, and is called, approaching and pertaining to faith. Thus Gerson. Turecremata, Gabriel, & alij vbi sup. & Medina de confessione. q. 4. Concerning these things let it also be seen, infra. §. 8.
 
-*[§ 2 ends. The next paragraph, not transcribed, opens § 3:]* {marg. *§. 3. A proposition of the probability of faith.*} A proposition of the probability of faith is that which, from things defined by the Pope, or by the Church, or by all the sacred Doct[ors], or the scholastics, in matters of faith and morals, follows only probably, or in a consequence | *(catchword* tia*, continued on p. 152)*
+*[§ 2 ends. The next paragraph, not transcribed, opens § 3:]* {marg. *§. 3. A proposition of the probability of faith.*} A proposition of the probability of faith is that which, from things defined by the Pope, or by the Church, or by all the sacred Doct[ors], or the scholastics, in matters of faith and morals, follows only probably, or in a consequence | *(catchword* tia, *continued on p. 152)*

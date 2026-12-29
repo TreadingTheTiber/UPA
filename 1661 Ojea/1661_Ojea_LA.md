@@ -12,9 +12,9 @@
 - Long s normalised to *s*. Ligatures æ / œ kept as printed. *u* / *v* and *i* / *j* kept as printed. NB: this printer follows the usual seventeenth-century rule — **v initially, u medially** — regardless of sound value: *vt, vna, vllo, vniuersalis, verum, vero, virum, valide* but *reuelatum, Conclaui, quamuis, diuino, euidens*. The OCR layer frequently prints *u* for initial *v* (*uerum, ut, uero*); those are OCR artefacts, not the print.
 - Printed accents kept (*à, è, ò, Secundùm*). Printed punctuation and capitalisation kept, including manifest printer's errors (listed in the sic-notes).
 - Tilde and other abbreviation contractions are expanded silently in the text; the types and instances are listed in the closing note.
-- Italic type in the original is marked with `*…*`. Small-caps / spaced-capital headings are given in capitals.
+- Italic type in the original is given in italics. Small-caps / spaced-capital headings are given in capitals.
 - Page turns are marked `{p. NNN}` with the **printed** page number, at the exact point of the turn (including mid-word, shown as `Re-{p. 180}uelatum`). Line-end hyphenation is otherwise silently removed.
-- Marginal paragraph numbers are set as bold at paragraph head (`**47**`). The drop-capital initial of § 37 and § 47 is expanded as ordinary text.
+- Marginal paragraph numbers are set as bold at paragraph head (**47**). The drop-capital initial of § 37 and § 47 is expanded as ordinary text.
 - Not transcribed: the "Digitized by Google" watermark, signature marks, catchwords, the typographic ornament at the foot of p. 176 (all noted above / in the sic-notes).
 - `[?]` after a word = reading uncertain, see sic-notes. Nothing has been emended.
 
