@@ -14,7 +14,7 @@ Online Location of Text: no public copy found.
 
 - *Selection pages: 293, 299–301 (Excursus XI)*
 
-*Guérard des Lauriers, a Dominican, treats here of the infallibility of the Church. He lists the kinds of cases in which she engages it, and the first is "the fact of the legitimacy of a given pope, of a given ecumenical Council." He takes the list from R. Favre and adds to it. He rejects a separate "ecclesiastical faith": what the Church presents as infallible is believed by divine faith, provided it is revealed that she is infallible in that class of cases. Most theologians, he says, hold this to be implicitly revealed for the cases on his list, "but the Church has said nothing on this point." He does not discuss here the Church's acceptance of a pope. He later wrote the Cassiciacum thesis, on which see the [main README](https://github.com/TreadingTheTiber/UPA#on-defects-of-intention-the-baptizer-the-ordainer-the-ordinand--and-the-elects-acceptance).*
+*Guérard des Lauriers, a Dominican, treats here of the infallibility of the Church. He lists the kinds of cases in which she engages it, and the first is "the fact of the legitimacy of a given pope, of a given ecumenical Council." He takes the list from R. Favre and adds to it. He is classed 1a for the reasons he gives himself. There is no separate "ecclesiastical faith": all that the Church presents as infallible is believed by divine faith. And the making explicit of what is revealed ends "in concrete singulars," as when "we believe the supremacy of Pius XII to be of divine right," an example he takes from F. Spedalieri. He sets one condition: it must be revealed that the Church is infallible in that class of cases. Most theologians, he says, hold this to be implicitly revealed for the cases on his list, "but the Church has said nothing on this point." He does not discuss here the Church's acceptance of a pope. He later wrote the Cassiciacum thesis, and then said even of Pius XII that, if a hidden obstacle to his acceptance had afterward come to light, he "would at no moment have been Pope formaliter" (interview published in Sodalitium 13, March 1988); see the [main README](https://github.com/TreadingTheTiber/UPA#on-defects-of-intention-the-baptizer-the-ordainer-the-ordinand--and-the-elects-acceptance).*
 
 ## Excursus XI. The infallibility of the Church (p. 293)
 
@@ -48,7 +48,7 @@ It is fitting to complete this first list:
 
 {p. 301} Let us note, lastly, that all that precedes, we mean the question raised about ecclesiastical faith, has meaning only if one admits the proposition P: "*It is revealed* that the Church is infallible in regard to a given category of statements" (we have in fact reasoned on the canonization of saints). [...]
 
-**In fact, the majority of theologians hold that the infallibility of the Church is implicitly revealed as regards the articles of which we gave the list at the beginning of this Excursus, but the Church has said nothing on this point.** This infallibility is therefore not an object of divine and catholic faith, although it is an object of divine faith for whoever sees clearly that it is implicitly revealed. As regards the canonization of saints in particular, one may consult, as a recent testimony: F. Spedalieri, S.J., *De infaillibilitate Ecclesiae in Sanctorum Canonizatione causa seu titulo* (in *Antonianum*, 1947, fasc. 1-2, pp. 3-22). The author of this article shows that, in the case of the canonization of *a given saint*, there is a development of the revealed deposit and not an addition: just as, he adds, we believe the supremacy of Pius XII to be of divine right, although this supremacy was explicitly granted by divine right only to St. Peter. The making explicit ends, in the one case and in the other, in concrete singulars.
+**In fact, the majority of theologians hold that the infallibility of the Church is implicitly revealed as regards the articles of which we gave the list at the beginning of this Excursus, but the Church has said nothing on this point.** This infallibility is therefore not an object of divine and catholic faith, although it is an object of divine faith for whoever sees clearly that it is implicitly revealed. As regards the canonization of saints in particular, one may consult, as a recent testimony: F. Spedalieri, S.J., *De infaillibilitate Ecclesiae in Sanctorum Canonizatione causa seu titulo* (in *Antonianum*, 1947, fasc. 1-2, pp. 3-22). The author of this article shows that, in the case of the canonization of *a given saint*, there is a development of the revealed deposit and not an addition: **just as, he adds, we believe the supremacy of Pius XII to be of divine right, although this supremacy was explicitly granted by divine right only to St. Peter. The making explicit ends, in the one case and in the other, in concrete singulars.**
 
 ```json
 {
@@ -59,7 +59,7 @@ It is fitting to complete this first list:
   "excerpt_title": "Excursus XI: The infallibility of the Church",
   "author": "M.-L. Guérard des Lauriers",
   "author_anglicized": "Michel-Louis Guérard des Lauriers",
-  "classification": "1",
+  "classification": "1a",
   "year_written": "1952",
   "year_published": "1952",
   "volume": "2",
