@@ -16,23 +16,29 @@
 
 - *Literal translation of the Latin performed by AI (claude-opus-5-6).*
 
+- *Text compared throughout with the page images and corrected (claude-opus-5-6).*
+
 - *Last Edit: December 29, 2026.*
 
-- *Version: 1.1*
+- *Version: 1.2*
 
-- *Selection pages: 265–268 (1961); 152–154, 193–194 (1906)*
+- *Selection pages: 265–268, 277–278 (1961); 152–154, 193–194 (1906)*
 
 *Van Noort teaches that the legitimacy of the reigning pope is held by ecclesiastical faith (n. 246). Where a man constantly acts as pope and is recognized as such, in theory and in practice, by all the bishops and the universal Church, the ordinary and universal magisterium itself attests that he succeeded legitimately. In n. 200 he says that this certainty is founded on "the persuasion and practice of the universal Church." Given it, theologians more commonly hold "this man has the primacy" to be formally revealed, and so of divine faith. He leaves open how the certainty first begins.*
 
 ## Divine Faith, Chapter I, Article V, Assertion 2
 
-Since it was established in the volume, *Christ's Church*, that the Church's infallible teaching power extends to matters *connected* with revelation and that its infallible authority deserves an *absolutely firm assent*, the only question which remains is what name to give that assent and how to describe its nature. These points will be discussed in just a moment.
+Since it was established in the volume, *Christ's Church*, that the Church's infallible teaching power extends to matters *connected* with revelation[^8] and that its infallible authority deserves an *absolutely firm assent*, the only question which remains is what name to give that assent and how to describe its nature. These points will be discussed in just a moment.
 
-Meantime, notice that the Church possesses infallibility not only when she is defining some matter in solemn fashion, but also when she is exercising the full weight of her authority through her ordinary and universal teaching. Consequently, we must hold with an absolute assent, which we call "ecclesiastical faith," the following theological truths: (a) those which the Magisterium has infallibly defined in solemn fashion; (b) those which the ordinary magisterium dispersed throughout the world unmistakably proposes to its members as something to be *held* (*tenendas*). So, for example, one must give an absolute assent to the proposition: **"Pius XII is the legitimate successor of St. Peter";** similarly (and as a matter of fact if this following point is something "formally revealed," it will undoubtedly be a dogma of faith) one must give an absolute assent to the proposition: "Pius XII possesses the primacy of jurisdiction over the entire Church." **For—skipping the question of how it begins to be proven infallibly for the first time that this individual was legitimately elected to take St. Peter's place—when someone has been constantly acting as pope and has theoretically and practically been recognized as such by the bishops and by the universal Church, it is clear that the ordinary and universal magisterium is giving an utterly clear-cut witness to the legitimacy of his succession.**
+Meantime, notice that the Church possesses infallibility not only when she is defining some matter in solemn fashion, but also when she is exercising the full weight of her authority through her ordinary and universal teaching. Consequently, we must hold with an absolute assent, which we call "ecclesiastical faith," the following theological truths: (a) those which the Magisterium has infallibly defined in solemn fashion; (b) those which the ordinary magisterium dispersed throughout the world unmistakably proposes to its members as something to be *held* (tenendas). So, for example, one must give an absolute assent to the proposition: **"Pius XII is the legitimate successor of St. Peter";** similarly (and as a matter of fact if this following point is something "formally revealed,"[^9] it will undoubtedly be a dogma of faith) one must give an absolute assent to the proposition: "Pius XII possesses the primacy of jurisdiction over the entire Church." **For—skipping the question of how it begins to be proven infallibly for the first time that this individual was legitimately elected to take St. Peter's place[^10]—when someone has been constantly acting as pope and has theoretically and practically been recognized as such by the bishops and by the universal Church, it is clear that the ordinary and universal magisterium is giving an utterly clear-cut witness to the legitimacy of his succession.**
+
+[...]
 
 Nevertheless, the Church's testimony does differ vastly from every other sort of human testimony both by reason of its *dignity* and, above all, by its *certitude*—both of which factors accrue to it *extrinsically*. First, by its *dignity* because that testimony is given to execute the general duty imposed upon the Church by God; and secondly, by the certitude it brings: for every other sort of human testimony, of whatsoever kind, offers a certitude that is only strictly moral (i.e., having its foundation in the hypothesis of the human-moral order); whereas the testimony of the Church, by reason of the divine assistance guiding it, offers a metaphysical-moral certitude and it is, on this score, equivalent to divine testimony.
 
-Since the Church's testimony differs in *kind* (species) both from divine testimony, by reason of its principle, and from human testimony, by reason of its certitude, it holds a kind of midway position between both types of testimony. There is then, good reason for acknowledging the existence of "ecclesiastical faith" which holds a position midway between divine faith and merely human faith and is specifically different from each of them. That is the reason also why many theologians in order to make a very clear distinction between divine and ecclesiastical faith (and also from a "religious assent," which will be discussed below) reserve the term "*to believe*" for matters of divine faith, whereas for assents of an inferior kind they use the term: "*to hold*" (*tenere vs. credere*).
+Since the Church's testimony differs in *kind* (species) both from divine testimony, by reason of its principle, and from human testimony, by reason of its certitude, it holds a kind of midway position between both types of testimony. There is then, good reason for acknowledging the existence of "ecclesiastical faith" which holds a position midway between divine faith and merely human faith and is specifically different from each of them. That is the reason also why many theologians in order to make a very clear distinction between divine and ecclesiastical faith (and also from a "religious assent," which will be discussed below) reserve the term "*to believe*" for matters of divine faith, whereas for assents of an inferior kind they use the term: "*to hold*" (*tenere* vs. *credere*).
+
+[...]
 
 ## From the Latin original (1906), nn. 199–200 and 246
 
@@ -70,6 +76,12 @@ Meanwhile observe that infallibility belongs to the Church not only when she sol
 
 [^7]: {org. 4, p. 193} On which cf. for example Palmieri, *De Romano Pontifice* (2nd ed.), p. 657.
 
+[^8]: {org. 8, p. 277, 1961} See *Christ's Church*, nos. 87–96.
+
+[^9]: {org. 9, p. 277, 1961} See above no. 200.
+
+[^10]: {org. 10, p. 277, 1961} On this point see, for example, Palmieri, *De Romano Pontifice*, 2nd ed., p. 657.
+
 ```json
 {
   "title_original_long": "The Sources of Revelation: Divine Faith, Volume III",
@@ -87,9 +99,9 @@ Meanwhile observe that infallibility belongs to the Church not only when she sol
   "publication_place": "Westminster, Maryland",
   "chicago_citation": "Van Noort, G. *The Sources of Revelation: Divine Faith*. Vol. III of Dogmatic Theology. Translated by John J. Castelot and William R. Murphy. Westminster, MD: The Newman Press, 1961.",
   "last_edit": "December 29, 2026",
-  "version": "1.1",
-  "selection_pages": "265–268 (1961); 152–154, 193–194 (1906)",
-  "OCR_by": "claude-3-7-sonnet-20250219 (English); claude-opus-5-6 (Latin)",
+  "version": "1.2",
+  "selection_pages": "265–268, 277–278 (1961); 152–154, 193–194 (1906)",
+  "OCR_by": "claude-3-7-sonnet-20250219 (English; corrected from page images by claude-opus-5-6); claude-opus-5-6 (Latin)",
   "translation_by": "John J. Castelot and William R. Murphy (1961); claude-opus-5-6 (Latin of 1906)",
   "url": "https://archive.org/details/sourcesofrevelat0000gera/page/264/mode/2up?view=theater",
   "url_latin_original": "https://archive.org/details/tractatusdefonti0000gvan_l6i6/page/n159"

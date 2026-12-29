@@ -8,17 +8,19 @@
 
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
 
-- *Last Edit: April 1, 2025.*
+- *Text and translation compared throughout with the page images and corrected (claude-opus-5-6).*
 
-- *Version: 1.0*
+- *Last Edit: December 29, 2026.*
 
-- *Selection pages: n/a*
+- *Version: 1.1*
+
+- *Selection pages: 194–200*
 
 ## Lib. 1, Tit. 6, S. 5
 
 [...]
 
-**146.** Note, however, that although such an election conducted contrary to the form or conditions prescribed by human law is invalid by the law itself, **sometimes nevertheless, where the defect is hidden, it may be validated by the acceptance of the universal Church, according to the mind of the Most Eminent Palavicini on faith, chapter 7, number 104, Haunold, and other Theologians. By which reasoning, in past centuries, many elections of Pontiffs who were intruded either by force or through simony were healed by the subsequent acceptance of the universal Church, and those so elected became true and legitimate Successors of St. Peter.**
+**146.** Note, however, that although such an election conducted contrary to the form or conditions prescribed by human law is invalid by the law itself, **sometimes nevertheless, where the defect is hidden, it becomes valid by the very acceptance of the universal Church, according to the mind of the Most Eminent Palavicini on faith, chapter 7, number 104, Haunold, and other Theologians. By which reasoning, in past centuries, many elections of Pontiffs who were intruded either by force or through simony were healed by the subsequent acceptance of the universal Church, and those so elected became true and legitimate Successors of St. Peter.**
 
 ```json
 {
@@ -35,12 +37,12 @@
   "edition": "n/a",
   "editors": [],
   "publication_place": "Augustae Vindelicorum (Augsburg)",
-  "chicago_citation": "Mayr, P. F. Cherubinus. *Trismegistus Juris Pontificii Universi Seu Institutiones Canonicae Secundùm Ordinem Quinque Librorum Decretalium Gregorii IX. PP. Max*. Augustae Vindelicorum: Sumptibus Viduae et Martini, 1742.",
-  "last_edit": "April 1, 2025",
-  "version": "1.0",
-  "selection_pages": "n/a",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "chicago_citation": "Mayr, P. F. Cherubinus. *Trismegistus Juris Pontificii Universi Seu Institutiones Canonicae Secundùm Ordinem Quinque Librorum Decretalium Gregorii IX. PP. Max*. Augustae Vindelicorum: Sumptibus Matthiae Wolff p. m. Viduae, 1742.",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
+  "selection_pages": "194–200",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6",
   "url": "https://www.digitale-sammlungen.de/en/details/bsb10489566"
 }
 ```

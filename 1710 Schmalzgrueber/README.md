@@ -7,6 +7,7 @@
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
 - *Text compared throughout with the page images of the 1845 edition and corrected (claude-opus-5-6). Misprints of that edition are corrected, with the printed word in braces, from the first printing: [Ingolstadt 1710, pp. 193–198](https://www.digitale-sammlungen.de/en/view/bsb10826312?page=207).*
+- *Source: the sentence in no. 98 on the pope accepted by the universal Church follows almost word for word Jakob Wiestner, S.J., [Institutiones canonicae, vol. I, Munich 1705, p. 308, no. 375](https://www.digitale-sammlungen.de/en/view/bsb11705818?page=392). In this place the two are not independent witnesses.*
 - *Last Edit: December 29, 2026.*
 - *Version: 1.1*
 - *Selection pages: 372-377*

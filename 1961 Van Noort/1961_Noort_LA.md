@@ -10,9 +10,11 @@
 
 - *Latin transcribed from page images by AI (claude-opus-5-6).*
 
+- *Text compared throughout with the page images and corrected (claude-opus-5-6).*
+
 - *Last Edit: December 29, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.2*
 
 **199.** IV. Specialis quaestio est, num objectum fidei divinae sint quaedam propositiones particulares magni momenti, quae sub universali aut collectiva formaliter revelata continentur, *mediante aliqua conditione, de cujus impletione absolute constat.*
 

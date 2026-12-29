@@ -12,9 +12,11 @@
 
 - *Literal translation of the Latin performed by AI (claude-opus-5-6).*
 
+- *Text compared throughout with the page images and corrected (claude-opus-5-6).*
+
 - *Last Edit: December 29, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.2*
 
 | *Latin* | | *English* |
 |-------|---|--------|

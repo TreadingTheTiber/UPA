@@ -5,9 +5,10 @@
 [Online Location of Text Here](https://www.google.com/books/edition/Handbook_of_the_Christian_Religion_for_t/1bhUAAAAYAAJ?hl=en&gbpv=1&pg=PA95&printsec=frontcover)
 
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
-- *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
-- *Last Edit: April 3, 2025.*
-- *Version: 1.0*
+- *English text of the published edition: translated from the German by an unnamed translator, revised by James Conway, S.J.*
+- *Text compared throughout with the page images and corrected (claude-opus-5-6).*
+- *Last Edit: December 29, 2026.*
+- *Version: 1.1*
 - *Selection pages: 95*
 
 ## Part I, Section II, Chapter III
@@ -34,10 +35,10 @@ The *temporal power*, which the popes in the course of centuries justly acquired
   "editors": ["Rev. James Conway, S.J."],
   "publication_place": "New York, Cincinnati, Chicago",
   "chicago_citation": "Wilmers, W. *A Handbook of the Christian Religion for the Use of Advanced Students and the Educated Laity*. Edited by Rev. James Conway, S.J. 3rd ed. New York, Cincinnati, Chicago: Benziger Brothers, 1891.",
-  "last_edit": "April 3, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "95",
-  "OCR_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
   "url": "https://www.google.com/books/edition/Handbook_of_the_Christian_Religion_for_t/1bhUAAAAYAAJ?hl=en&gbpv=1&pg=PA95&printsec=frontcover"
 }
 ```

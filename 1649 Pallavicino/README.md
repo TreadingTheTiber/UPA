@@ -1,6 +1,6 @@
 # Assertiones Theologicae. De Fide (*Theological Assertions. On Faith*)  
   
-**by Sforza Pallavicino, n/a**  
+**by Sforza Pallavicino, 1649**  
   
 [Online Location of Text Here](https://www.google.com/books/edition/Assertiones_theologicae/Pi5AAAAAcAAJ?hl=en&gbpv=1&pg=PA177&printsec=frontcover)  
   
@@ -8,9 +8,10 @@
   
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*  
   
-- *Last Edit: March 29, 2025.*  
+- *Text and translation compared throughout with the page images and corrected (claude-opus-5-6).*  
+- *Last Edit: December 29, 2026.*  
   
-- *Version: 1.0*  
+- *Version: 1.2*  
   
 - *Selection pages: 177-194*  
   
@@ -18,7 +19,7 @@
 
 [...]
 
-**139.** It is commonly objected that the infallibility of faith depends on a twofold foundation, both fallible, and therefore cannot provide evidence of credibility above all else. These two foundations are the authority of Scripture and that of the Roman Pontiff, or of a Council confirmed by the Pontiff. Yet in any codex of Scripture, there are typically many errors due to the failings of typographers or scribes; hence, in each passage we read, we have reasonable grounds for apprehension. **Similarly, since there are factors—whether by divine law or positive law—that would render the election of a Roman Pontiff invalid, one can always fear whether this man is or was a legitimate Pontiff.** But both objections can be resolved, for regarding the first, something is not made credible above all else merely because it is read in a single scriptural codex, but because it is read in many, and is commonly cited thus by Catholic authors. So much so that one could complain against God as a deceiver if, through His providence, He had not prevented falsehoods from being presented with such apparent and moral certainty that human reasoning could not distinguish His speech from what is not His speech. However, in matters where such appearance and moral certainty have not preceded, one cannot, by reading a single scriptural codex, perform a true act of faith, unless God supplies for the defect of external appearance through internal illumination.
+**139.** It is commonly objected that the infallibility of faith depends on a twofold foundation, both fallible, and therefore cannot provide evidence of credibility above all else. These two foundations are the authority of Scripture and that of the Roman Pontiff, or of a Council confirmed by the Pontiff. Yet in any codex of Scripture, there are typically many errors due to the carelessness of typographers or scribes; hence, in each passage we read, we have reasonable grounds for apprehension. **Similarly, since there are factors—whether by divine law or positive law—that would render the election of a Roman Pontiff invalid, one can always fear whether this man is or was a legitimate Pontiff.** But both objections can be resolved, for regarding the first, something is not made credible above all else merely because it is read in a single scriptural codex, but because it is read in many, and is commonly cited thus by Catholic authors. So much so that one could complain against God as a deceiver if, through His providence, He had not prevented falsehoods from being presented with such apparent and moral certainty that human reasoning could not distinguish His speech from what is not His speech. However, in matters where such appearance and moral certainty have not preceded, one cannot, by reading a single scriptural codex, perform a true act of faith, unless God supplies for the defect of external appearance through internal illumination.
 
 **140.** As far as the second point is concerned, **we state that it is certain by faith that the man whom the multitude of Catholics peacefully and unanimously venerates or has once venerated as the true Pontiff is indeed the true Pontiff. Otherwise, everything would be uncertain, and we would not have an infallible rule of faith.** It therefore pertains to God's faithfulness not to permit someone to be elected and accepted by the entire Catholic Church if he has some hidden invalidating impediment, such as the lack of baptism; just as it pertains to God's providence not to allow any falsehood to creep into all copies of Scripture, nor to permit some magician, through demonic illusions, to present such convincing appearances in support of an error as the Catholic faith possesses through true miracles.
 
@@ -47,12 +48,12 @@
   "edition": "n/a",
   "editors": [],
   "publication_place": "n/a",
-  "chicago_citation": "Pallavicino, Sforza. *Assertiones Theologicae. De Fide*, Chapter 7, Number 144.",
-  "last_edit": "March 29, 2025",
-  "version": "1.0",
+  "chicago_citation": "Pallavicino, Sforza. *Assertiones Theologicae*, Book III, *De Fide, Spe, & Charitate*. Chapter 7, nos. 132–145.",
+  "last_edit": "December 29, 2026",
+  "version": "1.2",
   "selection_pages": "177-194",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6",
   "url": "https://www.google.com/books/edition/Assertiones_theologicae/Pi5AAAAAcAAJ?hl=en&gbpv=1&pg=PA177&printsec=frontcover"
 }
 ```

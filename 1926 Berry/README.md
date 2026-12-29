@@ -1,12 +1,13 @@
 # The Church of Christ: An Apologetic and Dogmatic Treatise
 
-**by Fr. Edward Sylvester Berry), 1926**
+**by Fr. Edward Sylvester Berry, 1926**
 
 [Online Location of Text Here](https://archive.org/details/churchofchristap00berr/page/504/mode/2up?q=unanimous+consent)
 
 - *OCR of the original text by AI (claude-3-7-sonnet-20250219).*
-- *Last Edit: April 3, 2025.*
-- *Version: 1.0*
+- *Text compared throughout with the page images and corrected (claude-opus-5-6).*
+- *Last Edit: December 29, 2026.*
+- *Version: 1.1*
 - *Selection pages: 505–507*
 
 ## Part II, Chapter XV, Article II
@@ -33,11 +34,11 @@ A dogmatic fact is one that has not been revealed, yet is so intimately connecte
   "editors": [],
   "publication_place": "St. Louis, MO; London",
   "chicago_citation": "Berry, E. Sylvester. *The Church of Christ: An Apologetic and Dogmatic Treatise*. St. Louis: B. Herder Book Co., 1927.",
-  "last_edit": "April 3, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "505–507",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "n/a",
   "url": "https://archive.org/details/churchofchristap00berr/page/504/mode/2up?q=unanimous+consent"
 }
 ```

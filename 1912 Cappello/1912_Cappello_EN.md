@@ -2,9 +2,9 @@
 
 **3. Whether a Heretic or a Schismatic or an Excommunicated Person Can Be Elected**
 
-Heretics and schismatics can never be validly elected, since they are not members of the Church in the proper and strict sense. Indeed, they are subjects of the Church because they have been washed with the water of baptism, yet nonetheless they remain outside the mystical Body of Christ due to the guilt of heresy or schism (2). This doctrine, however, must be understood in such a way that the person chosen remains in heresy even after his nomination. For if, once the deed is done, he renounces his heresy or schism, we must undoubtedly consider the election valid.
+Heretics and schismatics can never be validly elected, since they are not members of the Church in the proper and strict sense. Indeed, they are subjects of the Church because they have been washed with the water of baptism, yet nonetheless they remain outside the mystical Body of Christ due to the guilt of heresy or schism[^0]. This doctrine, however, must be understood in such a way that the person chosen remains in heresy even after his nomination. For if, once the deed is done, he renounces his heresy or schism, we undoubtedly think that the election will be valid.
 
-There is no doubt that those who are suspended or irregular, as well as “tolerated” excommunicates, can be validly elected. The controversy concerns “to-be-avoided” excommunicates. At first glance, they would seem to be ineligible, since by judicial authority they are separated from the Body of the Church; but upon more careful consideration, it appears they are indeed eligible. This is because such separation or severance from the Mystical Body of Christ entirely depends on ecclesiastical authority, which can curtail or extend it, and likewise determine the effects accompanying it. Since no nullifying clause exists in canon law for such a case, one must necessarily conclude that the election of an excommunicate-to-be-avoided is valid in itself.
+There is no doubt that those who are suspended or irregular, as well as “tolerated” excommunicates, can be validly elected. The controversy concerns “to-be-avoided” excommunicates. At first glance, they would seem to be ineligible, since by judicial authority they have been declared separated from the Body of the Church; but upon more careful consideration, it appears they are indeed eligible. This is because such separation or severance from the Mystical Body of Christ entirely depends on ecclesiastical authority, which can curtail or extend it, and likewise determine the effects accompanying it. Since no nullifying clause exists in canon law for such a case, one must necessarily conclude that the election of an excommunicate-to-be-avoided is valid in itself.
 
 ## Chapter 7, Article 1, n. 10–11
 
@@ -18,13 +18,13 @@ Concerning the opposition of nullity, however, a distinction must be made as to 
 
 On the part of the elect, objections can be raised regarding defects that would render the election invalid by divine or natural law. In such a case, an exception of law is admitted, but not an exception of both law and fact.
 
-Formerly, there existed the faculty of objection against one elected simoniacally according to the Constitution *"Cum tam divino"* of Julius II, and likewise against one elected who was a heretic according to the Constitution "Cum ex Apostolo" of Paul IV. Today, however, no objection whatsoever can be made against one simoniacally elected, since simony, although prohibited by both divine and human law, nevertheless does not invalidate the election[^1].
+Formerly, there existed the faculty of objection against one elected simoniacally according to the Constitution *"Cum tam divino"* of Julius II, and likewise against one elected who was a heretic according to the Constitution "Cum ex Apostolo" of Paul IV. Today no objection whatsoever can be made against one simoniacally elected, since simony, although prohibited by both divine and human law, nevertheless does not invalidate the election[^1].
 
 Concerning the election of a heretic, recall what was stated above.
 
 Finally, regarding the form, objections may be raised against all defects which render the election null by the law itself. Such an objection, in principle, can only be made while the Conclave is in session; incidentally, however, nothing prevents it from being proposed subsequently, provided that the nullity is established with certainty and beyond doubt.
 
-Whenever an allegation of nullity arises, the right to adjudicate the case belongs solely to the Sacred College of Cardinals, and not to a General Council or an assembly of Bishops, as some authors erroneously maintain[^2].
+Whenever an allegation of nullity arises, the right of conducting the case will belong solely to the Sacred College of Cardinals, and not to a General Council or an assembly of Bishops, as some authors erroneously maintain[^2].
 
 **11. Whether the legitimacy of a Pontiff can be established with certain faith.**
 
@@ -36,7 +36,7 @@ Authors take three different positions on this matter.
 
 Furthermore, the arguments on which they rely are these:
 
-*a)* God has never revealed that this man is the true Pontiff; indeed, in the absence of revelation, faith itself is lacking; therefore, if faith is not present, moral certainty must necessarily be admitted, since there is certainly no place for physical certainty.
+*a)* God has never revealed that this man is the true Pontiff; now, in the absence of revelation, faith too is by that very fact lacking; therefore, if faith is not present, moral certainty must necessarily be admitted, since there is certainly no place for physical certainty.
 
 *b)* The legitimacy of a Pontiff is plainly a human and contingent matter, inasmuch as it depends on the testimony of a few men and on numerous truly doubtful circumstances, e.g., whether the one elected is baptized, whether he was properly ordained, etc.
 
@@ -48,9 +48,9 @@ Furthermore, the arguments on which they rely are these:
 
 a)\ According to the Bull of Martin V at the Council of Constance, heretics who wish to be reconciled to the Catholic Church must first be asked whether they believe that the canonically elected Pope, whoever he may be at the time (with his name expressly stated), is the successor of Peter and possesses supreme power over the universal Church. Moreover, the Councils do not distinguish "between a true Pontiff in general, and this one who now sits with the full consensus of the Church, but they embrace both with the same veneration and faith: thus certainly the Council of Chalcedon received Pope Leo by name, the Sixth Synod received Agatho, the Council of Milevis received Innocent III; and likewise concerning the others"[^7].
 
-b)\ If it were never established by Catholic faith who is the true Pontiff, consequently it could not be established what is a true council, which would be no less heretical than if someone were to deny that the four gospels are true, as Gregory the Great rightly says. Indeed, a council formally includes the Pontiff, since only one legitimate Pontiff can convoke it, preside over it, and approve its acts.
+b)\ If it were never established by Catholic faith that this man is the true Pontiff, consequently neither could it be established that this is a true council, which would be no less heretical than if someone were to deny that the four gospels are true, as Gregory the Great rightly says. Indeed, a council formally includes the Pontiff, since only the legitimate Pontiff can convoke it, preside over it, and approve its acts.
 
-c)\ "Indeed, neither the Catholic truth nor the certainty of this particular Church could rightly persist, because this depends greatly on the connection with the true head, and requires true and legitimate priests, pastors, and ecclesiastical hierarchy: but all these things depend on the fact that the true and legitimate Pontiff as an individual is certain, and by whatever reasoning I might doubt this Pontiff, I could also doubt his predecessor, and thus the entire series going backward, therefore also the truth of the bishops and cardinals who were created by them, and so the entire certainty of the true Church and hierarchical order would collapse; as heretics argue when contending that at least since the time of Pope Urban, the true succession has failed: for from this they seem to infer sufficiently that it can no longer be certain whether one truly succeeds the Supreme Pontiff, or where in the world the true visible Church stands" [^8].
+c)\ "Indeed, neither the Catholic truth nor the certainty of this particular Church could rightly persist, because this depends most of all on the connection with the true head, and requires true and legitimate priests, pastors, and ecclesiastical hierarchy: but all these things depend on the fact that the true and legitimate Pontiff as an individual is certain, and by whatever reasoning I might doubt this Pontiff, I could also doubt his predecessor, and thus the entire series going backward, therefore also the truth of the bishops and cardinals who were created by them, and so the entire certainty of the true Church and hierarchical order would collapse; as heretics argue when contending that at least since the time of Pope Urban, the true succession has failed: for from this they seem to infer sufficiently that it can no longer be certain whether one truly succeeds the Supreme Pontiff, or where in the world the true visible Church stands" [^8].
 
 d)\ The Roman Pontiff has the right to define matters of faith and to oblige subjects to believe what has been defined. It is impossible, however, that anyone should be bound to believe those things which this man or Pontiff defines as divinely revealed, unless he is also bound to believe as a matter of faith that this man, that is, the Pontiff, has from God the right of defining and the assistance of the Holy Spirit, as well as the power of obliging the faithful to firmly believe what he himself defines—unless, that is, he is bound to believe that this man is the true Pope, the Successor of divine Peter.
 
@@ -72,6 +72,8 @@ Regarding the fourth argument, we observe that it has never occurred throughout 
 
 Concerning the third argument, there is no reason for us to discuss it, since it pertains only to the second opinion, not to the final one.
 
+[^0]: {org. 2} Cf. WERNZ, loco citato; BARGILLIAT, loco citato. {the print numbers this note *(3)*}
+
 [^1]: {org. 1} Cf. Constitution "*Vacante Sede Apostolica*," title II, chapter VI, n. 79.
 
 [^2]: {org. 2} Cf. PASSERINI, op. cit., p. 459.
@@ -86,8 +88,8 @@ Concerning the third argument, there is no reason for us to discuss it, since it
 
 [^7]: {org. 2} Cf. SUAREZ, loco citato.
 
-[^8]: {org. 1} (1) SUAREZ, loco citato.
+[^8]: {org. 1} SUAREZ, loco citato.
 
-[^9]: {org. 2} (2) See FRANZELIN, On Tradition, thesis XII, scholium I; DE LUGO, disputation 20, n. 106; SUÁREZ, disputation 5, section 6, n. 4 ff.; BILLOT, On the Church, thesis XVIII.
+[^9]: {org. 2} See FRANZELIN, On Tradition, thesis XII, scholium I; DE LUGO, disputation 20, n. 106; SUÁREZ, disputation 5, section 6, n. 4 ff.; BILLOT, On the Church, thesis XVIII.
 
 [^10]: {org. 1} See SUÁREZ, in the cited work, n. 8.

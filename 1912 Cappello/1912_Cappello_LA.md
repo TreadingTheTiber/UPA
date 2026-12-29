@@ -1,10 +1,10 @@
 ## Chapter 4, Article 4, n. 3
 
-**3. Num haereticus vel schismaticus aut excommuni- catus eligi possit.**
+**3. Num haereticus vel schismaticus aut excommunicatus eligi possit.**
 
-Haeretici et schismatici validé nullatenus eligi valent, cum membra Ecclesiae vero proprioque sensu non sint. Sunt quidem Ecclesiae subditi eo ipso quod baptismatis aqua abluti fuerunt, at nihilominus versantur extra mysticum Christi corpus ob haereses seu schismatis reatum. Haec tamen doctrina sic est intelligenda ut electus in haeresi maneat etiam post nominationem; nam si, ea facta, haeresim seu schisma abiu­ret, indubie patamus electionem validam fore.
+Haeretici et schismatici *valide* nullatenus eligi valent, cum membra Ecclesiae vero proprioque sensu non sint. Sunt quidem Ecclesiae subditi eo ipso quod baptismatis aqua abluti fuerunt, at nihilominus versantur extra mysticum Christi corpus ob haeresis seu schismatis reatum[^0]. Haec tamen doctrina sic est intelligenda ut electus in haeresi maneat etiam post nominationem; nam si, ea facta, haeresim seu schisma abiu­ret, indubie putamus electionem validam fore.
 
-Nullum dubium quin suspensi ac irregularcs nec non excommunicati tolerati sint valide eligibiles. Controversia respicit excommunicatos vitandos. Primo intuitu viderentur inhabiles cum a corpore Ecclesiae seiuncti per iudicialem potestatem declarati sint; at intimius rem perpendendo, apparet eos habiles esse. Etenim haec separatio vel seiunctio a corpore mystico Christi tota pendet ab ecclesiastica auctoritate, quae eandem coarctare aut extendere valet, nec non effectus ipsos eam comitantes decernere. Iamvero cum nulla clausula irritans in iure canonico habeatur, necessario concludendum est, electionem excommunicati vitandi validam *per se* esse.
+Nullum dubium quin suspensi ac irregulares nec non excommunicati tolerati sint valide eligibiles. Controversia respicit excommunicatos vitandos. Primo intuitu viderentur inhabiles cum a corpore Ecclesiae seiuncti per iudicialem potestatem declarati sint; at intimius rem perpendendo, apparet eos habiles esse. Etenim haec separatio vel seiunctio a corpore mystico Christi tota pendet ab ecclesiastica auctoritate, quae eandem coarctare aut extendere valet, nec non effectus ipsos eam comitantes decernere. Iamvero cum nulla clausula irritans in iure canonico habeatur, necessario concludendum est, electionem excommunicati vitandi validam *per se* esse.
 
 ## Chapter 7, Article 1, n. 10–11
 
@@ -18,27 +18,27 @@ Oppositionem nullitatis vero quod attinet, distinguendum est an electio impugnet
 
 Ex parte electi excipi possunt defectus qui de iure divino vel naturali irritam faciant electionem. Quo in casu admittitur exceptio de iure, at non de iure et de facto.
 
-Olim excipiendi erat facultas contra electum simoniacae ex Constit. *« Cum tam divino »* Iulii II, nec non contra electum hæreticum ex Constit. « Cum ex Apostolo » Pauli IV. Hodie contra simoniace electum haudquaquam excipi valet, cum simonia, etsi jure divino ac humano prohibita, nihilominus electionem non irritet[^1].
+Olim excipiendi erat facultas contra electum simoniace ex Constit. *« Cum tam divino »* Iulii II, nec non contra electum haereticum ex Constit. « *Cum ex Apostolo* » Pauli IV. Hodie contra simoniace electum haudquaquam excipi valet, cum simonia, etsi iure divino ac humano prohibita, nihilominus electionem non irritet[^1].
 
-De electione hæretici recole quæ superius dicta fuere.
+De electione haeretici recole quae superius dicta fuere.
 
-Ex parte formæ tandem excipi valent omnes defectus qui nullam ipso iure electionem reddunt. Eiusmodi exceptio nonnisi Conclavi durante, per se fieri potest; per accidens tamen nil vetat quominus et deinceps proponatur, modo tamen certo ac indubie de nullitate constet.
+Ex parte formae tandem excipi valent omnes defectus qui nullam ipso iure electionem reddunt. Eiusmodi exceptio nonnisi Conclavi durante, per se fieri potest; per accidens tamen nil vetat quominus et deinceps proponatur, modo tamen certo ac indubie de nullitate constet.
 
 Quavis occurrente nullitatis oppositione, ius causam agendi unius S. Cardinalium Collegii erit, non autem Concilii generalis aut Episcoporum coetus, ut perperam quidam auctores contendunt[^2].
 
 **11. An certa fide constare possit de legitimitate Pontificis.**
 
-Quærimus an verus Pontifex visibilis sit in individuo et determinate ita ut non solum fide teneamus esse in Ecclesia Pontificem, qui Romæ suam habet sedem, sed etiam hominem, quem oculis cernimus.
+Quaerimus an verus Pontifex visibilis sit in individuo et determinate ita ut non solum fide teneamus esse in Ecclesia Pontificem, qui Romae suam habet sedem, sed etiam hominem, quem oculis cernimus.
 
 In triplicem Auctores abeunt sententiam.
 
 1° Nonnulli putant quadam tantum morali certitudine nos agnoscere hunc esse verum Pontificem. Ita opinantur Albertin. [^3], Caiet. [^4], Cordub. [^5].
 
-Porro argumenta quibus innituntur hæc sunt:
+Porro argumenta quibus innituntur haec sunt:
 
-*a)* Numquam Deus revelavit hunc esse verum Pontificem; imovero, deficiente revelatione, eo ipso deest quoque fides; proinde si non habetur fides, necessario admittenda est moralis certitudo, cum physicæ certitudini locus haudquaquam sit.
+*a)* Numquam Deus revelavit hunc esse verum Pontificem; iamvero, deficiente revelatione, eo ipso deest quoque fides; proinde si non habetur fides, necessario admittenda est moralis certitudo, cum physicae certitudini locus haudquaquam sit.
 
-*b)* Legitimitas Pontificis est res plane humana et contingens, utpote quæ ex paucorum hominum testimonio pendet et ex plurimis circumstantiis sane dubiis, v. gr. an electus sit baptizatus, an rite ordinatus, etc.
+*b)* Legitimitas Pontificis est res plane humana et contingens, utpote quae ex paucorum hominum testimonio pendet et ex plurimis circumstantiis sane dubiis, v. gr. an electus sit baptizatus, an rite ordinatus, etc.
 
 c) Ex mente Ecclesiae constat eos qui verum Pontificem in individuo negant, non censeri haereticos; ideoque Sancti Patres dicunt eos non contra fidem errare, sed tantum contra charitatem, quatenus scilicet vinculum unitatis rescindunt.
 
@@ -54,7 +54,7 @@ c) "Immo neque catholica veritas et certitudo huius numero Ecclesiae posset rect
 
 d) Romano Pontifici ius est definiendi res fidei et obligandi subditos ut definita credant. Impossibile autem est, ut quis teneatur ad credendum ea, quae hic vir seu Pontifex definit tamquam divinitus revelata, nisi etiam teneatur ad credendum de fide hunc virum id est Pontificem habere a Deo ius definiendi et assistentiam Spiritus Sancti nec non potestatem obligandi fideles ut firmiter credant quae ipse definit, nisi scilicet teneatur credere hunc virum esse verum Papam divi Petri Successorem.
 
-3° Tandem alii auctores docent legitimitatem Pontificis in individuo esse factum theologicum, ideoque, non fide divina camdem esse credendam, sed theologica tantum.
+3° Tandem alii auctores docent legitimitatem Pontificis in individuo esse factum theologicum, ideoque, non fide divina eamdem esse credendam, sed theologica tantum.
 
 Argumenta quae in medium afferunt patroni postremae sententiae haec sunt:
 
@@ -64,13 +64,15 @@ b) Cognitio Pontificis in individuo est factum intime ac necessario connexum cum
 
 Si rationes hinc inde a patronis allatae intimius perpendantur, liquido patet tertiam a secunda differre verbis potius quam re. Sane vis quaestionis tota in eo est, ut clare determinetur quid nomine veniat *facti theologici*, et quodnam sit reapse *obiectum materiale* fidei divinae. Qua de re plura tradunt principes theologiae dogmaticae[^9].
 
-Tertiam nos sententiam profitemur, priori prorsus reiecta, cuius argumenta facile diluuntur. Etenim ex eo quod existentia veri Pontificis in individuo non sit revelata, minime sequitur camdem nonnisi morali certitudine esse credendam; nam praeter fidem divinam stricto sensu ac moralem certitudinem, habetur fides seu certitudo theologica. Id quoad primum.
+Tertiam nos sententiam profitemur, priori prorsus reiecta, cuius argumenta facile diluuntur. Etenim ex eo quod existentia veri Pontificis in individuo non sit revelata, minime sequitur eamdem nonnisi morali certitudine esse credendam; nam praeter fidem divinam stricto sensu ac moralem certitudinem, habetur fides seu certitudo theologica. Id quoad primum.
 
 Secundum quod attinet, respondemus, veritatem, de qua agimus, pendere quidem ab humano testimonio, sicuti fides a praedicante pendet; id autem minime vetare quominus fides seu certitudo theologica inde profluat ob necessarium cum dogmate nexum.
 
 Quoad quartum argumentum animadvertimus, numquam decursu temporum accidisse ut universa Ecclesia tanquam verum Pontificem reputaverit, qui reapse talis non erat. Contigit quidem aliquando, quamplures fideles non agnovisse verum et certum pastorem; conspirasse autem totam Ecclesiam in unum falsum caput, existimando scilicet verum esse Papam, qui verus non esset, numquam accidit[^10].
 
 De tertio argumento non est cur disseramus, cum secundam dumtaxat, non autem postremam attingat sententiam.
+
+[^0]: {org. 2} Cfr. WERNZ, l. c.; BARGILLIAT, l. c. {the print numbers this note *(3)*}
 
 [^1]: {org. 1} Cfr. Constit. « *Vacante Sede Apostolica* », tit. II, cap. VI, n. 79.
 
@@ -86,8 +88,8 @@ De tertio argumento non est cur disseramus, cum secundam dumtaxat, non autem pos
 
 [^7]: {org. 2} Cfr. SUAREZ, l. c.
 
-[^8]: {org. 1} (1) SUAREZ, l. c.
+[^8]: {org. 1} SUAREZ, l. c.
 
-[^9]: {org. 2} (2) Cfr. FRANZELIN, De Trad. th. XII, schol. I; DE LUGO, disp. 20, n. 106; SUAREZ, disp. 5, sect. 6, n. 4 ss.; BILLOT, De Ecclesia, th. XVIII.
+[^9]: {org. 2} Cfr. FRANZELIN, De Trad. th. XII, schol. I; DE LUGO, disp. 20, n. 106; SUAREZ, disp. 5, sect. 6, n. 4 ss.; BILLOT, De Ecclesia, th. XVIII.
 
 [^10]: {org. 1} Cfr. SUAREZ, l. c., n. 8.
