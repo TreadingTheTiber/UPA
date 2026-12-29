@@ -8,9 +8,9 @@
 
 - *Translation of the original text performed by AI (claude-sonnet-4-5-20250929).*
 
-- *Last Edit: November 14, 2025.*
+- *Last Edit: December 29, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.1*
 
 - *Selection pages: 515-519*
 
@@ -86,8 +86,8 @@ I respond that, **even standing with the opinion of those Doctors who assert tha
   "editors": ["n/a"],
   "publication_place": "Lugduni (Lyon)",
   "chicago_citation": "Diana, Antoninus. Practicae resolutiones morales: cum summa resolutionum practicae. Pars undecima, tota miscellanea. Editio novissima. Lugduni: Sumptibus Philippi Borde, Laurentii Arnaud, et Claudii Rigaud, 1655.",
-  "last_edit": "November 14, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "515-519",
   "OCR_by": "claude-sonnet-4-5-20250929",
   "translation_by": "claude-sonnet-4-5-20250929",

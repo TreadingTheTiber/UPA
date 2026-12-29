@@ -1,6 +1,6 @@
 # Assertiones Theologicae. De Fide (*Theological Assertions. On Faith*)  
   
-**by Sforza Pallavicino, n/a**  
+**by Sforza Pallavicino, 1649**  
   
 [Online Location of Text Here](https://www.google.com/books/edition/Assertiones_theologicae/Pi5AAAAAcAAJ?hl=en&gbpv=1&pg=PA177&printsec=frontcover)  
   
@@ -8,9 +8,9 @@
   
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*  
   
-- *Last Edit: March 29, 2025.*  
+- *Last Edit: December 29, 2026.*  
   
-- *Version: 1.0*  
+- *Version: 1.1*  
   
 - *Selection pages: 177-194*  
   
@@ -48,8 +48,8 @@
   "editors": [],
   "publication_place": "n/a",
   "chicago_citation": "Pallavicino, Sforza. *Assertiones Theologicae. De Fide*, Chapter 7, Number 144.",
-  "last_edit": "March 29, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "177-194",
   "OCR_by": "claude-3-7-sonnet-20250219",
   "translation_by": "claude-3-7-sonnet-20250219",
