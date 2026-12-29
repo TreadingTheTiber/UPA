@@ -8,9 +8,11 @@
 
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
 
-- *Last Edit: April 1, 2025.*
+- *Text corrected throughout from the page images of the Munich copy: [bsb11070304, pp. 228–234](https://www.digitale-sammlungen.de/en/view/bsb11070304?page=244) (claude-opus-5-6).*
 
-- *Version: 1.0*
+- *Last Edit: December 29, 2026.*
+
+- *Version: 1.1*
 
 - *Selection pages: 228–234*
 
@@ -22,7 +24,7 @@
 
 [...]
 
-**418.** In response to the first, second, and third points, something can be of faith in two ways: namely, either primarily, immediately, and formally; or secondarily, mediately, illatively, or virtually. In the first way, something is of faith when it is directly comprehended through God's light and when, as something immediately revealed, it terminates in the assent of faith. In the second way, something is of faith when it is understood as contained within an immediately revealed proposition, like a conclusion in its principle—namely, through theological reasoning, which derives conclusions from matters of faith. With these distinctions established, we must first state that it is immediately and primarily of faith that this person, legitimately elected and accepted as the rule and judge of faith, is the true Pontiff. Indeed, Martin V defined this regarding anyone legitimately elected, and it is contained in the promise made to Peter, in the Symbol of the Profession of Faith, and is declared in practice through the Church's acceptance. Secondly, we must state that it is at least mediately of faith, through theological inference, that in the election of this Pontiff, the prescribed form was observed by the electors without any substantial defect. **Similarly, on the part of the one elected, nothing was lacking from the necessary requirements—for example, that he is baptized, male, Catholic, and free from any impediment of natural or Divine law that would render him incapable of the Pontifical Dignity. For all these requirements have a necessary connection and consequence with the aforementioned proposition of faith, since it could not subsist without the truth and existence of such requirements.** The same response resolves what is brought up concerning the convocation of a general Council: indeed, if the conclusions and definitions of a Council have once been accepted and approved by the Holy Pontiff, it can be deduced through theological reasoning that the Council was legitimately convened and composed of true Bishops. Nor is it necessary that all those summoned for making definitions be true Bishops. Furthermore, it is not established as certain through any revelation in Scripture or through any definition of faith that this particular Bishop, legitimately elected and peacefully accepted, is a true Bishop, or that this particular case is immediately contained under a universal proposition that would be of faith, such as: *every prelate legitimately elected to an Episcopal Church and peacefully accepted is a true Bishop*. For such a Divine revelation and promise would not be sought or conducive to the infallible rule of the universal Church, but only to the useful governance of a particular Church or Province.
+**418.** In response to the first, second, and third points, something can be of faith in two ways: namely, either primarily, immediately, and formally; or secondarily, mediately, illatively, or virtually. In the first way, something is of faith when it is directly comprehended through God's light and when, as something immediately revealed, it terminates the assent of faith. In the second way, something is of faith when it is understood as contained within an immediately revealed proposition, like a conclusion in its principle—namely, through the light of theology, which draws conclusions from matters of faith. With these distinctions established, we must first state that it is immediately and primarily of faith that this person, legitimately elected and accepted as the rule and judge of faith, is the true Pontiff. Indeed, Martin V defined this regarding anyone legitimately elected, and it is contained in the promise made to Peter, in the Symbol of the Profession of Faith, and is declared in practice through the Church's acceptance. Secondly, we must state that it is therefore at least mediately of faith, through theological inference, that in the election of this Pontiff, the prescribed form was observed by the electors without any substantial defect. **Similarly, on the part of the one elected, nothing was lacking from the necessary requirements—for example, that he is baptized, male, Catholic, and free from any impediment of natural or Divine law that would render him incapable of the Pontifical Dignity. For all these requirements have a necessary connection and consequence with the aforementioned proposition of faith, since it could not subsist without the truth and existence of such requirements.** The same response resolves what is brought up concerning the convocation of a general Council: indeed, if the conclusions and definitions of a Council have once been accepted and approved by the Holy Pontiff, it can be deduced through theological reasoning that the Council was legitimately convened and composed of true Bishops. Nor is it necessary that all those summoned to take part in defining be true Bishops. Furthermore, it is not established as certain through any revelation in Scripture or through any definition of faith that this particular Bishop, legitimately elected and peacefully accepted, is a true Bishop, or that this particular case is immediately contained under a universal proposition that would be of faith, such as: *every prelate legitimately elected to an Episcopal Church and peacefully accepted is a true Bishop*. For such a Divine revelation and promise would not be sought or conducive to the infallible rule of the universal Church, but only to the useful governance of a particular Church or Province.
 
 [...]
 
@@ -44,11 +46,11 @@
   "editors": [],
   "publication_place": "Salisburgi (Salzburg)",
   "chicago_citation": "Schmier, Benedict, Georg Grimm, and Aemilian Merck. *Ecclesia Christi In Terris Militans: Seu Catholica Religio, Cum Fide, Spe Et Charitate Theologica, Gratia Habituali, Iustificatione, Et Merito.* Salzburg: Typis Joannis Josephi Mayr, 1732.",
-  "last_edit": "April 1, 2025",
-  "version": "1.0",
-  "selection_pages": "228–238",
-  "OCR_by": "claude-3-7-sonnet-20250219",
-  "translation_by": "claude-3-7-sonnet-20250219",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
+  "selection_pages": "228–234",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6",
   "url": "https://www.google.com/books/edition/Ecclesia_Christi_in_terris_militans_seu/ESNUAAAAcAAJ?hl=en&gbpv=1&pg=PA228&printsec=frontcover"
 }
 ```

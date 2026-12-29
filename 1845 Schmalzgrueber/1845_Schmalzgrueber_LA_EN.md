@@ -1,6 +1,6 @@
 # Jus Ecclesiasticum Universum Brevi Methodo ad Discentium Utilitatem Explicatum seu Lucubrationes Canonicae in Quinque Libros Decretalium Gregorii IX Pontificis Maximi (*The Entire Body of Ecclesiastical Law Explained by a Brief Method for the Benefit of Learners, or Canonical Dissertations on the Five Books of the Decretals of Pope Gregory IX*)
 
-**by Hanz Schmalzgrueber (Hans Schmalzgrueber), 1845**
+**by Franz Xaver Schmalzgrueber, S.J., 1845**
 
 [Online Location of Text Here](https://archive.org/details/pt1jusecclesiast01schm/page/372/mode/2up)
 
