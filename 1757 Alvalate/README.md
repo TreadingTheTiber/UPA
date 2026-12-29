@@ -8,9 +8,11 @@
 
 - *Translation of the original text performed by AI (claude-3-7-sonnet-20250219).*
 
-- *Last Edit: April 2, 2025.*
+- *Source: no. 18 repeats almost word for word Agostino Matteucci, O.F.M., [Opus dogmaticum, Venice 1715, pp. 288–289, no. 31](https://archive.org/details/bub_gb_XR8h9QS35bsC/page/n307/mode/1up), and no. 11 repeats Sébastien Dupasquier, O.F.M. Conv., [Summa theologiae Scotisticae, vol. V, 1720 ed., p. 574](https://archive.org/details/bub_gb_MGeOg-B5yjcC/page/n664/mode/1up), with Benedict XIV put for Innocent XII. In these two places Alvalate is not an independent witness.*
 
-- *Version: 1.0*
+- *Last Edit: December 29, 2026.*
+
+- *Version: 1.1*
 
 - *Selection pages: 300–310*
 
@@ -62,8 +64,8 @@
   "editors": [],
   "publication_place": "Matriti (Madrid)",
   "chicago_citation": "Alvalate, Antonio de. *Cursus Theologicus juxta mentem Doct. Joannis Dunsii Scoti*. Tomus Tertius. Matriti: Ex Typographia Josephi Garcia à Lanza, 1757.",
-  "last_edit": "April 2, 2025",
-  "version": "1.0",
+  "last_edit": "December 29, 2026",
+  "version": "1.1",
   "selection_pages": "300–310",
   "OCR_by": "claude-3-7-sonnet-20250219",
   "translation_by": "claude-3-7-sonnet-20250219",
