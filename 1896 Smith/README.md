@@ -8,6 +8,7 @@
 - *Last Edit: April 3, 2025.*
 - *Version: 1.0*
 - *Selection pages: 6–10*
+- *Littledale's own text: [Littledale](https://github.com/TreadingTheTiber/UPA/tree/main/1889%20Littledale).*
 
 ## Essay 18
 

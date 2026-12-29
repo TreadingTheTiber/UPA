@@ -14,6 +14,8 @@
 
 - *Selection pages: 134-142*
 
+- *A Lutheran answer to this chapter: [Chladni and Werner, 1717](https://github.com/TreadingTheTiber/UPA/tree/main/1717%20Chladni%20%26%20Werner).*
+
 ## Caput Decimum Octavum
 
 [...]

@@ -14,6 +14,8 @@
 
 - *Selection pages: 118, 122, 123–125*
 
+- *Conring's own text: [Conring](https://github.com/TreadingTheTiber/UPA/tree/main/1654%20Conring).*
+
 *A reply to the Lutheran Hermann Conring, who in 1654 attacked the argument from the Church's acceptance. The brothers use two different arguments. Acceptance heals: a fault in the election, "provided it can be mended by the consent of the Church," is taken away (p. 122). And acceptance proves: it "is always a certain sign of a lawful Pontiff," since "it can never point to an unlawful successor," and God's faithfulness keeps any hidden invalidating impediment out of "the election and acceptance of a Pontiff" (p. 124). The second argument follows Veit Erbermann's book against Conring of 1655, which at this point (p. 126) speaks of moral certainty. The brothers name no grade of certainty here, so the entry is classed 1; in [their book of 1647](https://github.com/TreadingTheTiber/UPA/tree/main/1647%20Walenburch) (1a) they hold it by faith.*
 
 ## Part III, chapter III. On the providence of God over the Church (p. 118)
