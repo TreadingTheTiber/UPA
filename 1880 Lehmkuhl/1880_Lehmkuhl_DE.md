@@ -1,0 +1,29 @@
+# Recension: Heinrich, Dogmatische Theologie, in Zeitschrift für katholische Theologie 4 (*Review: Heinrich, Dogmatic Theology, in Journal of Catholic Theology 4*)
+
+**by August Lehmkuhl, S.J.; Innsbruck 1880**
+
+[Online Location of Text Here](https://archive.org/details/zeitschriftfurkathotheolo4/page/n352/mode/1up)
+
+- *German transcribed by AI (claude-opus-5-6) from the page images of the journal, and checked against them word by word by two adversarial readers working separately. Heinrich's note is from the [first edition of his second volume](https://www.digitale-sammlungen.de/en/view/bsb11332797?page=602) (Mainz, 1876).*
+
+- *Literal translation from the German performed by AI (claude-opus-5-6).*
+
+- *Last Edit: December 30, 2026.*
+
+- *Version: 1.0*
+
+- *Selection pages: 341–343 (parts)*
+
+*The spelling and punctuation are those of the print; letter-spaced words are given in italics. Corrections of misprints are in brackets. Omissions are marked [...]. Bold is the editor's, and so are the headings.*
+
+## Recension: Heinrich, Dogmatische Theologie
+
+{p. 341} [...] Im weitern Verlaufe der Behandlung des unfehlbaren kirchlichen Magisteriums kommt auch die Frage zur Sprache, **ob wir von der Rechtmäßigkeit des jeweiligen zweifellos anerkannten Papstes eine unfehlbare Gewißheit haben (S. 588 ff.). Recensent glaubt dem Verfasser in der Bejahung dieser Frage zustimmen zu müssen** und erlaubt sich auch hier eine weitere Bemerkung über die Sache selbst anzuknüpfen. Es kann und wird nämlich von Keinem verneint, daß die höchsten Entscheidungen des jeweiligen Inhabers des päpstlichen Stuhles, der allgemein als Papst anerkannt wird, absolut {p. 342} sicher als unfehlbare Glaubensnorm zu gelten haben. Nur darin stimmen nicht Alle überein, wie man sich diese Unfehlbarkeit und deren *absolute Gewißheit* denken müsse, da ja möglicher Weise ein wesentlicher Defect bei einer Papstwahl vorkommen könne. — **Die einfachste Lösung ist freilich — und dieser neigt auch der Verfasser zu —, die thatsächliche Möglichkeit in concreto zu leugnen, insofern Gott der verheißenen Irrthumslosigkeit halber es der Kirche schulde, entweder wesentliche Defecte einer Papstwahl zu verhindern oder sie sofort aufzudecken und es somit zu einer allgemein und zweifellosen Anerkennung nicht kommen zu lassen.** „So gewiß Gott seiner Kirche in allem Nothwendigen beisteht, ist es unfehlbar gewiß, daß in einem von der Kirche zweifellos anerkannten Papste alle diese wesentlichen Bedingungen vorhanden sind“ (S. 592). Von diesem Gedanken ließen sich auch wohl Suarez und andere Theologen leiten, wenn sie der Bulle Julius II. „Cum tamen [*read* tam] divino“ die verbindende Kraft absprachen (Suar. de relig. tract. 3. l. 4. c. 57). Zwar sind dieselben in ihrem Ausdrucke nicht gerade glücklich gewesen, und darum wird nach S. Alph. theol. mor. l. 4. [*read* l. 3.] n. 112. von Seiten Viva's dem Suarez der Vorwurf eines „frivolum effugium“ gemacht: allein **sie scheinen sich von dem unsers Bedünkens richtigen Grundgedanken haben leiten lassen, daß alle jene und ähnliche Erlasse bezüglich der Papstwahl nur offenkundigen Defecten die Verungiltigung zudecretiren, d. h. solchen, welche entweder aus sich offenkundig sind, oder bei der Wahl noch entdeckt werden¹). Für einen solchen Fall ist dann die allgemeine Anerkennung eine Unmöglichkeit geworden.** — Die andere Lösung, welche der hl. Alphons l. c. befürwortet, scheint uns, wie dem Verfasser, nicht zu genügen, nämlich Gott und die Kirche supplire die fehlende Jurisdiction, so daß die Erlasse eines für rechtmäßig geltenden Papstes wegen der passiven Unfehlbarkeit der Kirche durch Gottes Beistand unfehlbar seien, selbst wenn der Inhaber des päpstlichen Stuhles an und für sich nicht rechtmäßig wäre. **Die *päpstliche* Gewalt nämlich kann von der Kirche nicht supplirt werden; die {p. 343} Unfehlbarkeit in den höchsten Lehrentscheidungen ist von Seiten Gottes nur dem *Papste* versprochen.** Sobald wir darum auf den göttlichen Beistand zurückzugreifen haben, liegt es näher zu sagen: **Gott muß seinen Beistand leisten, damit kein unrechtmäßiger Papst je als rechtmäßig und zweifellos gelte oder wenigstens nie einen der Form nach höchsten Entscheid erlasse. Selbst die Concession, welche Verfasser S. 592, Note noch allenfalls machen will, ist zu bedenklich, und mit den Worten der päpstlichen Erlasse, speziell Julius II. nicht harmonirend.**
+
+{p. 342} ¹) **Daß sich für diese Auffassung in der Bulle Julius II. selbst Gründe finden, ist von den tüchtigsten Canonisten zugestanden; folglich *muß* dieselbe in diesem restringirten Sinne verstanden werden; andere Bullen machen *ausdrücklich* solch' restringirende Clauseln.**
+
+{p. 343} **In ähnlicher Weise wie wir der Verheißungen Christi wegen die göttliche Providenz zugesichert haben, die nicht zulassen kann, daß ein als rechtmäßig geltender Papst in Wirklichkeit nicht rechtmäßig wäre**, sind wir auch in allen andern Punkten sicher, daß die formell als Kathedralentscheidungen sich darstellenden Erlasse alle nothwendigen Erfordernisse einer wirklichen Kathedralentscheidung haben. [...]
+
+## Die Note Heinrichs, auf die Lehmkuhl sich bezieht (Dogmatische Theologie II, 1876)
+
+{p. 592} ¹) Manche kathol. Gegner glaubten die unerschütterliche Festigkeit kirchlicher Lehrentscheidungen mit der Leugnung unserer Wahrheit vereinigen zu können, indem sie die Hypothese aufstellten, daß ein von der ganzen Kirche zweifellos als rechtmäßig anerkannter Papst durch Gottes Beistand Alles giltig und rechtmäßig vollziehe, wenn er auch nicht rechtmäßig sei. Allein das ist eine willkürliche, künstliche und dennoch ungenügende Annahme. Vgl. *Suarez* l. c. nr. 4 & 5. **Nur Das kann man sagen, daß etwaige Fehler, die etwa bei der Wahl eines Papstes stattgefunden haben, durch die allgemeine Anerkennung der Kirche sanirt werden.**
