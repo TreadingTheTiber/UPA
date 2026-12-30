@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPA Project: find a theologian</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1f2328;--mute:#5b636c;--line:#d8d4ca;--card:#fff;--link:#0b57a4;--head:#f1eee6}
+@media (prefers-color-scheme:dark){:root{--bg:#14171a;--fg:#e6e8ea;--mute:#9aa4ae;--line:#343a40;--card:#1c2024;--link:#7ab7ff;--head:#23282d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Georgia,"Times New Roman",serif}
+main{max-width:1200px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.6rem;margin:0 0 4px}
+p.lead{margin:0 0 20px;color:var(--mute)}
+a{color:var(--link)}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-bottom:12px}
+label{display:block;font:600 .82rem/1.4 system-ui,sans-serif;color:var(--mute)}
+select,input{width:100%;margin-top:4px;padding:9px 10px;font:16px system-ui,sans-serif;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:6px}
+select:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.bar{display:flex;gap:16px;align-items:center;margin:4px 0 12px;font:15px system-ui,sans-serif}
+button{font:15px system-ui,sans-serif;color:var(--link);background:none;border:0;padding:6px 0;text-decoration:underline;cursor:pointer}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font:600 .82rem system-ui,sans-serif;background:var(--head);white-space:nowrap}
+td.y,td.c{white-space:nowrap;font-variant-numeric:tabular-nums}
+td.n{min-width:190px}
+td.t{min-width:260px;font-size:.94rem}
+.msg{padding:20px}
+@media (max-width:640px){
+ .wrap{border:0;background:none;overflow:visible}
+ table,tbody,tr,td{display:block;width:100%} thead{display:none}
+ tr{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;padding:8px 12px}
+ td{border:0;padding:3px 0;min-width:0!important} td:empty{display:none}
+ td[data-l]::before{content:attr(data-l) ": ";font:600 .82rem system-ui,sans-serif;color:var(--mute)}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Find a theologian</h1>
+<p class="lead">Filter the table of the <a href="https://github.com/TreadingTheTiber/UPA">UPA Project</a>. The labels are explained in its <a href="https://github.com/TreadingTheTiber/UPA#classification-key-used-in-the-table-below">classification key</a>.</p>
+<form id="f" onsubmit="return false">
+<label>School<select id="school"><option value="">All</option></select></label>
+<label>Acceptance<select id="acc">
+<option value="">All</option>
+<option value="H">H: heals (also H+S)</option>
+<option value="S">S: sign (also H+S)</option>
+<option value="H+S">H+S only: both</option>
+<option value="-">Not stated</option></select></label>
+<label>Mark<select id="mark"><option value="">All</option></select></label>
+<label>Name, year or comment<input id="q" type="search" autocomplete="off"></label>
+</form>
+<div class="bar"><span id="count" role="status" aria-live="polite"></span><button type="button" id="reset">Clear filters</button></div>
+<div class="wrap"><table>
+<thead><tr><th scope="col">Year</th><th scope="col">Person</th><th scope="col">School</th><th scope="col">Acceptance</th><th scope="col">Marks</th><th scope="col">Comments</th><th scope="col">English</th></tr></thead>
+<tbody id="b"><tr><td colspan="7" class="msg">Loading the table…</td></tr></tbody>
+</table></div>
+</main>
+<script>
+const SRC='https://raw.githubusercontent.com/TreadingTheTiber/UPA/main/README.md';
+const $=i=>document.getElementById(i), F=['school','acc','mark','q'];
+const GROUPS=[['School 1',v=>/^1($|[ab])/.test(v)],['School 2',v=>/^2/.test(v)],['Between 1 and 2',v=>v==='1/2'],['School 3',v=>/^3/.test(v)],['Witnesses',v=>/^W/.test(v)],['Other',()=>true]];
+const NAMES={'1':'1: note not determinable','1a':'1a: divine faith, immediately','1b-i':'1b-i: divine faith, mediately','1b-ii':'1b-ii: ecclesiastical faith','1b-iii':'1b-iii: certain, without either name','1b-iv':'1b-iv: proximate to faith','2':'2: the effects only','2→1a':'2→1a: becomes of faith on use','1/2':'1/2: straddles both schools','3a-i':"3a-i: the Church's general contradiction counts",'3b-i':"3b-i: a part's judgment prevails",'3-i':'3-i: a general council has the last word','W1':'W1: practice and history','W2':"W2: a pope's own act or law",'W3':'W3: does not take a side','A':'A: adversary','—':'—: context only'};
+const MARKS={'N':'N','+2':"+2: keeps School 2's guarantee in reserve",'!2':"!2: rejects School 2's guarantee",'!I':'!I: definitions not infallible of themselves'};
+let ROWS=[];
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const plain=s=>s.replace(/\[([^\]]*)\]\([^)]*\)/g,'$1').replace(/\*/g,'').replace(/&nbsp;/g,' ').trim();
+function md(s){return esc(s).replace(/&amp;nbsp;/g,' ').replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2">$1</a>').replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/\*([^*]+)\*/g,'<em>$1</em>').trim();}
+function parse(t){
+  const L=t.split('\n'), h=L.findIndex(l=>/^\|\s*Year\s*\|\s*Person/.test(l)); if(h<0) return [];
+  const out=[];
+  for(let i=h+2;i<L.length&&L[i].startsWith('|');i++){
+    const c=L[i].replace(/^\||\|\s*$/g,'').split(/(?<!\\)\|/).map(x=>x.trim()); if(c.length<7) continue;
+    const m=/\((https?:[^)\s]+)\)/.exec(c[6]);
+    out.push({year:plain(c[0]),name:c[1],school:plain(c[2]),acc:plain(c[3]),marks:plain(c[4]).split(',').map(x=>x.trim()).filter(Boolean),com:c[5],pdf:m?m[1]:'',find:plain(c[0]+' '+c[1]+' '+c[5]).toLowerCase()});
+  }
+  return out;
+}
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const inGroup=(g,v)=>GROUPS.find(x=>x[1](v))[0]===g;
+function fill(){
+  const vals=[...new Set(ROWS.map(r=>r.school))], ord=Object.keys(NAMES), rank=v=>ord.indexOf(v)<0?99:ord.indexOf(v);
+  vals.sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b));
+  for(const [g] of GROUPS){
+    const v=vals.filter(x=>inGroup(g,x)); if(!v.length) continue;
+    const og=document.createElement('optgroup'); og.label=g;
+    if(v.length>1&&g!=='Other') og.append(new Option(g+', all','g:'+g));
+    v.forEach(x=>og.append(new Option(NAMES[x]||x,x))); $('school').append(og);
+  }
+  const mk=[...new Set(ROWS.flatMap(r=>r.marks))].sort((a,b)=>Object.keys(MARKS).indexOf(a)-Object.keys(MARKS).indexOf(b));
+  mk.forEach(m=>$('mark').append(new Option(MARKS[m]||m,m))); $('mark').append(new Option('No mark','-'));
+}
+function show(){
+  const s=$('school').value,a=$('acc').value,m=$('mark').value,q=fold($('q').value.trim());
+  const R=ROWS.filter(r=>(!s||(s.startsWith('g:')?inGroup(s.slice(2),r.school):r.school===s))
+    &&(!a||(a==='-'?!r.acc:a==='H+S'?r.acc==='H+S':r.acc.split('+').includes(a)))
+    &&(!m||(m==='-'?!r.marks.length:r.marks.includes(m)))&&(!q||fold(r.find).includes(q)));
+  $('b').innerHTML=R.map(r=>`<tr><td class="y">${esc(r.year)}</td><td class="n">${md(r.name)}</td><td class="c" data-l="School">${esc(r.school)}</td><td class="c"${r.acc?' data-l="Acceptance"':''}>${esc(r.acc)}</td><td class="c"${r.marks.length?' data-l="Marks"':''}>${esc(r.marks.join(', '))}</td><td class="t">${md(r.com)}</td><td class="c">${r.pdf?`<a href="${esc(r.pdf)}">PDF</a>`:''}</td></tr>`).join('')||'<tr><td colspan="7" class="msg">No entry has this combination.</td></tr>';
+  $('count').textContent=R.length===ROWS.length?`${ROWS.length} entries`:`${R.length} of ${ROWS.length} entries`;
+  const p=new URLSearchParams(); F.forEach(i=>{if($(i).value)p.set(i,$(i).value)});
+  history.replaceState(null,'',p.toString()?'#'+p:location.pathname+location.search);
+}
+function restore(){const p=new URLSearchParams(location.hash.slice(1));F.forEach(i=>{if(p.has(i))$(i).value=p.get(i)});}
+F.forEach(i=>$(i).addEventListener('input',show));
+$('reset').addEventListener('click',()=>{F.forEach(i=>$(i).value='');show();});
+fetch(SRC).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{ROWS=parse(t);if(!ROWS.length)throw 0;fill();restore();show();})
+ .catch(()=>{$('b').innerHTML='<tr><td colspan="7" class="msg">The table could not be loaded. Read it in the <a href="https://github.com/TreadingTheTiber/UPA#classification-key-used-in-the-table-below">README</a> instead.</td></tr>';});
+</script>
+</body>
+</html>

@@ -115,6 +115,8 @@ Every mark rests on the author's own words, not on opinions he reports or object
 
 **Abbreviations in the table:** EN = English, LA = Latin, IT = Italian, FR = French, GR = Greek, MD = Markdown Format (.md), Word = Word Document Format (.docx), PDF = PDF Format (.pdf).
 
+**To filter the table** by school, acceptance or mark, or to search it, use the [filter page](https://treadingthetiber.github.io/UPA/).
+
 | Year | Person       | School       | Acceptance | Marks | Comments&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | EN/PDF | EN/Word | EN/MD | LA/IT/FR-EN/PDF | LA/IT/FR-EN/Word | Source |
 |-------|--------------|--------|--------|--------|--------|--------|---------|-------|-----------|------------|--------|
 | 0203  | [Tertullian](https://github.com/TreadingTheTiber/UPA/tree/main/0203%20Tertullian) | W1 | | | | [View](https://github.com/TreadingTheTiber/UPA/blob/main/0203%20Tertullian/0203_Tertullian_EN_WORD.pdf) | [Download](https://github.com/TreadingTheTiber/UPA/raw/refs/heads/main/0203%20Tertullian/0203_Tertullian_EN_WORD.docx) | [View](https://github.com/TreadingTheTiber/UPA/blob/main/0203%20Tertullian/0203_Tertullian_EN.md) | [View](https://github.com/TreadingTheTiber/UPA/blob/main/0203%20Tertullian/0203_Tertullian_LA_EN_WORD.pdf) | [Download](https://github.com/TreadingTheTiber/UPA/raw/refs/heads/main/0203%20Tertullian/0203_Tertullian_LA_EN_WORD.docx) | [View](https://verlag.oeaw.ac.at/csel-70) |
