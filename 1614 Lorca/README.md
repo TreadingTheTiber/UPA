@@ -53,7 +53,7 @@
   "excerpt_title": "Question I, Article I, Disputation III, no. XI; Disputation VI, no. XIIII; the editor's note at the end of the treatise On the Catholic Loci; Section III, Disputation XLVIII, nos. VI and X",
   "author": "Petrus de Lorca",
   "author_anglicized": "Pedro de Lorca",
-  "classification": "W3",
+  "classification": "1",
   "year_written": "n/a",
   "year_published": "1614",
   "volume": "n/a",
