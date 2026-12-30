@@ -12,9 +12,15 @@
 
 - *Version: 1.0*
 
-- *Selection pages: 626–631*
+- *Selection pages: 624–631*
 
 *Del Bene, a Theatine and a qualifier of the Roman Inquisition, takes up the question in three doubts of his work on the Holy Office. They are not in the first edition of 1666, and are given here from the second, which appeared after his death. He holds it "with the certainty of faith" that the man elected pope and received by the universal Church is true pope, and this even before he defines anything: the Church, joined with her head, holds it, and she cannot err about "the living rule of faith," not even by a purely speculative error. The revealed universal was revealed "so that we may believe this contingent particular," and moral certainty about the election is enough to apply it. A man barred by divine law (a woman, or one not baptized or ordained) God will not let be elected, or will expose before the Church receives him; a defect of positive law the Church's acceptance wholly clears. He considers the answer that God would protect the Church even under a man who was not pope, and rejects it: either God would assist such a man, and then nobody would be incapable of the papacy; or He would only keep him from defining, and that would need many miracles. A pope who becomes a heretic keeps his power "as long as the Pontiff is tolerated by the Church, and is publicly acknowledged as universal Shepherd," until the Church deposes him.*
+
+## The pope cannot err in proposing the faith, nor infect the Church with a hidden heresy (pp. 624–625)
+
+{p. 624} [...] **No Roman Pontiff who is held to be such by the universal Church can err,** [...]
+
+{p. 625} [...] **But if the heresy is not known in the Church, but is perhaps under some controversy, and he, out of malice or ignorance, should wish to infect the Church, he will not be able to do that either; because before he accomplished it God would either take him out of this life, or prevent the definition in some other way, or finally bring it about that he pronounced what is true;** [...]
 
 ## What the pope's authority rests on (p. 627)
 
@@ -64,7 +70,7 @@
   "title_english_long": "On the Office of the Holy Inquisition concerning Heresy, with the Bulls, Old and Recent, That Belong to the Same Matter or the Same Office, and with the Theological Sources for Qualifying Propositions",
   "title_original_short": "De officio S. Inquisitionis",
   "title_english_short": "On the Office of the Holy Inquisition",
-  "excerpt_title": "Part II, Doubts 248 (parts), 249 and 250",
+  "excerpt_title": "Part II, Doubt 247 (nos. 5, 10, 15 and 18) and Doubts 248, 249 and 250",
   "author": "Thomas Delbene",
   "author_anglicized": "Tommaso Del Bene",
   "classification": "1a",
@@ -77,7 +83,7 @@
   "chicago_citation": "Del Bene, Tommaso. De officio S. Inquisitionis circa haeresim. Pars posterior. Editio altera. Lyon: Sumptibus Laurentii Arnaud, Petri Borde, Joannis et Petri Arnaud, 1680.",
   "last_edit": "2026-12-30",
   "version": "1.0",
-  "selection_pages": "626–631",
+  "selection_pages": "624–631",
   "OCR_by": "claude-opus-5-6 (transcribed from page images, adversarially reviewed)",
   "translation_by": "claude-opus-5-6",
   "url": "https://archive.org/details/bub_gb_4fQGcViHTBoC/page/n671"

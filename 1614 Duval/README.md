@@ -12,7 +12,7 @@
 
 - *Version: 1.0*
 
-- *Selection pages: 200, 202, 210, 235, 238–239, 302–309, 431–432, 588–589, 593–594 (parts; the page numbers of the print jump)*
+- *Selection pages: 301–309 and 426–433; single passages on pp. 200, 202, 210, 235, 238–239, 588–589 and 593–594*
 
 *Duval, a royal professor of theology at the Sorbonne, wrote this defence of the papacy against Edmond Richer and Simon Vigor. He denies that it is of divine and Catholic faith that this man is pope, since the canonical election is known only by the light of nature. But it is "morally most certain" that Paul V is true pope, "because the whole Church acknowledges and looks up to him as such," and in such a matter she "cannot err": falsehood can be present "speculatively," but not "practically and morally," because Providence "will never let these defects happen." Whoever denies it is at the least rash. Beside this he puts the guarantee of the man's acts. John XII, too young when he was elected, "is to be called a tolerated Pontiff rather than a true and legitimate one," and yet he "could never turn aside from defining the truth." If the accepted man is not pope, Duval gives two answers: his false definition would come to light before the Church generally received it; and besides, such a man "will never err," because God will not let what is false be thrust upon the Church. The true pope is infallible when he defines without a council, and the Holy Spirit never lets him propose an error to the Church. But Duval holds this infallibility only as "absolutely certain," not as of faith, and so he says that papal definitions "are not of faith until the Universal Church [...] has accepted them." He thinks it "much more probable" that a heretical pope remains pope until the Church has judged him. [La Placette](https://github.com/TreadingTheTiber/UPA/tree/main/1688%20La%20Placette) (1688) quotes Duval's second answer and argues against it.*
 
@@ -66,9 +66,17 @@
 
 ## Certain, but not of faith (pp. 210, 235)
 
-{p. 210} [...] **although it is not of faith that the Supreme Pontiff, apart from a council, enjoys the privilege of infallibility, even if he acts as Pontiff, yet this is absolutely certain and undoubted, since the Holy Spirit is perpetually present to him, lest even the least error creep in when he defines.** [...]
+{p. 210} [...] **although it is not of faith that the Supreme Pontiff, apart from a council, enjoys the privilege of infallibility, even if he acts as Pontiff, yet this is absolutely certain and undoubted, since the Holy Spirit is perpetually present to him, lest even the least error creep in when he defines.**
 
 {p. 235} [...] **For although a decree of the Pontiff, in so far as it comes from him alone, is not of faith, since his infallibility in decreeing is by no means established by Catholic faith, as we declared above: nevertheless, if this condemnation is approved by the universal Church, though she is spread abroad and not gathered in a council, no one can any longer contradict it without harm to the faith;** [...]
+
+## Pope and council cannot disagree (p. 594)
+
+{p. 594} [...] **Yet if there could be (which we do not believe) an opposition between the two, then, since it is certain that the Pontiff, apart from a council, enjoys the privilege of infallibility by force of the prayer of Christ,** while it is not so surely established that the greater part of a council prevails against the lesser in defining the truth, **we should have to adhere wholly, and stand firmly, by the judgment of the Pontiff against the greater part of the council.** [...]
+
+## Why hidden heresy does not remove a pope (p. 430)
+
+{p. 430} [...] **The Church, too, would always be in doubt about her head; because, since internal faith does not come forth outside,** *for no one knows the things of a man but the spirit of the man that is in him,* **Christians could doubt whether their Pontiff was a true one, which would turn to the very great ruin of the Church.** [...]
 
 ## A heretical pope (p. 431)
 
@@ -80,7 +88,7 @@
   "title_english_long": "Disputation in Four Parts on the Supreme Power of the Roman Pontiff over the Church",
   "title_original_short": "De suprema Romani Pontificis in Ecclesiam potestate",
   "title_english_short": "On the Supreme Power of the Roman Pontiff over the Church",
-  "excerpt_title": "Part II, Questions 1–3 and 5; Part III, Question 9; Part IV, Question 10 (parts)",
+  "excerpt_title": "Part II, Question 5 (pp. 301–309); Part III, Question 9; passages from Part II, Questions 1–3, and Part IV, Question 10",
   "author": "Andreas Duvallius",
   "author_anglicized": "André Duval",
   "classification": "1/2",
@@ -93,7 +101,7 @@
   "chicago_citation": "Duval, André. De suprema Romani Pontificis in Ecclesiam potestate disputatio quadripartita. Paris: Dionysius Langlaeus, 1614.",
   "last_edit": "2026-12-30",
   "version": "1.0",
-  "selection_pages": "200, 202, 210, 235, 238–239, 302–309, 431–432, 588–589, 593–594 (parts; the page numbers of the print jump)",
+  "selection_pages": "301–309 and 426–433; single passages on pp. 200, 202, 210, 235, 238–239, 588–589 and 593–594",
   "OCR_by": "claude-opus-5-6 (transcribed from page images, adversarially reviewed)",
   "translation_by": "claude-opus-5-6",
   "url": "https://archive.org/details/ita-bnc-mag-00002584-001/page/n287"

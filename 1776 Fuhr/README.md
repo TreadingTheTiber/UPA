@@ -12,7 +12,7 @@
 
 - *Version: 1.0*
 
-- *Selection pages: 337–344 (n. 76 and its note (o), parts)*
+- *Selection pages: 337–344 (n. 76 and its note (o))*
 
 *Fuhr, a Conventual Franciscan, wrote this textbook for the Elector of Cologne's new Lyceum at Bonn; its title page says that it is "gathered from various authors," and on simony he refers to the Jesuit Johann Rupp. He puts the thesis modestly: the statement that Pius VI, or whoever sits at the time, is Vicar of Christ is "not improbably" reckoned by others among the things revealed. His reason is that the succession of the popes is of faith, and the single popes accepted by the Church make up that succession; the infallibility of the accepting Church "easily passes over" into the particular case. God will not permit a defect of divine law in the man accepted; one of Church law "the acceptance of the universal Church will supply," though an election is not healed "while the fault remains." His sixth objection is Paul IV's *Cum ex apostolatus*. He answers that the bull is meant "of a heretic as such and remaining such," as its own preamble allows; he does not discuss its words on heresy before the election, or on "the obedience rendered to him by all." A pope who fell into notorious heresy would fall from office, and the Church's acceptance of him would cease, but he thinks that God would hardly permit it. Since the thesis is only deduced "by many against many who are orthodox also," its opponents are not to be called heretics; he sends the reader to [Muratori](https://github.com/TreadingTheTiber/UPA/tree/main/1714%20Muratori) for their arguments, "solidly and learnedly gathered."*
 
@@ -67,7 +67,7 @@
   "chicago_citation": "Fuhr, Marcus. Epitome dogmatico-historico-theologica bipartita. Pars prima. Cologne: Officina Horstiana, 1776.",
   "last_edit": "2026-12-30",
   "version": "1.0",
-  "selection_pages": "337–344 (n. 76 and its note (o), parts)",
+  "selection_pages": "337–344 (n. 76 and its note (o))",
   "OCR_by": "claude-opus-5-6 (transcribed from page images, adversarially reviewed)",
   "translation_by": "claude-opus-5-6",
   "url": "https://www.digitale-sammlungen.de/en/view/bsb11118304?page=353"
