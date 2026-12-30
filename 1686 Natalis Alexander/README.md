@@ -49,7 +49,7 @@
   "excerpt_title": "Dissertation I, On the Schism That Gave Occasion to the Councils of Pisa and Constance, no. 9; Dissertation IV, On the Authority and Sense of the Decrees of Sessions 4 and 5 of the Synod of Constance, art. 3, no. 8; Scholion I on Dissertation I (1699)",
   "author": "Natalis Alexander",
   "author_anglicized": "Noël Alexandre",
-  "classification": "W3",
+  "classification": "1",
   "year_written": "n/a",
   "year_published": "1686",
   "volume": "Sæculi XV et XVI pars secunda",
