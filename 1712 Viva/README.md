@@ -12,9 +12,9 @@
 
 - *First printed at Padua in 1712 ([record](http://id.sbn.it/bid/BA1E013677)). This text is from the Padua edition of 1726.*
 
-- *Last Edit: December 29, 2026.*
+- *Last Edit: December 30, 2026.*
 
-- *Version: 1.1*
+- *Version: 1.2*
 
 - *Selection pages: 63–65*
 
@@ -56,6 +56,14 @@ It is confirmed, finally, because we are bound by divine faith to believe that t
 
 **IV.** Other objections which heretics raise against these matters, such as concerning Pope Formosus, who held the papal seat for six years and was afterwards declared a pseudo-pontiff by Stephen VII, to such an extent that Stephen again ordained those who had received Orders from Formosus: As well as concerning Honorius I, who is found among those condemned by the Sixth Synod; these matters are to be examined in Bellarmine's work, book 4, "On the Pontiff," where he shows that these objections are improperly raised. For Formosus was a legitimate Pontiff, and Stephen VII erred not as Pontiff, but as a private man, while he raged against the dead Formosus, casting his corpse into the Tiber, because he had previously been prohibited by Formosus from obtaining the papacy. Honorius, however, was inserted among those condemned by the Sixth Synod only by Schismatics, not by Catholics.
 
+## Note: Viva on simoniacal election
+
+In his [*Opuscula theologico-moralia* (Padua, 1721), p. 139](https://archive.org/details/opusculatheologi14viva/page/n426), Viva asks whether a simoniacal election of a pope is void. Suárez and others deny it, he says, because the chapter *Licet* excepts the election of a pope, "lest the Church be exposed to dangers of schisms"; but the more common opinion affirms it, because of the bull of Julius II. He then says what follows from that opinion:
+
+> Hence, according to this opinion, a simoniacal Pontiff is bound, even after any lapse of time, to abdicate the Pontificate, finding some pretext so as not to defame himself or others, since he is not an apostolic but an apostatic Pontiff. Meanwhile, however, all his acts are valid, because by the law *Barbarius*, where there is common error with a colored title, the Church supplies jurisdiction. But if the simony is public, not only is he himself bound to lay down the Pontificate, but all his acts are also invalid, and the Cardinals are bound to elect another, since Julius II so decreed in the aforesaid bull, revoked by no one.
+
+On that opinion, then, no lapse of time mends the election; the Church supplies only the jurisdiction.
+
 ```json
 {
   "title_original_long": "Cursus Theologicus Ad usum Tyronum elucubratus, Pars Quarta: De Fide, Spe, et Charitate",
@@ -72,8 +80,8 @@ It is confirmed, finally, because we are bound by divine faith to believe that t
   "editors": "n/a",
   "publication_place": "Patavii",
   "chicago_citation": "Viva, Dominicus. Cursus Theologicus Ad usum Tyronum elucubratus, Pars Quarta: De Fide, Spe, et Charitate. Patavii: Ex Typographia Seminarii, apud Joannem Manfrè, 1726.",
-  "last_edit": "December 29, 2026",
-  "version": "1.1",
+  "last_edit": "December 30, 2026",
+  "version": "1.2",
   "selection_pages": "63–65",
   "OCR_by": "claude-sonnet-4-5-20250929",
   "translation_by": "claude-sonnet-4-5-20250929",
