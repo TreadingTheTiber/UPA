@@ -1,0 +1,43 @@
+# Institutiones Canonicæ sive Jus Ecclesiasticum (*Canonical Institutes, or Ecclesiastical Law*)
+
+**by Jakob Wiestner, S.J. (1640–1709); Munich (Johann Jakob Remy) 1705**
+
+[Online Location of Text Here](https://www.digitale-sammlungen.de/en/view/bsb11705818?page=390)
+
+- *Latin transcribed by AI (claude-opus-5-6) from the page images of the edition of 1705, and checked against them word by word by two adversarial readers working separately.*
+
+- *Literal translation from the Latin performed by AI (claude-opus-5-6).*
+
+- *Last Edit: December 30, 2026.*
+
+- *Version: 1.0*
+
+- *Selection pages: 306–308 (nos. 368–375)*
+
+*The spelling, accents, capitals and punctuation are those of the print; the long s is given as s, and abbreviations by a stroke are written out. Corrections of misprints are in brackets. Omissions are marked [...]. Bold is the editor's. The headings are ours.*
+
+## Titulus VI. De Electione & Electi Potestate. Dubium quintum. An à Cardinalibus electus verus Pontifex evadat solâ electione
+
+{p. 306} 368\. Dubium quintò est, an à Cardinalibus legitimè electus verus summus Pontifex evadat solâ electione. Ratio dubitandi est; quòd talis non indigeat Confirmatione: imò huic locus non sit, propter defectum superioris, à quo electo ea conferatur, *c. Licet cit.* Sed, etsi hoc ita sit: atque insuper Cardinales pœnitentiâ ducti ab electione, semel legitimè peracta, recedere & ad novam procedere non valeant, **electi tamen consensum seu acceptationem accedere est necesse, ut verus summus Pontifex sit** & per electionem inchoatum inter ipsum & Ecclesiam spirituale conjugium ratificetur, Bonacina *de Elect. Papæ 2. pr. n. 9.* & Barbosa *cit. cap. 1. n. 112.* Electione autem acceptatâ plenam administrationem, Glossa *fin. c. cit.* à Deo immediatè collatam habet, secundùm *can. 1. dist. 23.* & illud Innocentii III. *Potestas nostra non est ex homine, sed à Deo, c. Novit. 13. de Judiciis.*
+
+369\. Consecratio tamen accedere debet, ut spirituale illud conjugium perficiatur, & electus ea etiam, quæ sunt Ordinis Episcopalis, valeat exercere, Sylvester *V. Consecratio 1. n. 2.* & aliis relatis idem Barbosa *n. 118.* Unde etiam Papa ante Consecrationem & Coronationem in Bullis se *Episcopum* non absolutè, sed *Electum* appellat. & tempus, quod inter utramque & electionem intercedit, non *Apostolatûs sui:* sed *Suscepti Apostolatûs officii vocat,* Glossa *in Reg. Juris in 6. super Data V. Pontificatus* & Laiman *in c. Licet cit. n. 7.*
+
+## Dubium sextum. An summi Pontificis electio valeat impugnari
+
+370\. Dubium sextò est, an summi Pontificis electio valeat impugnari. Ratio dubitandi nascitur ex textibus in speciem contrariis, *c. Licet cit. & can. Si Papa 6. dist. 40.* quorum priori à duabus partibus electus *Absque ulla exceptione* pro Romano Pontifice habendus: posteriori judicio humano obnoxius dicitur, *Si deprehendatur à fide devius,* sive lapsus in hæresin: quæ, cùm Papatum adimat, excipiendô opponi poterit, non duarum duntaxat partium, sed omnium suffragiis electo, *arg. Reg. Invitus 156. §. 1. ff. & Reg. Qui ad agendum 71. in 6.* Nodus hic solvendus & textus conciliandi sunt auxiliô distinctionis; etsi enim à duabus partibus electo excommunicationis ab ipso aut eligentibus contractæ, ex natalium, Ordinis sacri, clericatûs, {p. 307} & significationis defectu, aut ex homicidio alióve simili crimine depromptæ exceptiones opponi, *c. Licet cit.* non permittantur:
+
+371\. obiici tamen ei valent **imprimis defectus Jure Naturali aut Divinô eum ad Papatum reddentes inhabilem, vg. quòd infans, amens, femina vel nondum baptizatus aut Hæreticus sit,** *can. Si Papa cit.* **quia talia impedimenta & defectus tolli & suppleri nequeunt Jure humanô.** Deinde exceptiones, electionis substantiam vel libertatem impedientes, vg. quòd electio pauciorum, quàm duarum partium, vel laicorum aut etiam clericorum non-Cardinalium, ac proinde eligendi potestate notoriè carentium, suffragiis celebrata: vel gravi & ad ejus personam eligendam injustè incussô metu extorta, vel Simoniaca sit, per *can. Si quis pecunia 9. dist. 79. Constit.* Julii II. quæ incipit *Cùm tam Divino,* editam in Concil. Lateran. *Sess. 5.* & Concil. Constantiens. *Sess. 39.* Panormit. *in c. Licet cit. n. 3.* & Fagnan. *in c. cit. n. 20.*
+
+Neque obstat; quòd metu extortam & Simoniacam summi Pontificis electionem non irritet Jus Naturale aut Divinum: humanô autem Jure quocunque, & Conciliari etiam atque Apostolicâ Constitutione proditæ pœnæ & nullitates summum Pontificem non ligent; cùm Antecessoribus suis parem potestatem habeat & Conciliis majorem, *c. Significasti 4.* par autem in parem imperium non habeat, *c. Innotuit 20.* & multò minùs inferior in superiorem, *c. Cùm inferior 16. de Majorit. & Obed.* Non, inquam, hoc obstat; quia, **licet à Conciliis & ipsis summis Pontificibus antecessoribus leges poni non possint successoribus, verè & legitimè electis: præscribi tamen ab iis potuit forma & conditiones necessariò observandæ in Electione; ut istâ verus ac legitimus Pontifex evadat,** Azor *cit. q. 7. §. & certè* Laiman *in c. Licet cit. n. 4.*
+
+## Dubium septimum. An Cardinales, si Papam invalidè electum advertant, ad novam electionem procedere valeant
+
+372\. Unde Dubium oritur septimò, an, si Papam ex quacunque causâ invalidè electum advertant Cardinales, ad alterius novam electionem procedere valeant. Posse casu, quô, sicut deberet electus, Papatui & electioni suæ renuntiaret, nemo est, qui inficias eat. **Casu autem, quô ita electus, ut Papam se gereret, priusquam novæ electionis negotium aggrediantur, Concilii Generalis de electionis nullitate pronuntiantis, sententiam expectandam,** Azor *cit. q. 7. §. Si demum* & Laiman *cit. n. 3.* desumunt ex Concil. Constant. *Sess. cit.* Ubi id de casu, quô electio metu extorta est, in terminis habetur.
+
+373\. Nullitatis tamen declaratione factâ novi Pontificis electio, non ad istius PP. sed ad Collegium Cardinalium pertinet; cùm huic illius eligendi potestas Generalibus Conciliis approbantibus, *c. Licet & l. Ubi periculum citt.* concessa & firmata, non sit auferenda, nisi ex causa gravis necessitatis: quæ tali casu non urget. Urgeret autem, si propter sacri istius Collegii PP. discordiam Schisma metuendum, vel tollendum esset, quod, illis in diversa abeuntibus & Ecclesiæ pacem perturbantibus, est ortum, ut cum Albano *de Cardinal. q. 3.* Azor *cit. lib. 4. cap. 2. q. 13. §. Cæterùm* Laiman *in c. Licet cit. n. 5.* & aliis tradit Barbosa *cit. cap. 1. n. 76.*
+
+## Dubium octavum. An fallibiles sint definitiones Pontificis nulliter electi, & acta ejus irrita
+
+374\. Dubium octavò est, an fallibiles definitiones: & hæ aliáque acta Pontificis, ob aliquem Divini aut Humani Juris defectum nulliter electi, irrita sint. Plurimùm interest, an ejusmodi defectus notorius sit, vel occultus; cùm, **si notorius & publicus sit, pro Christi Vicario & B. Petri Successore ab Ecclesia recipiendus, ejúsque acta pro Apostolicis habenda non sint. Si verò sit {p. 308} occultus, Divina providentia, quæ in necessariis non deficit, permissura non sit, ut controversam quæstionem ex Cathedra definiendô Ecclesiæ pro Fidei dogmate errorem proponat. Eâdem aut Ecclesiâ jurisdictionis defectum supplente cætera ejus acta subsistent** non minùs, quàm propter necessitatem aut utilitatem publicam, Ecclesiâ vel Republicâ ejusdem defectum supplente, subsistunt sententiæ cæteráque acta judicis, errore publicô existimati, per textus aut *arg. l. Barbarius 3. ff. de Offic. Præt. §. Veruntamen* post *can. Infamis 3. q. 7.* & tradenda *Lib. 2. Tit. 1. à n. 63.*
+
+375\. Accedit; quòd imprimis **ex alicujus, humanô tantùm Jure requisitæ conditionis defectu invalida ejus electio, ipsâ universalis Ecclesiæ acceptatione convalescat,** ex mente Eminentiss. Pallavicini *de Fide cap. 7. n. 104.* & Haunoldi *Theolog. lib. 3. Tract. 1. n. 164.* ubi uterque distinguit inter summi Pontificis duplicem electionem. Unam peractam à Cardinalibus: alteram à tota Ecclesia, ab illis electum acceptante, eum tanquam Christi in terris Vicarium & B. Petri Successorem honorante, & in electione Cardinalium intervenientes defectus supplente. Deinde; quòd **ex communi TT. præsertim modernorum sententia fide Divina credibile sit, quemlibet summum Pontificem, postquam à tota Ecclesia acceptatus est, verum Christi Vicarium & B. Petri Successorem esse; ac proinde providentia Divina permissura non sit; ut, qui Naturalis aut Divini Juris impedimentô laborat, in eum eligatur, aut saltem electus à tota Ecclesia acceptetur,** ut solidè ostendunt & SS. PP. Conciliorúmque authoritate firmant Suarez *de Fide disp. 10. s. 5. à n. 2.* Palao *Tract. 4. disp. 1. p. 5. §. 2. à n. 9. citt.* Pallavicinus *n. 141.* & Haunoldus *à n. 157.*
