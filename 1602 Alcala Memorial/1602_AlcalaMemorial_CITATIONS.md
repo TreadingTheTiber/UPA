@@ -566,7 +566,7 @@ The repo's README for 1577 Palacios already records the two substantive changes 
   - "et" for "&".
 - **Omission (S).** The quotation ends at "*sed evidenter cognitae.*" The *Memorial* shows no ellipsis, but Vega's sentence continues "*atque ideo & postea diffinitae, & ut certae ex fide receptae ab illis, qui non habuerunt de earum ueritate euidentiam.*"
 - **Context (S).** This sentence is Vega's *Argum. 1* for his own thesis, given in the margin as "*Certa est ex fide, conclusio illata ex una credita et altera euidenti*". Shortly before it, he asks: "*An non patres in Concilio generali per fidem sciunt, illud esse legitimum & generale Concilium, priusquam eam propositionem definiant?*" Vega thus uses "hic Papa est rite et canonice electus" as an evident premise from which a conclusion *de fide* follows. The *Memorial* uses the same words to show that the matter is not *de fide*.
-- **The repo's reading.** The README's "three routes" paragraph quotes the very clause the *Memorial* omits, and classes Vega W ("evidence").
+- **The repo's reading.** The "three routes" paragraph in [Proposal, exercise, and evidence](https://github.com/TreadingTheTiber/UPA/blob/main/_Proposal-Exercise-Evidence.md) quotes the very clause the *Memorial* omits, and classes Vega W ("evidence").
 
 **Cano (Q29 against 1563_Cano_LA.md, VI c. ult., pp. 234–238).**
 
