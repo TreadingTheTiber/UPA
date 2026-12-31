@@ -32,6 +32,8 @@ The fact remains contingently fallible (moral certainty only; the Paul IV discov
 
 **[Vitus Pichler](https://github.com/TreadingTheTiber/UPA/tree/main/1716%20Pichler)** (1716, classed 1/2) gives School 2's guarantee as the least that all must hold. Whether it is an article of faith that the accepted man is true pope is disputed "even among Catholic Doctors," though many affirm it "most probably." But "this at least is of faith according to all, that a Pontiff so accepted is *infallible*, if he defines something, even if it could happen that he were only putative."
 
+**Against the guarantee without the fact.** [Coelestin Mayr](https://github.com/TreadingTheTiber/UPA/tree/main/1717%20Mayr) (1717, classed 1a) takes up the answer that God would supply what a supposed pope lacked: such a man would be "an image and a dead head, moved from without by another." [Cacherano](https://github.com/TreadingTheTiber/UPA/tree/main/1681%20Cacherano) (1681, 1a) and [Sedlmayr](https://github.com/TreadingTheTiber/UPA/tree/main/1736%20Sedlmayr) (1736, 1b-i) hold that the promise was made to the true head only: to "true Pontiffs alone," and "not to a putative and pseudo-head." These authors carry the mark **!2** in the main table.
+
 Note: Sometimes the School 2 concept may be referred to as "person vs. authority" guarantee (see Sfondrati and Lombardus).
 
 ## School 3 — outside UPA: the reception-guarantee
