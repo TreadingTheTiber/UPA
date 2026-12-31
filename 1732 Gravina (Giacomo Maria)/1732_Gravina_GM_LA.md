@@ -1,0 +1,31 @@
+# Synopsis Theologiæ Veterum Patrum (*Synopsis of the Theology of the Ancient Fathers*)
+
+**by Giacomo Maria Gravina, C.R. (Theatine; c. 1697–1787), consultor and qualificator of the Holy Office in Sicily; first part, Palermo (Felicella) 1732**
+
+[Online Location of Text Here](https://www.digitale-sammlungen.de/en/view/bsb11059773?page=108)
+
+- *Latin transcribed by AI (claude-opus-5-6) from the page images of the edition of 1732, and checked against them word by word by two adversarial readers working separately.*
+
+- *Literal translation from the Latin performed by AI (claude-opus-5-6).*
+
+- *Last Edit: December 30, 2026.*
+
+- *Version: 1.0*
+
+- *Selection pages: 83–84*
+
+*The spelling, accents, capitals and punctuation are those of the print; the long s is given as s, and abbreviations by a stroke are written out. Corrections of misprints are in brackets. Some of the breaks between paragraphs are the editor's. Bold is the editor's. The section on the custom of the Church, nos. 164–166, is given whole, with the marginal note (a) of p. 84 on Paul IV's bull; the other marginal notes only give the places of Scripture.*
+
+## De Consuetudine Ecclesiæ.
+
+{p. 83} 164\. Theologicis fortasse locis deficere crederemur *Consuetudinem Ecclesiæ* non expendentes: quod tamen alio transferendum ducimus, proprie non omittimus: peculiaris hanc expectat materia tractatusque proprius de Fide Christiana. Quum enim inibi de notis Ecclesiæ Christi profuso sit nobis calamo disserendum, repetituri plane nonnisi essemus, quod heic fortasse agitatum optares. Propterea ne tibi recoctam crambem cogamur illic apponere; te eodem consultius remittimus. Ceterum quo quidquam gustes, & non prorsus jejunus abscedas, intelligere modo potes, Ecclesiæ consuetudinem in credendo infallibilem esse: nimirum **quidquid illa tanquam *Fidei dogma* tenet, prorsus omninoque esse verum,** nec quidquam falsum, quod ipsa aut credit, aut dicit credendum esse. Ea enim verba id forte evincere deprehenderis; *Sponsabo te mihi in Fide in sempiternum*; (a) nam si Ecclesiæ Fides deesset, jam Sponsi Sponsæque matrimonium dirimeretur.
+
+165\. Quia vero isthæc verba indeficientem Ecclesiam, seu nunquam a professa fidelitate recessuram, rectius satiusque prodere videbuntur; nec tamen illam dum ex errore unum credit aut alterum, quod neque in re verum est neque ipsius falsitatem Deus patefecerat, infidelem dixeris ac matrimonium diremtum; aliunde iccirco quod adsertioni nostræ validius robur adjiciat, arcessemus monumentum. Et quidem nullus jam dubitabis, quin tibi rem hancce suasam omnino facias, si perpenderis, nullum esse alioqui debitum audiendi Ecclesiam, inque ejus obsequium intellectum captivandi, neque Christum met ipsum in his ei verbis faventem, (b) *Qui vos audit me audit*, &, (c) *si Ecclesiam non audierit, erit ut ethnicus & publicanus.* Profecto quis rite ac recte devinciri poterit, ut sequatur cœtum errantem in eo ipso in quo errat? Ea igitur ratione qua irrita sua fieri verba omnimodis Christus non patietur, eo illis tetendisse credendus est, ut se continuo Ecclesiam docturum significaret, suggesturumque singula ad *Christianismum* spectantia, atque perenniter defensurum, ne ab omnibus auscultandam eam ubi {p. 84} loqueretur, errare accidat. Quod si (ut exploratum jam est) consensus Patrum communis, quum in aliquo (silente etiam circa eum Pontifice) tradendo sensu Scripturæ omnes conveniunt, magni tantique habendus proponitur, ut grande esset piaculum vel paullulum eis refragari; quidni Ecclesiæ & Patrum par minime fuerit utrorunque caussa, ut quidquid ipsa practice credit, omnino, æque ac quod isti docent, excipi debeat; utrunque nimirum ineluctabiliter? atque id multo magis, dum in consensu omnium fidelium ineopte [in eopte] is ille Patrum qui & de numero fidelium sunt, continetur.
+
+166\. Ut autem omnino omnem hæsitationem pellas, doctiorque evadas, eo id animo fuisse dictum velimus scias, quo non in quibusque ab Ecclesia creditis, sed solum creditis ut *de fide* & a Deo acceptis, tantum illi juris profiteamur. Nimirum **non pauca sunt, quæ firmissime ac citra dubitationem omnem ea tota credit, quæ quum non ut *de fide* credat, nec tibi hujusmodi obligationem ingerit, nec sibi in iis *infallibilitatem* suadet, aliisve venditat.** Profecto Ecclesiæ consuetudini acceptam referimus illibatam *MARIÆ VIRGINIS* Conceptionem, universi fidelium huic obsequuntur, corda etiam plerique fundunt & animos, cui & ipsos nos, quam qui maxime, a pueritia devinximus, votisque obstrinximus. Sed quid? infidelitatis fortasse pœnam qui secus senserit, luet? non ita usquenunc illa credit, neque tu ita credere modo cogeris: in *fide* etsi illam *audax* oppugnas, non deficis; nec si *pius* propugnas, in fide proficis: proficies autem in *caritate*, ubi te ad id, uti credo, laudabilis erga *Dei* Matrem pietas impulerit.
+
+**Singuli etiam Catholicorum quem particularem hominem suo quovis tempore ut Papam adorant, Apostolorum Principi successisse, atque Christi Vicarium agere tenent firmiter, neutiquam hæsitantes:** quodque quivis dum sacra faciunt, latriæ cultui exhibent Sacerdotes, id nullo animi motu qui ancipitem reddat, ex pane in Christi corpus conversum fideles credunt, orant, adorant, eique ceu Deo suo submissionis officia debita exsolvunt; atque alia id genus multa. Quid tamen? **hæsitantem in corde suo, ne non ita defectu quodam occulto in re sit, hæreseos non damnamus, infidelitatisque illi notam non urimus.** Quæris caussam? jam dedimus: **ita quidem Ecclesia credit, sed non ita *de fide* credenda docet aut jubet:** (a) **subjicieris sane, relata isthæc omnia iisque alia similia non recipiens, Theologicis *censuris aliis*; censuræ tamen hæreseos obnoxius non eris.**
+
+## [Nota (a) in margine, p. 84.]
+
+(a) *Nimirum de Romanis Episcopis hæc noster PAVLLVS PP. IV.* Si ullo unquam tempore apparuerit, aliquem ante ejus in Romanum Pontificem adsumtionem a Fide Catholica deviasse, &c. Promotio seu adsumtio de eo etiam in concordia & de unanimi omnium Cardinalium assensu facta, nulla, irrita & inanis existat, nec per ipsius Romani Pontificis inthronizationem aut adorationem, **seu ei præstitam ab omnibus obedientiam, & *cujusvis temporis in præmissis cursum*, convaluisse dici, aut convalescere possit.** *Ita in Bullar. Rom. Bulla 19. De qua re nos etiam alibi, quum de Fide.*
