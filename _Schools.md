@@ -30,6 +30,8 @@ The fact remains contingently fallible (moral certainty only; the Paul IV discov
 
 **[Joseph Seybold](https://github.com/TreadingTheTiber/UPA/tree/main/1718%20Seybold)** (1718, classed 2) extends the guarantee to a man incapable by divine law. God either does not permit such a man to be made pope, or prevents him from deciding anything *ex cathedra*, or supplies to him "the Jurisdiction and every other defect." Here it is God who supplies. In the opinion of Sánchez, which he reports, it is the Church, only for a man capable by divine law, and not for definitions of faith.
 
+**[Vitus Pichler](https://github.com/TreadingTheTiber/UPA/tree/main/1716%20Pichler)** (1716, classed 1/2) gives School 2's guarantee as the least that all must hold. Whether it is an article of faith that the accepted man is true pope is disputed "even among Catholic Doctors," though many affirm it "most probably." But "this at least is of faith according to all, that a Pontiff so accepted is *infallible*, if he defines something, even if it could happen that he were only putative."
+
 Note: Sometimes the School 2 concept may be referred to as "person vs. authority" guarantee (see Sfondrati and Lombardus).
 
 ## School 3 — outside UPA: the reception-guarantee
