@@ -10,11 +10,15 @@
 
 - *Text and translation compared throughout with the page images and corrected (claude-opus-5-6).*  
 
-- *Last Edit: December 29, 2026.*  
+- *Further texts, from Disputatio X, Sectio VI on, transcribed and translated by AI (claude-opus-5-6) from the page images of the same Opera Omnia (Paris: Vivès), and checked against them by two further readers: [vol. 12](https://www.digitale-sammlungen.de/en/view/bsb10692457) (1858), [vol. 9](https://www.digitale-sammlungen.de/en/view/bsb10692454) (1858), [vol. 23, part 1](https://www.digitale-sammlungen.de/en/view/bsb10692469) (1861) and [vol. 24](https://www.digitale-sammlungen.de/en/view/bsb10692471) (1859).*  
 
-- *Version: 1.1*  
+- *Last Edit: December 31, 2026.*  
 
-- *Selection pages: 161-165, 312-315*  
+- *Version: 1.2*  
+
+- *Selection pages: vol. 12, pp. 161-165, 312-315, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296*  
+
+*Summary: Suarez holds it to be a matter of faith that this man is the true Pontiff, once he has been received by a sufficient consensus of the whole Church (disputations 5 and 10; so also* De Gratia). *Most of the further texts turn to the doubtful claimant: a doubtful Pontiff is not a true Pontiff* (Defensio Fidei), *none such is to be adhered to* (De Charitate), *and the Church can depose him, even if he was truly elected before God, so that she may be certain of her head* (disputation 10, section 6). *He also holds that the excommunication of the electors, or of the man elected, does not hinder the validity of the election* (De Censuris).
 
 ## Tractatus Primus, Disputatio V, Sectio VIII
 
@@ -32,11 +36,61 @@
 
 **5.** *Another escape is precluded in multiple ways.* Perhaps they will say that [this man] has all power with respect to acts of jurisdiction alone, but not of orders. But this is opposed, first, because the plenary power of jurisdiction is founded in some manner on the power of orders, such that it necessarily presupposes it, nor can the full power of the Supreme Pontiff, which pertains to the governance of the Church, exist separated from the interior power and in the forum of penance; indeed, in the Pontiff there are not properly two powers, but a single eminent one, comprehending both. Whence I finally conclude that it involves a contradiction to assert that this man has supreme power of jurisdiction over the whole Church, while denying that it is held by faith that he is the Supreme Pontiff; because one would already be affirming that the definition, so to speak, applies to this man, but not the thing defined; and I pronounce the same concerning belief that this man has the power of defining, or has truly defined in act with the assistance of the Holy Spirit, for all these things pertain to jurisdiction inseparable from the true Pontiff. From this it is also understood how those who deny that it is held by faith that this man is the true Pontiff can nevertheless believe by faith what is defined by him, for in reality and in fact they believe him to be the Pontiff, since they believe he has the power and privilege of the Supreme Pontiff: yet from a certain ignorance they think they do not believe. Whence from ignorance they fall into a kind of contradiction.
 
+**6.** *To the first argument in number 1.* […] Nevertheless, speaking, as we are in reality speaking, of assent through faith, **perhaps the proposition will not be sufficient until it is morally certain that he has been accepted by the whole Church and peacefully possesses his primacy**, and thus can oblige all the faithful to believe whatever he may define. For then **it is most certainly to be believed that an error cannot occur in the universal Church in a matter so grave** as deception in the living rule of faith itself that is to be believed, for such an error would be equivalent to an error in faith. For if the rule could be false, so also could that which is ruled, and if it would be an intolerable error in the Church when the whole Church believed some book to be canonical which truly was not, although that book is [only] a certain inanimate rule of faith, much more intolerable would be an error in the living rule. […]
+
 **7.** *To the second argument in the same place.* — To the second, it is answered that this truth depends on human testimony just as faith depends on the one who proposes it, and that it therefore takes nothing away from the certainty of faith. Concerning the other required conditions, it must be said that they do not per se primarily pertain to faith, but are, as it were, theological conclusions which are inferred by a certain logical sequence. **For just as means follow from ends, so from the fact that God has granted to the Church that she may never err and that she may always use a true rule in matters of faith to be believed, He consequently, by special care, arranges that he who is elected to such a dignity should have all those conditions which are necessary for truly assuming it.**
 
 **8.** *To the third point ibid.* — To the third, the antecedent is denied, for there exists no history worthy of faith concerning this matter. **It has indeed sometimes happened that the Church did not recognize a true and certain pastor for some time; but that the entire Church conspired in favor of one false head, specifically believing to be a true Pope one who was not true, has never happened.** Nor can an argument be drawn from the former inconvenience to the latter, for they are not equivalent. That the Church might not recognize a certain pastor for some time is indeed no small detriment to the Church; however, it does not expose her to the danger of false dogmas and of some perpetual and, as it were, irreparable damage, because all those things which are enacted during that time by doubtful Pontiffs cannot be valid without true pontifical authority. Hence, they are not considered certain until they are established by an undoubted Pope. But if a false Pontiff were held to be undoubted, all things defined and done by him would be considered most certain, when they would not, in fact, be infallible.
 
 **9.** *To the fourth point ibid.* — To the fourth, it is answered that this perhaps occurs because this opinion of ours is not a matter of faith. Secondly, it is said that all schisms almost always arise before a true Pontiff is received without controversy by the universal Church. However, if some person or particular Church now denied obedience to, for example, Gregory XIII, while simultaneously denying that he is the true Pontiff and successor of Peter, **I do not see how such a one could be excused from heresy any more than if they denied that the Roman Bishop is the successor of Peter.**
+
+## Tractatus Primus, Disputatio X, Sectio VI
+
+Vol. 12, p. [322](https://www.digitale-sammlungen.de/en/view/bsb10692457?page=338).
+
+*Whether one who is once true Pope necessarily remains Pope while he lives, or can in some way fall from his dignity.*
+
+**19.** *Sixth assertion. — A corollary. — The deposition of a Pope that is just only in law is valid.* — I say, sixthly: a doubtful Pontiff, when it cannot be established for the Church on certain grounds whether he was truly elected, can be deposed by the Church. This is established from the practice of the Church; for so it was done in the Council of Constance, and it was done by lawful right. And the reason can be given that **in that case there is no true Pope in the sight of the Church, which accordingly is by no means bound to obey him**: there remains, therefore, the Church's right to elect a true Pontiff whom she is bound to obey, and so also to depose the doubtful one. Nor does it follow from this that the Church is superior to the Pontiff, because all this belongs to the power of electing him. Hence if it should happen that, when someone had been rightly and duly elected, the Cardinals, soon after the designation, turned the matter into doubt, and schisms arose, a general Council could take cognizance of the affair and, according to the merits of the case, either confirm the man elected or depose him; because, **although the right of electing has been granted to the Cardinals, it must be judged to have been granted on this condition, that the Church may always be able to become certain of the truth of her head**; in a case, therefore, in which she could not, she reserved to herself the right of making fitting provision. […] Hence if perchance a Pope truly elected before God is justly deposed, he will be truly and validly deposed, in the way we stated of an heretical Pope in number twelve [of this section]. […]
+
+## Tractatus Tertius, De Charitate, Disputatio XII, Sectio I
+
+Vol. 12, p. [736](https://www.digitale-sammlungen.de/en/view/bsb10692457?page=752).
+
+*Whether schism is a special sin against charity.*
+
+**11.** *When schism is raging, what is to be done.* […] But I say briefly: **if there is some certain Pope of whom one cannot prudently doubt, he must be adhered to, and those who favor others are schismatics. But if the Pope is doubtful, so that he cannot be prudently known, none is to be adhered to, because in truth none of them has a true right acquired in the Church.** Therefore, if the contrary is done, schism is fostered, and on this side too one can sin by this sin. But it must be added that the common people do enough by following their pastors and Catholic doctors, when the truth cannot otherwise be established for them.
+
+## De Gratia, Liber IX, Caput IX
+
+Vol. 9, pp. [528](https://www.digitale-sammlungen.de/en/view/bsb10692454?page=538)–[529](https://www.digitale-sammlungen.de/en/view/bsb10692454?page=539) (no. 12) and [538](https://www.digitale-sammlungen.de/en/view/bsb10692454?page=548)–[539](https://www.digitale-sammlungen.de/en/view/bsb10692454?page=549) (no. 33).
+
+*Whether the just can arrive in this life at that perfection of justice by which they are made certain of their own justice with the certainty of faith?*
+
+*Suarez is answering an argument that the just can be certain by faith of their own justice (no. 12). It had taken as an example that "according to the truer opinion we believe by faith that this man is the true Pope," because, under the universal truth that the true successor of Peter is the Vicar of Christ, "that person is sufficiently proposed to the Church as duly elected successor."*
+
+**33.** *To the fourth foundation, in no. 12.* — To the reason put in the last place the answer is to grant the first, general proposition, that a particular proposition contained under a universal proposition revealed by faith is believed as of faith, if it is sufficiently proposed, although not all the examples that are brought to confirm it seem to be admissible. **For the first, about this man, that he is the Vicar of Christ, we believe to be true, presupposing the Church's acceptance and an election approved by common consent.** […] But whatever may be said of the examples, **that principle [that a particular contained under a revealed universal is believed as of faith, if it is sufficiently proposed] is most true, and it is very well proved by the reason given there**, and is rightly illustrated by the example of the faith in the Messiah. Nevertheless we deny that it so happens in the present case, because, although the universal propositions are of faith, the particular one contained under them is never sufficiently proposed, in such a way that it can be believed as of faith. For the universal propositions include a condition, and therefore by their force the particulars are believed only under the same condition; but they cannot be believed with absolute faith until it is most certain and indubitable that the condition has been fulfilled […]
+
+## Defensio Fidei Catholicae, Liber III, Caput XVIII
+
+Vol. 24, pp. [294](https://www.digitale-sammlungen.de/en/view/bsb10692471?page=314)–[295](https://www.digitale-sammlungen.de/en/view/bsb10692471?page=315) (nos. 8–9) and [295](https://www.digitale-sammlungen.de/en/view/bsb10692471?page=315)–[296](https://www.digitale-sammlungen.de/en/view/bsb10692471?page=316) (no. 12).
+
+*An answer is given to two objections against the primacy of the Pontiff, taken from Scripture and from the Councils.*
+
+**8.** *Solution of the objection.* — To the principal objection, then, we answer that at the time of the Council of Constance there were in the Church three claimants to the pontificate, named Gregory XII, Benedict XIII and John XXIII. […] **Hence it could also have been that none of them was a certain [undoubted] Pontiff, and therefore not a Pontiff either, because none of them had yet been received by a sufficient consent of the Church, nor was any of them believed to be lawfully elected.** In such a case a general Council, although without a head, has the right to inquire about the true and lawful Pontiff, and, if it finds none of the claimants to be a lawful and certain Pontiff, to depose them all, or rather to declare that none of them is a true Pontiff, and then to provide the Church with a true Pontiff. […] **since doubtful Pontiffs are not true Pontiffs**, the Council's power over them takes nothing away from true Pontiffs; for once a true Pontiff has afterward been elected by such a Council, there will be in him the full pontifical power, superior to the Council itself, because he has his power not from it but from Christ. But because someone can say that John XXIII was a sufficiently certain Pontiff, whatever may be the truth of this, we can add that he himself at last voluntarily renounced the papacy, as is established from the histories, and Gregory XII likewise yielded. Benedict XIII, otherwise Peter de Luna, although he was never willing to yield, nevertheless died shortly after Martin's election, and a certain Clement, who had been put in his place, shortly afterward renounced, and **Martin V was recognized and received by the whole Church as the one and true Pontiff**.
+
+**9.** *A certain further objection is refuted.* […] And Eugene IV held as nothing both the assertion [that a general Council is above the Pope] and the sentence of the Council of Basel [deposing him], as is reported in the same Council, session 38; and **the whole Church sided with Eugene, and, notwithstanding that sentence, held both Eugene and his successor Nicholas V to be true Pontiffs**, having rejected the Antipope Felix, who afterward yielded to Nicholas; and so the Pontifical dignity always remained intact.
+
+**12.** *The example of an heretical Pope is met. — An heretical Pope is deposed by God himself, not by men. — Before the deposition of the Pontiff a sentence declaratory of the crime must come first.* […] it is not certain whether the Pope, even as a private person, can fall pertinaciously into heresy. Hence, if the opinion is true which denies that the Pope can be a heretic, the objection ceases. But because the canons and Councils seem to suppose the contrary, as is plain from the chapter *Si Papa*, dist. 40, and from the Roman Council under Hadrian, and from the eighth Synod, it must be granted, once that case is admitted, that the Pope can then be judged and deprived of his dignity. […] I say briefly, then, that an heretical Pope is deposed not by men but by God himself, although not without the ministry of the Church, or of a Council passing upon him a sentence declaratory of the crime. […] But whether such a sentence is necessary for such a deprivation or deposition, or whether the very sin of heresy suffices, at least when it is external and notorious by the fact itself, is disputed by the Doctors. **To me, however, it seems more in keeping with reason and right government that a sentence declaratory of the crime is necessary, given by a Council having authority, so that all things may be done in order, and the dangers of schisms be removed.**
+
+## De Censuris, Disputatio XIV, Sectio II
+
+Vol. 23, part 1, p. [379](https://www.digitale-sammlungen.de/en/view/bsb10692469?page=391).
+
+*Whether an excommunicate is deprived of the conferring of benefices, and of all the acts that concern it.*
+
+**19.** *The election of a Pontiff, made by an excommunicate, is valid.* […] it is peculiar to the election of the Supreme Pontiff that, although it is made by excommunicates, it is valid, and that the conferring of that supreme dignity and power follows upon it infallibly. […] **the lawful designation of the person, which Christ infallibly accepts so as to confer the dignity on him, is made by men, in the manner and rite instituted by the Church** […] yet, because of the dangers of schism, and other harms that could follow if room were given for exceptions and delays after that election had once been made, it was therefore rightly provided by the same Church that no censure of the electors can stand in the way of the election's being valid, in the Clementine *Ne Romani*, § *Caeterum*, *de Elect.* […] in the chapter *Licet*, *de Electione*, where it is said that **the man elected by two parts [out of three] of the Cardinals is to be held, without any exception, as the lawful Pontiff**; which is peculiar to that election, as the Gloss there noted, namely that no exception is admitted in it, such as there would be if it could be alleged that the electors had been excommunicated.
+
+**20.** *Nor does excommunication on the side of the elect stand in the way.* — And hence is confirmed what we said above, that **on the side of the elect too, excommunication does not hinder the validity of that election, because no exception is admitted, lest occasion be given for frauds or schisms** […]
 
 [^1]: See below, disputation 10, section 5.
 
@@ -48,21 +102,21 @@
   "title_english_long": "Complete Works, Volume Twelve Containing Commentaries on the Second Part of Thomas Aquinas' Second Part, Namely, Twenty-Four Disputations on Faith, Two on Hope, Thirteen on Charity, With Necessary Indexes",
   "title_original_short": "Opera Omnia, Tomus XII",
   "title_english_short": "Complete Works, Vol. XII",
-  "excerpt_title": ["Tractatus Primus, Disputatio V, Sectio VIII; Tractatus Primus, Disputatio X, Sectio V"],
+  "excerpt_title": ["Tractatus Primus, Disputatio V, Sectio VIII; Tractatus Primus, Disputatio X, Sectio V", "Tractatus Primus, Disputatio X, Sectio VI; Tractatus Tertius, De Charitate, Disputatio XII, Sectio I", "De Gratia, Liber IX, Caput IX", "Defensio Fidei Catholicae, Liber III, Caput XVIII", "De Censuris, Disputatio XIV, Sectio II"],
   "author": "Francisco Suarez S.J.",
   "author_anglicized": "Francisco Suarez S.J.",
   "year_written": "1583",
-  "year_published": "1858",
-  "volume": "12",
+  "year_published": "1858-1861",
+  "volume": "12; also 9, 23 part 1, and 24",
   "edition": "Editio Nova, A Carolo Berton",
   "editors": ["Carolus Berton"],
   "publication_place": "Paris",
-  "chicago_citation": "Suarez, Francisco. Opera Omnia. Editio Nova, A Carolo Berton. Vol. 12. Paris: Apud Ludovicum Vivès, 1858.",
-  "last_edit": "December 29, 2026",
-  "version": "1.1",
-  "selection_pages": "161-165, 312-315",
-  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6",
-  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6",
+  "chicago_citation": "Suarez, Francisco. Opera Omnia. Editio Nova, A Carolo Berton. Vols. 9, 12, 23 part 1, and 24. Paris: Apud Ludovicum Vivès, 1858-1861.",
+  "last_edit": "December 31, 2026",
+  "version": "1.2",
+  "selection_pages": "vol. 12, pp. 161-165, 312-315, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296",
+  "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6; further texts by claude-opus-5-6",
+  "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6; further texts by claude-opus-5-6",
   "url": "https://www.google.com/books/edition/R_p_Francisci_Suarez_Opera_omnia/aCcNAAAAYAAJ?hl=en&gbpv=1&pg=PA161&printsec=frontcover"
 }
 ```
