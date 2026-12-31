@@ -26,6 +26,7 @@ The bull itself is the [1559 Paul IV](https://github.com/TreadingTheTiber/UPA/tr
 
 **Catholics who argue from it**
 
+- [1711 Pignatelli](https://github.com/TreadingTheTiber/UPA/tree/main/1711%20Pignatelli) (vol. II, pp. 284 and 415): a man who was once a schismatic or heretic cannot be made pope, and "neither possession, nor coronation, nor any other act avails him." The words are Tesauro's (1640), without his closing limit for a hidden defect; neither mentions the clause on the obedience given by all. In his first volume Pignatelli holds that the pope in peaceful possession is held by faith as true pope, and does not compare the two.
 - [1714 Muratori](https://github.com/TreadingTheTiber/UPA/tree/main/1714%20Muratori): its chief user. "The sentence of Pope Paul IV seems sufficient... Bull XIX in the Roman Bullarium, and these opening words are to be carefully noted."
 - [1732 Gravina](https://github.com/TreadingTheTiber/UPA/tree/main/1732%20Gravina%20%28Giacomo%20Maria%29), the Theatine (n. 166, note a): quotes the clause to show why it is not heresy to hesitate inwardly about the pope whom all accept. He draws no more from it: each Catholic "firmly holds" that man to be pope, "in no way hesitating," and one who does not is liable to other censures.
 - [1781 Claes](https://github.com/TreadingTheTiber/UPA/tree/main/1781%20Claes): takes "by all" to mean everyone, and so holds it absolutely possible that all accept a heretic as pope, though it is imprudent to fear this.
