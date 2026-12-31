@@ -20,12 +20,14 @@ The bull itself is the [1559 Paul IV](https://github.com/TreadingTheTiber/UPA/tr
 - [1776 Fuhr](https://github.com/TreadingTheTiber/UPA/tree/main/1776%20Fuhr) (n. 76): it is meant "of a heretic as such and remaining such," as he argues from its own preamble. He prints the clause on "the obedience rendered to him by all" in the objection, but does not take it up in the answer.
 - [1786 Mollik](https://github.com/TreadingTheTiber/UPA/tree/main/1786%20Mollik) (n. 460): it "openly conflicts with the opinion of very many Theologians," who hold it of faith that every pope received by the whole Church is true pope; and even if that is granted, it would be plain that the bull was issued without the Church's sense having been sought out, and "against the character of her consent." He writes as a defender of the fourth Gallican article.
 - [1881 Ryder](https://github.com/TreadingTheTiber/UPA/tree/main/1881%20Ryder): takes this bull and Julius II's for "simply laws," in force "just so long as they are not repealed or let fall into desuetude," and thinks its clauses, "if they were ever acted on, to have long ago become obsolete."
+- [1886 Scheeben](https://github.com/TreadingTheTiber/UPA/tree/main/1886%20Scheeben) (second passage, from his book of 1871 against Schulte and Döllinger): "not a doctrinal Bull, but a *disciplinary* law," issued with regard to the circumstances of its time. He does not mention its clause on an elected pope.
 - [1895 Smith](https://github.com/TreadingTheTiber/UPA/tree/main/1895%20Smith): past heresy did not disqualify a man for the papacy until this bull of 1559, so it does not touch the popes before it; and since then "no suspicion of heresy in a Pope can be suggested."
 - [1912 Cappello](https://github.com/TreadingTheTiber/UPA/tree/main/1912%20Cappello): lists its objection as former law; holds on other grounds that a heretic cannot be validly elected, unless he renounces his heresy once chosen; quoted above.
 
 **Catholics who argue from it**
 
 - [1714 Muratori](https://github.com/TreadingTheTiber/UPA/tree/main/1714%20Muratori): its chief user. "The sentence of Pope Paul IV seems sufficient... Bull XIX in the Roman Bullarium, and these opening words are to be carefully noted."
+- [1732 Gravina](https://github.com/TreadingTheTiber/UPA/tree/main/1732%20Gravina%20%28Giacomo%20Maria%29), the Theatine (n. 166, note a): quotes the clause to show why it is not heresy to hesitate inwardly about the pope whom all accept. He draws no more from it: each Catholic "firmly holds" that man to be pope, "in no way hesitating," and one who does not is liable to other censures.
 - [1781 Claes](https://github.com/TreadingTheTiber/UPA/tree/main/1781%20Claes): takes "by all" to mean everyone, and so holds it absolutely possible that all accept a heretic as pope, though it is imprudent to fear this.
 
 **Adversaries (A)**
@@ -43,5 +45,7 @@ The bull itself is the [1559 Paul IV](https://github.com/TreadingTheTiber/UPA/tr
 ## The laws against simony
 
 **Entries treating the cognate simony-nullity constitutions** (*Cum tam divino* of Julius II, *In eligendis* of Pius IV) **and their closure:** [1621 Coriolano](https://github.com/TreadingTheTiber/UPA/tree/main/1621%20Coriolano), [1638 Sylvius](https://github.com/TreadingTheTiber/UPA/tree/main/1638%20Sylvius), [1649 Pallavicino](https://github.com/TreadingTheTiber/UPA/tree/main/1649%20Pallavicino) (n. 144), and [1955 Journet](https://github.com/TreadingTheTiber/UPA/tree/main/1955%20Journet) (Pius X's abrogation in *Vacante Sede Apostolica*).
+
+[1637 Candido](https://github.com/TreadingTheTiber/UPA/tree/main/1637%20Candido) (pp. 149–150) sets Julius II's bull aside: it "seems never to have been received," and a man elected by two thirds of the cardinals is true pope even if he bought his election.
 
 [1725 Büttner](https://github.com/TreadingTheTiber/UPA/tree/main/1725%20Buettner) (n. 121) answers Julius II's bull directly: it lays down only that a simoniacal election must not regain force "by the subsequent enthronement by the Cardinals, but not that it cannot be made valid again by the acceptance of the universal Church." The man is then elected anew, "at least equivalently," by the Church herself. He does not name Paul IV's bull.
