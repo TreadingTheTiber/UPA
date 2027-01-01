@@ -47,7 +47,7 @@
   "excerpt_title": "Nos. 291 and 294-299: the power and the election of the Roman Pontiff; who can be elected; Cum ex apostolatus officio",
   "author": "Ludovicus Rivet",
   "author_anglicized": "Louis Rivet",
-  "classification": "W3",
+  "classification": "n/a",
   "year_written": "n/a",
   "year_published": "1914",
   "volume": "I",

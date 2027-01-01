@@ -47,7 +47,7 @@ Online Location of Text: [Forum beneficiale III, 1704](https://www.digitale-samm
   "excerpt_title": "Forum ecclesiasticum I, questions 827 and 829: the power of the cardinals; Forum beneficiale III, questions 228-231: the loss of benefices for heresy",
   "author": "Petrus Leurenius",
   "author_anglicized": "Peter Leuren",
-  "classification": "W3",
+  "classification": "n/a",
   "year_written": "n/a",
   "year_published": "1704 and 1717",
   "volume": "III and I",
