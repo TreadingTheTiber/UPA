@@ -12,9 +12,9 @@
 
 - *Version: 1.0*
 
-- *Selection pages: 108–113*
+- *Selection pages: 108–113, 116 and 118*
 
-*The spelling, accents, capitals and punctuation are those of the print; the long s is given as s, and abbreviations by a stroke are written out. Corrections of misprints are in brackets. Bold is the editor's. Given whole is Question III of the sixth disputation, on the Church and the Supreme Pontiff. The three points in his quotation of St. Thomas (p. 109) are his own.*
+*The spelling, accents, capitals and punctuation are those of the print; the long s is given as s, and abbreviations by a stroke are written out. Corrections of misprints are in brackets. Bold is the editor's. Given whole is Question III of the sixth disputation, on the Church and the Supreme Pontiff, and from Question IV the first objection with its answer and the question on the cases in which a pope is subject to a council. The three points in his quotation of St. Thomas (p. 109) are his own.*
 
 ## Quæstio III. An factâ electione legitimâ sit de fide hunc esse Papam seu Vicarium Christi? (p. 108)
 
@@ -59,3 +59,15 @@ Resp. Negando consequentiam: ille enim non est hæreticus, qui negat aliquam pro
 *Dices*: non sumus certi, omnes Episcopos, qui fuerunt in concilio Tridentino fuisse Baptizatos, veros Episcopos, & alia requisita habuisse, ut essent legitima pars Concilii; ergo revelatio universalis, de legitimo Concilio, non sufficienter applicatur nobis respectu hujus numero concilii: cum non sufficienter constet, ipsum constitisse ex personis legitimis.
 
 Resp. Nos esse certos, quod major pars Episcoporum sit Baptizata, & habeat requisita ad hoc, ut sint legimi [legitimi] ministri concilii: quia nullo modo est credibile, divinam providentiam esse permissuram, ut Ecclesia tanquam verum concilium acceptet, quod tale non sit, propter ministros intantum illegitimos, ut propter ipsos concilium esset revera illegitimum, si major pars non esset Baptizata: quia non Baptizati non pertinent ad Ecclesiam.
+
+## Ex Quæstione IV. An Pontifex sit suprà Concilium & an infallibilis? Objectio I. cum responsione (p. 116), & quæsitum de casibus, in quibus Pontifex subsit concilio (p. 118)
+
+{p. 116} *Obj.* 1. Concilium Constantiense definivit: quod universale concilium potestatem immediatam à Christo habeat, cui quilibet cujuscunque dignitatis & conditionis sit, etiam Papalis, obedire teneatur. Basileense definivit: concilium esse suprà Papam, quod & in exercitio adversus Eugenium IV. ostendit.
+
+Resp. Ad Con. Constantiense 1. loquitur tantum in causâ Schismatis, quando incertum est, quisnam sit verus Pontifex. 2 Non fuit approbatum à Martino V nisi tantum quoad materiam fidei. Ad Basileense, licet hoc fuerit ab initio legitimè congregatum, post separationem tamen ab Eugenio IV. Pontifice in Schismaticum conciliabulum degeneravit. Unde Eugenius concilium florentinum eidem opposuit. [...]
+
+{p. 118} *Q.* An ergo nullus detur casus, in quo Pontifex subsit concilio?
+
+Resp. 1. Propter nullum privatum crimen subjacet Pontifex verus judicio Concilii, ità ut ab eo puniri aut deponi possit, sed tunc, si scandalosè Pontifex vivat, remedium unicum orationis ad Deum superest: cum verus Pontifex nullum superiorem præter Deum agnoscat, nec ullum legitimum Concilium sibi hanc potestatem arrogare voluerit, ut Synodus sinuessana expressè agnovit in causa Marcellini Pontificis, summam sedem à nemine judicari.
+
+Resp. 2. Potest nihilominus Concilium non tam judicare & deponere, quam nullum esse Pontificem declarare in his Casibus 1. Si Papa ut privata persona incidat in hæresin. 2. In causa Schismatis, si plures se gerant pro legitimo Pontifice, & Ecclesia de vero Pontifice sit dubia, ut contigit tempore concilii Constantiensis. **3. Si Pontifex foret invalidè electus aut violenter intrusus; tunc enim non foret nisi apparenter Papa.** 4. In casu quo Pontifex Ecclesiam destruere niteretur injustis legibus, vi, invasione &c. tunc enim non ageret ut Papa, adeoque remedia naturalis defensionis adversus ipsum non volentem ab injuriis desistere adhiberentur.

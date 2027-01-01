@@ -12,9 +12,9 @@
 
 - *Version: 1.0*
 
-- *Selection pages: 306–307 and 331–332*
+- *Selection pages: 306–307, 331–332 and 390–391*
 
-*The spelling, accents, capitals and punctuation are those of the print; the long s is given as s, and abbreviations by a stroke are written out. Corrections of misprints are in brackets. Bold is the editor's. Given whole are no. 223, on whether it is mediately of faith that Leo XIII is the true pope, and no. 247, on dogmatic facts. In the list of authors "a. ss" (probably for a. 11, of Arbiol) and "Gil Bererra" are so printed.*
+*The spelling, accents, capitals and punctuation are those of the print; the long s is given as s, and abbreviations by a stroke are written out. Corrections of misprints are in brackets. Bold is the editor's. Given whole are no. 223, on whether it is mediately of faith that Leo XIII is the true pope, and no. 247, on dogmatic facts; and from no. 289 the second objection against the apostolicity of the Church, with its answer. In the list of authors "a. ss" (probably for a. 11, of Arbiol) and "Gil Bererra" are so printed.*
 
 ## Liber secundus. Demonstratio catholica. N. 223 (pp. 306–307)
 
@@ -31,3 +31,15 @@ Alii Theologi dicunt non esse propositionem de fide, sed tantum theologice certa
 {p. 331} 247\. — *Facta dogmatica.* Idem contingit cum factis dogmaticis. Est ergo factum dogmaticum *jus in facto fundatum,* seu *factum continens jus.* Rem illustremus exemplo. Jus est haereticum esse qui negat realem Christi in Eucharistia praesentiam: factum vero est Calvinum, ex. gr., talem praesentiam negasse. Unde sicut ex praemissis syllogismi determinatur conclusio, ita ex juris cum facto comparatione exurgit factum dogmaticum. Esto igitur hic syllogismus: Haereticum est realem Christi in Eucharistia praesentiam negare (*jus*). Atqui Calvinus hanc praesentiam negavit (*factum*). Ergo Calvinus est haereticus (*factum dogmaticum*).
 
 {p. 332} Facta dogmatica varia distinguunt auctores. Etenim pluribus Theologis factum dogmaticum est « Leonem XIII esse Rom. Pontificem et Petri successorem ». At praecipua circa rem hanc quaestio versatur in factis illis dogmaticis, quibus libri aut propositiones determinati auctoris ansam praebent. Et quaeritur an Pontifex sit infallibilis in decernendo *Augustinum* Jansenii ex. gr. pravam doctrinam continere.
+
+## Ex objectionibus adversus apostolicitatem Ecclesiæ. Obj. II (pp. 390–391)
+
+{p. 390} Obj. II. Incerta est Pontificum successio. Adhuc Romanenses ignorant quisnam fuerit Petri successor, an Linus vel Clemens. Non raro fraudibus vel simoniace Sedem Apostolicam occupavere Rom. Pontifices. Ab anno 1378 ad 1417, tres inter se decertabant Pontifices, et per annos 70 residentiam habuerunt Avenione, non Romae. Ergo.
+
+Resp. *Dist. ant.* Incerta est Pontificum successio quoad personas quae huic vel illi Pontifici successerunt, *conc.* quoad successionem ipsam, *neg.* Haec enim indubia est; illa vero non semel tenebris involuta apparet. At haec incertitudo non officit successioni ipsi.
+
+Nam auctores, qui dubia super iis vel illis personis movent, successionem ipsam interruptam [ininterruptam] profitentur. Quid enim refert Petri successorem fuisse Linum vel Clementem vel alium hominem diverso nomine appellatum? Nihil plane; quia quod interest nobis, est an Petrus habuerit successorem in pontificatu. Hac successione data, reliquum non obstat successioni.
+
+Nec quidpiam adversus nos deducitur ex eo quod nonnulli per {p. 391} violentiam aut simoniam Sedem Apostolicam occupassent. **Etenim, accedente mundi catholici consensione, omnes hujusmodi defectus evanuerunt, quia illa Ecclesiae consensio subsanabat legalitatis violationem.**
+
+Ad id quod additur de tribus pontificibus, **respondeo unum tantum ex illis fuisse coram Deo verum pontificem, licet a fractione contraria ut talis non haberetur**; ideoque successio non fuit interrupta. Denique, Pontifices in Avenionem transtulerunt residentiam, non vero sedem, quae semper Romae fuit, et illi per vicarios regebant episcopatum Romanum.

@@ -16,9 +16,9 @@
 
 - *Version: 1.3*  
 
-- *Selection pages: vol. 12, pp. 161-165, 312-315, 318-319, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296; vol. 13, p. 986*  
+- *Selection pages: vol. 12, pp. 161-165, 312-315, 318-319, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296; vol. 13, pp. 974 and 986*  
 
-*Summary: Suarez holds it to be a matter of faith that this man is the true Pontiff, once he has been received by a sufficient consensus of the whole Church (disputations 5 and 10; so also* De Gratia). *Most of the further texts turn to the doubtful claimant: a doubtful Pontiff is not a true Pontiff* (Defensio Fidei), *none such is to be adhered to* (De Charitate), *and the Church can depose him, even if he was truly elected before God, so that she may be certain of her head* (disputation 10, section 6). *He also holds that the excommunication of the electors, or of the man elected, does not hinder the validity of the election* (De Censuris)*; and that no exception of simony is admitted against a papal election canonically made, notwithstanding the bull of Julius II, "which seems never to have been received"* (De Simonia)*. That a secret heretic could be elected he grants, but he trusts that God will never permit the Church to come into such straits* (disputation 10, section 6, no. 11).
+*Summary: Suarez holds it to be a matter of faith that this man is the true Pontiff, once he has been received by a sufficient consensus of the whole Church (disputations 5 and 10; so also* De Gratia). *Most of the further texts turn to the doubtful claimant: a doubtful Pontiff is not a true Pontiff* (Defensio Fidei), *none such is to be adhered to* (De Charitate), *and the Church can depose him, even if he was truly elected before God, so that she may be certain of her head* (disputation 10, section 6). *He also holds that the excommunication of the electors, or of the man elected, does not hinder the validity of the election* (De Censuris)*; and that the election of a pope is valid even if it is done simoniacally, no exception of simony being admitted against a papal election canonically made, notwithstanding the bull of Julius II, "which seems never to have been received"* (De Simonia)*. That a secret heretic could be elected he grants, but he trusts that God will never permit the Church to come into such straits* (disputation 10, section 6, no. 11).
 
 ## Tractatus Primus, Disputatio V, Sectio VIII
 
@@ -96,9 +96,11 @@ Vol. 23, part 1, p. [379](https://www.digitale-sammlungen.de/en/view/bsb10692469
 
 ## De Religione, Tractatus III, Liber IV, De Simonia, Caput LVII
 
-Vol. 13, p. [986](https://www.digitale-sammlungen.de/en/view/bsb10692458?page=1002).
+Vol. 13, pp. [974](https://www.digitale-sammlungen.de/en/view/bsb10692458?page=990) (no. 20) and [986](https://www.digitale-sammlungen.de/en/view/bsb10692458?page=1002) (no. 57).
 
 *Whether a sacred action, or the conferring of a benefice, done simoniacally, is valid, and by what law?*
+
+**20.** […] **The same argument can be taken from the election of a Pope, which is valid even if it is done simoniacally, as will be said below: but it could not be valid according to the contrary opinion, because it is not done freely [*gratis*].**
 
 **57.** *Last extension.* […] Nevertheless Julius II afterwards expressly decreed this, in the year one thousand five hundred and three [in fact 1505], in constitution 2, *Cum tamen [tam] divino*, where he makes the election void, and grants that an exception of simony may be raised against the man elected, as of heresy, and imposes many other penalties both on the man elected and on the electors. Nevertheless it has been established by the common law, in order to avoid the greater danger of schism, that against that election, canonically made, no exception should be admitted; which is peculiar to it, as is said in the same place, because the Pontiff has no superior on earth by whom an error committed in his election could be amended. **And this law now keeps its force, notwithstanding the constitution of Julius II, which seems never to have been received, and is understood to have been derogated from by the eighty-fifth constitution of Pius IV.** […]
 
@@ -124,7 +126,7 @@ Vol. 13, p. [986](https://www.digitale-sammlungen.de/en/view/bsb10692458?page=10
   "chicago_citation": "Suarez, Francisco. Opera Omnia. Editio Nova, A Carolo Berton. Vols. 9, 12, 13, 23 part 1, and 24. Paris: Apud Ludovicum Vivès, 1858-1861.",
   "last_edit": "January 1, 2027",
   "version": "1.3",
-  "selection_pages": "vol. 12, pp. 161-165, 312-315, 318-319, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296; vol. 13, p. 986",
+  "selection_pages": "vol. 12, pp. 161-165, 312-315, 318-319, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296; vol. 13, pp. 974 and 986",
   "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6; further texts by claude-opus-5-6",
   "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6; further texts by claude-opus-5-6",
   "url": "https://www.google.com/books/edition/R_p_Francisci_Suarez_Opera_omnia/aCcNAAAAYAAJ?hl=en&gbpv=1&pg=PA161&printsec=frontcover"
