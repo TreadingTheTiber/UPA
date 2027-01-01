@@ -8,9 +8,9 @@
 
 - *Literal translation from the Latin performed by AI (claude-opus-5-6).*
 
-- *Last Edit: December 30, 2026.*
+- *Last Edit: December 31, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.1*
 
 - *Selection pages: 243–274*
 
