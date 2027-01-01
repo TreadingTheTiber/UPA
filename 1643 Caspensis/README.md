@@ -12,9 +12,9 @@
 
 - *Version: 1.0*
 
-- *Selection pages: 14–15 and 33–35*
+- *Selection pages: 14–15, 28, 33–35, 594 and 650*
 
-*Luis de Caspe, a Capuchin of Saragossa, takes up the question within his proof that the pope cannot err in defining. Unless we believe with divine faith that the popes are lawful successors of Peter, "there is nothing that we can believe with divine faith," for everything proposed for belief comes to us through them (p. 33). It is of faith that the faithful must obey one "legitimately elected, and received by the universal Church"; "therefore it is also of faith that one legitimately elected, and received by the universal Church, is true Pontiff" (p. 34). To the objection that no one knows whether the pope was baptized or lawfully elected he replies: "by the very fact that he has been received by the universal Church, he is true Pontiff: and hence it is of faith that he is baptized, and legitimately elected, because the Church joined to her head cannot err in this universal acceptance, on account of the assistance of the Holy Spirit." He compares it, as Castro Palao had done, with Scripture: when the whole Church receives a book as canonical, it is of faith that it is so (p. 34). He grants that a pope can be a heretic. If the heresy is manifest, the Church "will easily be freed from him"; if it is hidden, God will either keep him from defining or make him define the truth (p. 34). Earlier in the same treatise he reports at length the contrary opinion, which is that of [1584 Báñez](https://github.com/TreadingTheTiber/UPA/tree/main/1584%20Banez), though he does not name him: we believe only by human faith that this man is pope. He ends by saying that much in it is "either false or need[s] greater examination" (pp. 14–15). In the section on the pope he follows [1631 Castro Palao](https://github.com/TreadingTheTiber/UPA/tree/main/1631%20Castro%20Palao) closely, again without naming him; but he leaves out what Castro Palao says of the acceptance mending defects of human law.*
+*Luis de Caspe, a Capuchin of Saragossa, takes up the question within his proof that the pope cannot err in defining. Unless we believe with divine faith that the popes are lawful successors of Peter, "there is nothing that we can believe with divine faith," for everything proposed for belief comes to us through them (p. 33). It is of faith that the faithful must obey one "legitimately elected, and received by the universal Church"; "therefore it is also of faith that one legitimately elected, and received by the universal Church, is true Pontiff" (p. 34). To the objection that no one knows whether the pope was baptized or lawfully elected he replies: "by the very fact that he has been received by the universal Church, he is true Pontiff: and hence it is of faith that he is baptized, and legitimately elected, because the Church joined to her head cannot err in this universal acceptance, on account of the assistance of the Holy Spirit." He compares it, as Castro Palao had done, with Scripture: when the whole Church receives a book as canonical, it is of faith that it is so (p. 34). Earlier in the same treatise he says something milder. Those who withdraw from the pope, "asserting that he was not rightly elected and consecrated, although he is held as such by the universal Church," are schismatics but not heretics, and remain members of the Church: that this man in particular is the head "can sometimes be denied without heresy" (p. 28). He grants that a pope can be a heretic. If the heresy is manifest, the Church "will easily be freed from him"; if it is hidden, God will either keep him from defining or make him define the truth (p. 34). As to the office itself, neither the electors "nor the universal Church gives him jurisdiction, but they designate the person, and Christ immediately confers the jurisdiction"; and a pope who is a heretic "does not lose jurisdiction" until this is proved and declared and he is deposed (p. 594). A general council can meet "to provide the Church with a certain and Catholic head," when the cardinals would not gather, or the pope were suspected of heresy, or a schism left it unsettled who was lawfully elected (p. 35). And an election made by excommunicated cardinals is valid, which is "peculiar to this election: just as, if anyone, being excommunicated, were elected Supreme Pontiff, he would be validly elected, and would be true Pontiff" (p. 650). Earlier in the same treatise he reports at length the contrary opinion, which is that of [1584 Báñez](https://github.com/TreadingTheTiber/UPA/tree/main/1584%20Banez), though he does not name him: we believe only by human faith that this man is pope. He ends by saying that much in it is "either false or need[s] greater examination" (pp. 14–15). In the section on the pope he follows [1631 Castro Palao](https://github.com/TreadingTheTiber/UPA/tree/main/1631%20Castro%20Palao) closely, again without naming him; but he leaves out what Castro Palao says of the acceptance mending defects of human law.*
 
 ## Nothing could be believed without it (p. 33)
 
@@ -42,13 +42,31 @@
 
 {p. 15} [...] once his election has been made we judge, by a certain moral and nearly evident prudence, that this man is true Pope; **but of these things more fully below, for many things are involved here which are either false or need greater examination.**
 
+## Schismatics who deny that he was rightly elected (p. 28)
+
+{p. 28} [...] **namely because they withdraw obedience from the supreme head of the Church, that is, the supreme Pontiff, asserting that he was not rightly elected and consecrated, although he is held as such by the universal Church; and these are members of the Church, because they always retain the faith, for they do not deny that there must be one supreme head in the Church, but [they deny] that this man in particular is such a head, which can sometimes be denied without heresy.** [...]
+
+## A council to give the Church a certain head (p. 35)
+
+{p. 35} [...] **But a general Council can be gathered for two causes: first, to provide the Church with a certain and Catholic head, for example in the case in which the Cardinals would not gather for the election of a Pontiff, or there were a suspicion of heresy in the Roman Pontiff, or a schism in the Church, so that it was not established who was the certain and legitimately elected one.** [...]
+
+## Jurisdiction, and a heretical pope (p. 594)
+
+{p. 594} [...] **for although he is elected by men, yet neither they nor the universal Church gives him jurisdiction, but they designate the person, and Christ immediately confers the jurisdiction** [...]
+
+{p. 594} [...] **It is answered that this censure of heretics is of divine law, and until he is proved to be such, is declared so and is deposed, he does not lose jurisdiction.**
+
+## Elected while excommunicated (p. 650)
+
+{p. 650} [...] This is peculiar to this election: **just as, if anyone, being excommunicated, were elected Supreme Pontiff, he would be validly elected, and would be true Pontiff.**
+
 ```json
 {
   "title_original_long": "Cursus theologici tomus posterior",
   "title_english_long": "Theological Course, Second Volume",
   "title_original_short": "Cursus theologicus II",
   "title_english_short": "Theological Course II",
-  "excerpt_title": "Treatise XV, On Faith, disputation II, section VI: whether the Supreme Pontiff can err; with disputation I, nos. 73-76",
+  "excerpt_title": "Treatise XV, On Faith, disputation II, section VI: whether the Supreme Pontiff can err; with disputation I, nos. 73-76, disputation II, nos. 32 and 70, and passages on a heretical and an excommunicated pope from Treatises XXIV and XXV",
   "author": "Ludovicus Caspensis",
   "author_anglicized": "Luis de Caspe",
   "classification": "1a",
@@ -61,7 +79,7 @@
   "chicago_citation": "Caspe, Luis de. Cursus theologici tomus posterior. 2nd ed. Lyon: Laurent Anisson, 1666.",
   "last_edit": "2027-01-01",
   "version": "1.0",
-  "selection_pages": "14–15 and 33–35",
+  "selection_pages": "14–15, 28, 33–35, 594 and 650",
   "OCR_by": "claude-opus-5-6 (transcribed from page images, adversarially reviewed)",
   "translation_by": "claude-opus-5-6",
   "url": "https://www.digitale-sammlungen.de/en/view/bsb12185063?page=69"

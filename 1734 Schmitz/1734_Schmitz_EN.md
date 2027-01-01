@@ -12,7 +12,7 @@
 
 - *Version: 1.0*
 
-- *Selection pages: 108–113*
+- *Selection pages: 108–113, 116 and 118*
 
 ## Question III. Whether, a legitimate election having been made, it is of faith that this man is Pope or Vicar of Christ? (p. 108)
 
@@ -57,3 +57,15 @@ I answer by denying the consequence: for he is not a heretic who denies that som
 *You will say*: we are not certain that all the Bishops who were at the council of Trent were Baptized, [were] true Bishops, and had the other things required for them to be a legitimate part of the Council; therefore the universal revelation concerning a legitimate Council is not sufficiently applied to us with respect to this individual council: since it is not sufficiently established that it consisted of legitimate persons.
 
 I answer: we are certain that the greater part of the Bishops is Baptized, and has the things required for them to be legitimate ministers of the council: because it is in no way credible that divine providence would permit the Church to accept as a true council one which is not such, on account of ministers so far illegitimate that on their account the council would in reality be illegitimate, if the greater part were not Baptized: because the unbaptized do not belong to the Church.
+
+## From Question IV. Whether the Pontiff is above a Council, and whether he is infallible? The first objection with its answer (p. 116), and the question about the cases in which the Pontiff is subject to a council (p. 118)
+
+{p. 116} *Objection* 1. The Council of Constance defined that a universal council has power immediately from Christ, which everyone, of whatever dignity and condition he may be, even the Papal, is bound to obey. That of Basel defined that a council is above the Pope, which it also showed in practice against Eugene IV.
+
+Answer. To the Council of Constance: 1. it speaks only in the case of a Schism, when it is uncertain who is the true Pontiff. 2. It was not approved by Martin V except only as regards the matter of faith. To that of Basel: although it was lawfully gathered from the beginning, still after its separation from the Pontiff Eugene IV it degenerated into a Schismatic conventicle. Hence Eugene set the council of Florence against it. [...]
+
+{p. 118} *Question.* Is there then no case in which the Pontiff is subject to a council?
+
+Answer 1. For no private crime is the true Pontiff subject to the judgment of a Council, so that he could be punished or deposed by it; but then, if the Pontiff lives scandalously, there remains the one remedy of prayer to God: since the true Pontiff acknowledges no superior except God, and no lawful Council has wished to claim this power for itself, as the Synod of Sinuessa expressly acknowledged in the case of the Pontiff Marcellinus, that the highest see is judged by no one.
+
+Answer 2. Nevertheless a Council can, not so much judge and depose, as declare that he is no Pontiff, in these Cases: 1. If the Pope as a private person should fall into heresy. 2. In the case of a Schism, if several conduct themselves as the legitimate Pontiff, and the Church is in doubt about the true Pontiff, as happened at the time of the council of Constance. **3. If the Pontiff had been invalidly elected or violently intruded; for then he would be Pope only in appearance.** 4. In the case in which a Pontiff strove to destroy the Church by unjust laws, by force, by invasion, etc.; for then he would not be acting as Pope, and so the remedies of natural defense would be used against him, if he would not desist from his injuries.

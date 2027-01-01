@@ -12,7 +12,7 @@
 
 - *Version: 1.0*
 
-- *Selection pages: 306–307 and 331–332*
+- *Selection pages: 306–307, 331–332 and 390–391*
 
 ## Book Two. The Catholic Demonstration. No. 223 (pp. 306–307)
 
@@ -29,3 +29,15 @@ Other Theologians say that it is not a proposition of faith, but only theologica
 {p. 331} 247\. — *Dogmatic facts.* The same happens with dogmatic facts. A dogmatic fact, then, is *a right founded on a fact,* or *a fact containing a right.* Let us illustrate the matter by an example. The right is that he is a heretic who denies the real presence of Christ in the Eucharist: but the fact is that Calvin, for example, denied such a presence. Hence, as the conclusion is determined from the premises of a syllogism, so from the comparison of the right with the fact there arises the dogmatic fact. Let this then be the syllogism: It is heretical to deny the real presence of Christ in the Eucharist (*the right*). But Calvin denied this presence (*the fact*). Therefore Calvin is a heretic (*the dogmatic fact*).
 
 {p. 332} Authors distinguish various dogmatic facts. For to several Theologians it is a dogmatic fact « that Leo XIII is the Roman Pontiff and the successor of Peter ». But the principal question about this matter turns on those dogmatic facts to which the books or propositions of a determinate author give occasion. And it is asked whether the Pontiff is infallible in deciding that the *Augustinus* of Jansen, for example, contains depraved doctrine.
+
+## From the objections against the apostolicity of the Church. Objection II (pp. 390–391)
+
+{p. 390} Objection 2. The succession of the Pontiffs is uncertain. To this day the Romanists do not know who was the successor of Peter, whether Linus or Clement. Not rarely Roman Pontiffs have occupied the Apostolic See by frauds or simoniacally. From the year 1378 to 1417 three Pontiffs were contending with one another, and for 70 years they had their residence at Avignon, not at Rome. Therefore.
+
+Answer. *I distinguish the antecedent.* The succession of the Pontiffs is uncertain as regards the persons who succeeded this or that Pontiff: *I concede.* As regards the succession itself: *I deny.* For the latter is undoubted; but the former more than once appears wrapped in darkness. But this uncertainty does not harm the succession itself.
+
+For the authors who raise doubts about these or those persons profess that the succession itself was interrupted [uninterrupted]. For what does it matter whether the successor of Peter was Linus or Clement or another man called by a different name? Nothing at all; because what concerns us is whether Peter had a successor in the pontificate. This succession being granted, the rest does not stand in the way of the succession.
+
+Nor is anything drawn against us from the fact that some had occupied the Apostolic See by {p. 391} violence or simony. **For, when the consent of the Catholic world was added, all defects of this kind vanished, because that consent of the Church healed the violation of legality.**
+
+To what is added about the three pontiffs, **I answer that one only of them was before God the true pontiff, although he was not held to be such by the opposing faction**; and so the succession was not interrupted. Lastly, the Pontiffs transferred to Avignon their residence, but not the see, which was always at Rome, and they ruled the Roman bishopric through vicars.
