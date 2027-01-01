@@ -1,0 +1,31 @@
+# Theologia Fundamentalis (*Fundamental Theology*)
+
+**by Gabriel Casanova, O.F.M., of the Franciscan province of St. Gregory in the Philippines, lector in the international college of St. Anthony in Rome; Rome (Typographia Sallustiana) 1899**
+
+[Online Location of Text Here](https://www.digitale-sammlungen.de/en/view/bsb12039593?page=310)
+
+- *Latin transcribed by AI (claude-opus-5-6) from the page images of the edition of 1899, and checked against them word by word by two adversarial readers working separately.*
+
+- *Literal translation from the Latin performed by AI (claude-opus-5-6).*
+
+- *Last Edit: January 1, 2027.*
+
+- *Version: 1.0*
+
+- *Selection pages: 306–307 and 331–332*
+
+## Book Two. The Catholic Demonstration. No. 223 (pp. 306–307)
+
+{p. 306} 223\. — You will ask: *Whether it is mediately of faith that Leo XIII, for example, is the true Pontiff.*
+
+*Answer.* A proposition is called immediately of faith which is believed by force of the revelation alone, proposed to us by the Church, as for example *Christ is a man.* And that is mediately of faith which is contained in another proposition expressly revealed, as this: *Christ is capable of laughter,* which is contained in this: *Christ is a man,* because every man is capable of laughter. Come now, this is immediately of faith: *Everyone duly elected as Pope is the true Pontiff.* **If therefore the election of Leo XIII was canonical (for on this hypothesis the question is raised), it seems more probable that the question proposed is to be answered affirmatively,** 1. because it is contained in the general proposition: *Everyone duly elected as Pope is the true pontiff*, and **2. because the Church accepts him as pontiff, and accordingly as her visible head; and the Church, as being infallible in matters of faith and morals, cannot err in this acceptance.**
+
+So, against Torquemada, book IV of the *Summa*, Cajetan, *2-2, q. 1, a. 3,* Castro, *book* I *De Haeres.* ch. 9, and Cano, Báñez, Vega and others, hold the Scotists Pérez López, *De fide ad Petrum, tom. 2, dist. 8 q. 5,* — Sendín, *Tract.* VII, *controv. 6, dub. 2, § 3,* — Arbiol, *Tract. De fide, disp.* II, *a. ss,* — Punch, *disp.* XXVIII, *q. 1, n. 14, Curs. theol.,* — Gil Bererra, *Asserta Theo-subtilia, tom. 2, tract. 2, q. 3, § 1,* with Suárez, Lugo, Palao, Valentia, Salmerón and very many.
+
+Other Theologians say that it is not a proposition of faith, but only theologically certain, as being deduced from one premise of faith, {p. 307} and another natural one. The matter is therefore entirely free, and can be denied without harm to the faith; **but it would be denied rashly, because it must be held at least as theologically certain.**
+
+## No. 247. Dogmatic facts (pp. 331–332)
+
+{p. 331} 247\. — *Dogmatic facts.* The same happens with dogmatic facts. A dogmatic fact, then, is *a right founded on a fact,* or *a fact containing a right.* Let us illustrate the matter by an example. The right is that he is a heretic who denies the real presence of Christ in the Eucharist: but the fact is that Calvin, for example, denied such a presence. Hence, as the conclusion is determined from the premises of a syllogism, so from the comparison of the right with the fact there arises the dogmatic fact. Let this then be the syllogism: It is heretical to deny the real presence of Christ in the Eucharist (*the right*). But Calvin denied this presence (*the fact*). Therefore Calvin is a heretic (*the dogmatic fact*).
+
+{p. 332} Authors distinguish various dogmatic facts. For to several Theologians it is a dogmatic fact « that Leo XIII is the Roman Pontiff and the successor of Peter ». But the principal question about this matter turns on those dogmatic facts to which the books or propositions of a determinate author give occasion. And it is asked whether the Pontiff is infallible in deciding that the *Augustinus* of Jansen, for example, contains depraved doctrine.
