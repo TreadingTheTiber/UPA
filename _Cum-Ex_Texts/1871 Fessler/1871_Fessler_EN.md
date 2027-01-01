@@ -1,0 +1,35 @@
+# Die wahre und die falsche Unfehlbarkeit der Päpste (*The True and the False Infallibility of the Popes*)
+
+**by Joseph Fessler (Feßler), bishop of St. Pölten, secretary general of the First Vatican Council; second edition, Vienna, Gran and Pest (Carl Sartori) 1871**
+
+[Online Location of Text Here](https://www.digitale-sammlungen.de/en/view/bsb11002955?page=50)
+
+- *German transcribed by AI (claude-opus-5-6) from the page images of the second edition of 1871, and checked against them word by word by two adversarial readers working separately.*
+
+- *Literal translation from the German performed by AI (claude-opus-5-6).*
+
+- *Last Edit: January 1, 2027.*
+
+- *Version: 1.0*
+
+- *Selection pages: 44–46*
+
+## No. 17, h): The Bull of Pope Paul IV *Cum ex Apostolatus* (pp. 44-46)
+
+{p. 44} h) There follows next in Dr. Schulte another Bull of Pope Paul IV, of the year 1559¹), which in the collection of papal Bulls rightly bears the title: "Renewal of the older censures and penalties against heretics and schismatics, with the addition of new penalties," and so forth. This title, which gives the contents quite correctly, is by itself enough to show every reader that this papal decree is no decision of faith, and therefore no infallible utterance ex cathedra. And yet Dr. Schulte asserts this in the most definite manner, when he says: "It is addressed to the *whole Church*, subscribed by the Cardinals, consequently issued in the most solemn form, and therefore certainly ex cathedra" (p. 34)²). One scarcely trusts one's own eyes when one sees such manifestly erroneous assertions set down with such apodictic certainty. I am truly sorry that Dr. Schulte has here so enormously exposed a weak side in the eyes of everyone who understands something of the matter. **On the contrary, it is quite indubitably certain that *this Bull is no decision of faith* or *of doctrine*, no utterance ex cathedra.** It is plainly an *outflow of the highest papal power of legislating and of punishing, but not of the supreme teaching power.* It would be abusing the patience of the readers if I were first to set about proving at length this, which shines forth from every line. To whom, then, before Dr. Schulte, did it ever occur to assert that the Popes are infallible in the field of penal law?
+
+Dr. Schulte finds in this Bull various things which are "remarkable," "more remarkable," and "most remarkable," {p. 45} nay in the end even "incomprehensible." (Pp. 34—35.) I too find something in these remarks of his very *remarkable* and almost incomprehensible, namely, that Dr. Schulte, as a canonist, has not at all understood the opening of this Bull and the sense of a later passage of it (§. 6). That is a grave reproach, and it is incumbent on me to prove it. I therefore beg the readers for patience. Dr. Schulte finds it so very remarkable that in this Bull "*the election of a heretic as Pope is quashed beforehand, is declared null and void*," nay, "that the Pope and the whole College of Cardinals assumes the possibility that an infallible Pope can be found to have deviated from the faith."
+
+For a right understanding the following remarks may serve. The Pope here plainly conceives the case as *possible* (however improbable it may be) that a man who adheres to a heretical doctrine should be elected Pope, and, even after he has mounted the papal throne, should *still hold fast for himself* to this heretical doctrine, or perhaps also *express it in his dealings with others; not, however, that he should so teach the whole Church in an utterance* of the supreme teaching office (ex cathedra). From such an *utterance* of the Pope God, by his special assistance, preserves the Pope and the Church. **If, then, the man elected Pope adheres to some heretical doctrine, yet without formally declaring it to the whole Church as a Catholic doctrine of faith and prescribing that it be held, the case would be present for which Pope Paul IV, in the Bull mentioned (§. 6), makes provision, in that he quashes the election of such a man as Pope, declares it null and void.** That is one of the cases which the theologians mean when they say that the Pope as a *private man* (homo privatus) can err in a question of faith, when, namely, he is considered simply as a man with his merely human view about a doctrine of faith. But he cannot err when, *as Pope, as supreme teacher* of the Catholic Church, by virtue of the special assistance promised and granted to him by God, he solemnly decides the doctrine revealed by God and prescribes to the Church that it be held. {p. 46} That there are here two quite different activities of one person: *the ordinary way of thinking and of viewing things*³), and the *solemn doctrinal decision for the whole Church*, is clear. I should like to explain the matter by the similar case of a judge who has to decide a suit. He may have and express his view in private life however he will, perhaps very different [from his sentence], yet what counts as decisive in the matter is only his judicial sentence, which, to be sure, is not infallible. But one sees from this example that someone who holds a public office can very well be distinguished in his thinking and speaking *as a man*, and in his utterances and acts *as an official person*.
+
+After this, as I believe, clear exposition, the opening words of this Bull too will now be easily understood, where the Pope expresses the consideration how dangerous it would be if a Pope were attached to a false doctrine even only in private life, and what complications this would have to bring about, since the *same person as a private man* would be guilty of heresy and so would have fallen under the penal laws against heretics, but *as Pope* would have no judge over him⁴).
+
+## Footnotes (pp. 44 and 46)
+
+{p. 44} ¹) The Bull: Cum ex Apostolatus, in the Bullar. Roman., edition cited, vol. IV, part I, p. 354. [Its title:] Innovatio quarumcunque censurarum et poenarum contra haereticos et schismaticos etc. [Renewal of all censures and penalties whatsoever against heretics and schismatics, etc.]
+
+²) For everyone who knows the subject it is downright ridiculous to hear it asserted that *because a papal Bull is addressed to the whole Church and subscribed by all the Cardinals*, it must therefore be an infallible doctrinal decision.
+
+{p. 46} ³) Of this [way of thinking] Ballerini, in the place cited, says very well: "From the time when the Supreme Pontiffs were raised to the see of Peter, just as they have not on that account put off human nature, so neither have they laid aside the human way of acting and of holding opinions."
+
+⁴) The question: an papa, si in haeresim incidit (namely as homo privatus) deponi possit? [whether a pope, if he falls into heresy (namely as a private man), can be deposed?] was in earlier times variously discussed. The opening words of the present Bull indicate the solution in the sense of the Pope, the weight of which rests on the right understanding of the word: redargui.

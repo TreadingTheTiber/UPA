@@ -7,4 +7,5 @@ These authors treat Paul IV's bull of 1559, or the later law on papal elections,
 | Year | Author | What he says of the bull |
 |---|---|---|
 | 1704 | [Peter Leuren, S.J.](1704%20Leuren/README.md) | Applies it to benefices, as a law in force. |
+| 1871 | [Joseph Fessler](1871%20Fessler/README.md) | "No decision of faith or of doctrine," but an act of the pope's power "of legislating and of punishing." Its § 6 voids the election of a man who "adheres to some heretical doctrine" and still holds it on the papal throne. |
 | 1914 | [Louis Rivet, S.J.](1914%20Rivet/README.md) | Its exclusion of heretics from the papacy "has probably been suppressed" by Pius X's constitution of 1904; but by natural and divine law one who is not a member of the Church cannot be her head. |

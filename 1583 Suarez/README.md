@@ -10,15 +10,15 @@
 
 - *Text and translation compared throughout with the page images and corrected (claude-opus-5-6).*  
 
-- *Further texts, from Disputatio X, Sectio VI on, transcribed and translated by AI (claude-opus-5-6) from the page images of the same Opera Omnia (Paris: Vivès), and checked against them by two further readers: [vol. 12](https://www.digitale-sammlungen.de/en/view/bsb10692457) (1858), [vol. 9](https://www.digitale-sammlungen.de/en/view/bsb10692454) (1858), [vol. 23, part 1](https://www.digitale-sammlungen.de/en/view/bsb10692469) (1861) and [vol. 24](https://www.digitale-sammlungen.de/en/view/bsb10692471) (1859).*  
+- *Further texts, from Disputatio X, Sectio VI on, transcribed and translated by AI (claude-opus-5-6) from the page images of the same Opera Omnia (Paris: Vivès), and checked against them by two further readers: [vol. 12](https://www.digitale-sammlungen.de/en/view/bsb10692457) (1858), [vol. 9](https://www.digitale-sammlungen.de/en/view/bsb10692454) (1858), [vol. 23, part 1](https://www.digitale-sammlungen.de/en/view/bsb10692469) (1861), [vol. 24](https://www.digitale-sammlungen.de/en/view/bsb10692471) (1859) and [vol. 13](https://www.digitale-sammlungen.de/en/view/bsb10692458) (1859).*  
 
-- *Last Edit: December 31, 2026.*  
+- *Last Edit: January 1, 2027.*  
 
-- *Version: 1.2*  
+- *Version: 1.3*  
 
-- *Selection pages: vol. 12, pp. 161-165, 312-315, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296*  
+- *Selection pages: vol. 12, pp. 161-165, 312-315, 318-319, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296; vol. 13, p. 986*  
 
-*Summary: Suarez holds it to be a matter of faith that this man is the true Pontiff, once he has been received by a sufficient consensus of the whole Church (disputations 5 and 10; so also* De Gratia). *Most of the further texts turn to the doubtful claimant: a doubtful Pontiff is not a true Pontiff* (Defensio Fidei), *none such is to be adhered to* (De Charitate), *and the Church can depose him, even if he was truly elected before God, so that she may be certain of her head* (disputation 10, section 6). *He also holds that the excommunication of the electors, or of the man elected, does not hinder the validity of the election* (De Censuris).
+*Summary: Suarez holds it to be a matter of faith that this man is the true Pontiff, once he has been received by a sufficient consensus of the whole Church (disputations 5 and 10; so also* De Gratia). *Most of the further texts turn to the doubtful claimant: a doubtful Pontiff is not a true Pontiff* (Defensio Fidei), *none such is to be adhered to* (De Charitate), *and the Church can depose him, even if he was truly elected before God, so that she may be certain of her head* (disputation 10, section 6). *He also holds that the excommunication of the electors, or of the man elected, does not hinder the validity of the election* (De Censuris)*; and that no exception of simony is admitted against a papal election canonically made, notwithstanding the bull of Julius II, "which seems never to have been received"* (De Simonia)*. That a secret heretic could be elected he grants, but he trusts that God will never permit the Church to come into such straits* (disputation 10, section 6, no. 11).
 
 ## Tractatus Primus, Disputatio V, Sectio VIII
 
@@ -46,9 +46,11 @@
 
 ## Tractatus Primus, Disputatio X, Sectio VI
 
-Vol. 12, p. [322](https://www.digitale-sammlungen.de/en/view/bsb10692457?page=338).
+Vol. 12, pp. [318](https://www.digitale-sammlungen.de/en/view/bsb10692457?page=334)–[319](https://www.digitale-sammlungen.de/en/view/bsb10692457?page=335) (no. 11) and [322](https://www.digitale-sammlungen.de/en/view/bsb10692457?page=338) (no. 19).
 
 *Whether one who is once true Pope necessarily remains Pope while he lives, or can in some way fall from his dignity.*
+
+**11.** *Fourth doubt.* — *Cajetan's answer.* — *How the said answer is to be taken.* […] to me nevertheless, to put it briefly, it seems both more pious and more probable that the Pope can indeed, as a private person, err from ignorance, but not from contumacy. For although God can bring it about that a heretical Pope does not harm the Church, yet it is a gentler manner of divine providence that, because God has promised that the Pope when defining will never err, he should consequently provide that the Pope never be a heretic. […] **And the same inconvenience would follow if a secret heretic were elected as Pope, which no one whom I have seen denies to be possible; if, therefore, any such thing were to happen, it does not seem that it should be doubted that a Pontiff of this kind can persevere with his heresy.** But whatever may be the truth of these cases, **it is altogether to be believed that God will never permit the Church to come into those straits** which the doubts touched on above suppose; for if any such Pontiff were to begin to administer the Church, either God would at once take him from our midst, or he would certainly provide a way by which so great an evil would in a short time be extinguished, as we see that he has always done until now in less urgent cases.
 
 **19.** *Sixth assertion. — A corollary. — The deposition of a Pope that is just only in law is valid.* — I say, sixthly: a doubtful Pontiff, when it cannot be established for the Church on certain grounds whether he was truly elected, can be deposed by the Church. This is established from the practice of the Church; for so it was done in the Council of Constance, and it was done by lawful right. And the reason can be given that **in that case there is no true Pope in the sight of the Church, which accordingly is by no means bound to obey him**: there remains, therefore, the Church's right to elect a true Pontiff whom she is bound to obey, and so also to depose the doubtful one. Nor does it follow from this that the Church is superior to the Pontiff, because all this belongs to the power of electing him. Hence if it should happen that, when someone had been rightly and duly elected, the Cardinals, soon after the designation, turned the matter into doubt, and schisms arose, a general Council could take cognizance of the affair and, according to the merits of the case, either confirm the man elected or depose him; because, **although the right of electing has been granted to the Cardinals, it must be judged to have been granted on this condition, that the Church may always be able to become certain of the truth of her head**; in a case, therefore, in which she could not, she reserved to herself the right of making fitting provision. […] Hence if perchance a Pope truly elected before God is justly deposed, he will be truly and validly deposed, in the way we stated of an heretical Pope in number twelve [of this section]. […]
 
@@ -92,6 +94,14 @@ Vol. 23, part 1, p. [379](https://www.digitale-sammlungen.de/en/view/bsb10692469
 
 **20.** *Nor does excommunication on the side of the elect stand in the way.* — And hence is confirmed what we said above, that **on the side of the elect too, excommunication does not hinder the validity of that election, because no exception is admitted, lest occasion be given for frauds or schisms** […]
 
+## De Religione, Tractatus III, Liber IV, De Simonia, Caput LVII
+
+Vol. 13, p. [986](https://www.digitale-sammlungen.de/en/view/bsb10692458?page=1002).
+
+*Whether a sacred action, or the conferring of a benefice, done simoniacally, is valid, and by what law?*
+
+**57.** *Last extension.* […] Nevertheless Julius II afterwards expressly decreed this, in the year one thousand five hundred and three [in fact 1505], in constitution 2, *Cum tamen [tam] divino*, where he makes the election void, and grants that an exception of simony may be raised against the man elected, as of heresy, and imposes many other penalties both on the man elected and on the electors. Nevertheless it has been established by the common law, in order to avoid the greater danger of schism, that against that election, canonically made, no exception should be admitted; which is peculiar to it, as is said in the same place, because the Pontiff has no superior on earth by whom an error committed in his election could be amended. **And this law now keeps its force, notwithstanding the constitution of Julius II, which seems never to have been received, and is understood to have been derogated from by the eighty-fifth constitution of Pius IV.** […]
+
 [^1]: See below, disputation 10, section 5.
 
 [^2]: See above disputation 3, section 11; disputation 6, section 5, number 10, and section 4, numbers 5 and 7; Azor, tome 2, book 5, chapter 5, question 4, and chapter 21, § Objicies.
@@ -102,19 +112,19 @@ Vol. 23, part 1, p. [379](https://www.digitale-sammlungen.de/en/view/bsb10692469
   "title_english_long": "Complete Works, Volume Twelve Containing Commentaries on the Second Part of Thomas Aquinas' Second Part, Namely, Twenty-Four Disputations on Faith, Two on Hope, Thirteen on Charity, With Necessary Indexes",
   "title_original_short": "Opera Omnia, Tomus XII",
   "title_english_short": "Complete Works, Vol. XII",
-  "excerpt_title": ["Tractatus Primus, Disputatio V, Sectio VIII; Tractatus Primus, Disputatio X, Sectio V", "Tractatus Primus, Disputatio X, Sectio VI; Tractatus Tertius, De Charitate, Disputatio XII, Sectio I", "De Gratia, Liber IX, Caput IX", "Defensio Fidei Catholicae, Liber III, Caput XVIII", "De Censuris, Disputatio XIV, Sectio II"],
+  "excerpt_title": ["Tractatus Primus, Disputatio V, Sectio VIII; Tractatus Primus, Disputatio X, Sectio V", "Tractatus Primus, Disputatio X, Sectio VI; Tractatus Tertius, De Charitate, Disputatio XII, Sectio I", "De Gratia, Liber IX, Caput IX", "Defensio Fidei Catholicae, Liber III, Caput XVIII", "De Censuris, Disputatio XIV, Sectio II", "De Religione, Tractatus III, Liber IV, De Simonia, Caput LVII"],
   "author": "Francisco Suarez S.J.",
   "author_anglicized": "Francisco Suarez S.J.",
   "year_written": "1583",
   "year_published": "1858-1861",
-  "volume": "12; also 9, 23 part 1, and 24",
+  "volume": "12; also 9, 13, 23 part 1, and 24",
   "edition": "Editio Nova, A Carolo Berton",
   "editors": ["Carolus Berton"],
   "publication_place": "Paris",
-  "chicago_citation": "Suarez, Francisco. Opera Omnia. Editio Nova, A Carolo Berton. Vols. 9, 12, 23 part 1, and 24. Paris: Apud Ludovicum Vivès, 1858-1861.",
-  "last_edit": "December 31, 2026",
-  "version": "1.2",
-  "selection_pages": "vol. 12, pp. 161-165, 312-315, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296",
+  "chicago_citation": "Suarez, Francisco. Opera Omnia. Editio Nova, A Carolo Berton. Vols. 9, 12, 13, 23 part 1, and 24. Paris: Apud Ludovicum Vivès, 1858-1861.",
+  "last_edit": "January 1, 2027",
+  "version": "1.3",
+  "selection_pages": "vol. 12, pp. 161-165, 312-315, 318-319, 322 and 736; vol. 9, pp. 528-529 and 538-539; vol. 23, part 1, p. 379; vol. 24, pp. 294-296; vol. 13, p. 986",
   "OCR_by": "claude-3-7-sonnet-20250219; corrected from page images by claude-opus-5-6; further texts by claude-opus-5-6",
   "translation_by": "claude-3-7-sonnet-20250219; corrected by claude-opus-5-6; further texts by claude-opus-5-6",
   "url": "https://www.google.com/books/edition/R_p_Francisci_Suarez_Opera_omnia/aCcNAAAAYAAJ?hl=en&gbpv=1&pg=PA161&printsec=frontcover"
