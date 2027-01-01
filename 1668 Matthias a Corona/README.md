@@ -8,13 +8,13 @@
 
 - *Literal translation from the Latin performed by AI (claude-opus-5-6).*
 
-- *Last Edit: December 30, 2026.*
+- *Last Edit: December 31, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.1*
 
 - *Selection pages: 243–274*
 
-*Matthias a Corona, a Carmelite of Liège and doctor of theology of Paris, gives the question a whole chapter, printed here complete with the prologue before it. He holds it certain "not only with moral but also with divine certitude" that the pope "who for the time being is received by the Church" is the true successor of Peter, and applies this throughout to Alexander VII, then reigning. The first two sections argue from Scripture, the councils, the popes and the Fathers; the third gives twelve reasons. In the eighth, the Church's common acceptance is itself "a certain species of divine revelation," by which God reveals the man's title "at least implicitly"; she cannot err in it, because it comes from the prompting of the Holy Spirit. This faith is immediate, and not a conclusion drawn by theologians: "not all men, least of all the unlearned, can form a Syllogism," and yet all of them always know who is pope. By the same faith the reigning pope is believed to be baptized, ordained, and in possession of everything that divine law requires. If it were not of faith, nothing that he defines could be believed by divine faith either, "for whatever is not believed by divine faith can be false." He does not speak of acceptance mending a faulty election. For a canonical election, he says from St. Bernard on Innocent II and the antipope Anacletus, "the concord of the universal Church is not necessary"; the greater and sounder part of the electors is enough. He names Cano, Báñez, Malderus, de Arce and Castro as opponents, and defends Bellarmine from being counted with them. The chapter does not mention Paul IV's *Cum ex apostolatus*.*
+*Matthias a Corona, a Carmelite of Liège and doctor of theology of Paris, gives the question a whole chapter, printed here complete with the prologue before it. He holds it certain "not only with moral but also with divine certitude" that the pope "who for the time being is received by the Church" is the true successor of Peter, and applies this throughout to Alexander VII, then reigning. The first two sections argue from Scripture, the councils, the popes and the Fathers; the third gives twelve reasons. In the eighth, the Church's common acceptance is itself "a certain species of divine revelation," by which God reveals the man's title "at least implicitly"; she cannot err in it, because it comes from the prompting of the Holy Spirit. This faith is immediate, and not a conclusion drawn by theologians: "not all men, least of all the unlearned, can form a Syllogism," and yet all of them always know who is pope. By the same faith the reigning pope is believed to be baptized, ordained, and in possession of everything that divine law requires. If it were not of faith, nothing that he defines could be believed by divine faith either, "for whatever is not believed by divine faith can be false." Two of these reasons are worked up from [Francisco de Araújo](https://github.com/TreadingTheTiber/UPA/tree/main/1635%20Araujo) (1635), whom he does not name. The eighth repeats, almost sentence by sentence, a proof by which Araújo had shown only that the pope's title is of faith "mediately." At the end of the twelfth (no. XXVII) he gives Araújo's own answer nearly word for word, as what "Theologians of the opposite opinion" say, and argues against it. He does not speak of acceptance mending a faulty election. For a canonical election, he says from St. Bernard on Innocent II and the antipope Anacletus, "the concord of the universal Church is not necessary"; the greater and sounder part of the electors is enough. He names Cano, Báñez, Malderus, de Arce and Castro as opponents, and defends Bellarmine from being counted with them. The chapter does not mention Paul IV's *Cum ex apostolatus*.*
 
 ## The thesis (p. 244)
 
@@ -75,8 +75,8 @@
   "editors": "n/a",
   "publication_place": "Liège",
   "chicago_citation": "Matthias a Corona. Sanctitas Ecclesiae Romanae. Vol. 3, Ecclesia sancta a S. Petri et successorum Romanorum Pontificum potestate spirituali ac infallibili. Liège: Guilielmus Henricus Streel, 1668.",
-  "last_edit": "2026-12-30",
-  "version": "1.0",
+  "last_edit": "2026-12-31",
+  "version": "1.1",
   "selection_pages": "243–274",
   "OCR_by": "claude-opus-5-6 (transcribed from page images, adversarially reviewed)",
   "translation_by": "claude-opus-5-6",

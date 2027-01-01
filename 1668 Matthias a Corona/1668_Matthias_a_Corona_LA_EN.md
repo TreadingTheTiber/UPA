@@ -8,13 +8,13 @@
 
 - *Literal translation from the Latin performed by AI (claude-opus-5-6).*
 
-- *Last Edit: December 30, 2026.*
+- *Last Edit: December 31, 2026.*
 
-- *Version: 1.0*
+- *Version: 1.1*
 
 - *Selection pages: 243–274*
 
-*The spelling, accents, capitals and punctuation are those of the print; the long s is given as s, and abbreviations by a stroke are written out. Corrections of misprints are in brackets. Some of the breaks between paragraphs are the editor's. Bold is the editor's. The prologue of the second treatise and its first chapter are given whole, without omissions. Page 263 is misprinted 253. In the italic type "æ" and "œ" can hardly be told apart. References in the margin are left out.*
+*The spelling, accents, capitals and punctuation are those of the print; the long s is given as s, and abbreviations by a stroke are written out. Corrections of misprints are in brackets. Some of the breaks between paragraphs are the editor's. Bold is the editor's. The prologue of the second treatise and its first chapter are given whole, without omissions. Page 263 is misprinted 253. In the italic type "æ" and "œ" can hardly be told apart. References in the margin are left out. Corona names neither Araújo nor his book here, but nos. XVIII and XXVII of the third section repeat [Francisco de Araújo](https://github.com/TreadingTheTiber/UPA/tree/main/1635%20Araujo) (1635, pp. 100 and 102), in places word for word.*
 
 | *Latin* | | *English* |
 |-------|---|--------|
