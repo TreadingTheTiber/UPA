@@ -1,6 +1,6 @@
-# De inconstantia in iure admittenda vel non — Tractatus I, De inconstantia in fide, Caput X De Schismaticis: selected loci (Argumentum and Summarium 1–12; nn. 1–12; n. 21; n. 32; n. 36)
+# De inconstantia in iure admittenda vel non — Tractatus I, De inconstantia in fide, Caput X De Schismaticis: selected loci (Argumentum and Summarium 1–12; nn. 1–12; n. 21; n. 32; n. 36); Caput XVII, nn. 8–11, 14 and 16; Caput XXI, n. 37
 
-**Franciscus Cardinalis Albitius [Francesco Albizzi], tituli S. Praxedis S.R.E. Presbyter Cardinalis, olim Sanctae Inquisitionis Assessor — Amstelaedami, sumptibus Ioannis Antonii Huguetan, 1683; printed pp. 45–47, 49, 50, 51 (= PDF 57–59, 61, 62, 63)**
+**Franciscus Cardinalis Albitius [Francesco Albizzi], tituli S. Praxedis S.R.E. Presbyter Cardinalis, olim Sanctae Inquisitionis Assessor — Amstelaedami, sumptibus Ioannis Antonii Huguetan, 1683; printed pp. 45–47, 49, 50, 51, 93–94, 121–122 (= PDF 57–59, 61, 62, 63, 105–106, 133–134)**
 
 *Diplomatic transcription from the page images (600 dpi), the machine layer used only as a cross-check. Printed page = PDF page − 12; two columns, column breaks marked* [col. b]*; marginal paragraph numbers given in bold at the point where they stand. Printed u/v, ij and accents retained; long-s normalised. Sic-notes follow the text.*
 
@@ -87,6 +87,44 @@ Cum ergò ferè semper Schismatici sint Hæretici, & si formaliter tales non sin
 In hanc autem excommunicationem incurrunt non solùm Schismatici, qui alium Pseudo-pontificem eligunt, cum hi per antonomasiam Schismatici vocentur, sed etiam qui sine alterius Pontificis electione separant se ab obedientia veri Pontificis, Card. de Lugo *dicta disput. 24. sect. 3. num. 37. vers. His breuiter,* P. Thesaur. *loc. cit. vers. Prima excommunicatio.*
 
 Quinimò addit Card. de Lugo, se credere comprehendi etiam illos, qui subdolè malitiam velare conantes, dicunt, se non negare obedientiam Sedi Apostolicæ, sed huic personæ ob peculiares rationes, posteà tamen eius Successori obedientiam præstituros: & proptereà esse addita illa verba: *Qui se à nostra, & cuiusuis Pontificis pro tempore existentis obedientia subtrahunt.*
+
+## BLOCK F — Cap. XVII, nn. 8–11, 14 and 16 (printed 93–94)
+
+*Blocks F and G were transcribed and translated on January 1, 2027, by AI (claude-opus-5-6) from the page images, and checked by two adversarial readers working separately. In them the e with a tail is given as æ, {p. N} marks the start of a printed page, and cuts are marked [...]. Albizzi puts the condemnation of de Dominis in the Jubilee year 1625 and speaks of bones dug up; the contemporary accounts put the sentence and the burning on 21 December 1624, and say that the body had been kept in its coffin.*
+
+**8** Hæresiarcha autem dicitur, quasi Princeps Hæreticorum, sumpta Ethimologia ab *Hæresi*, & *Archi*, vt dicit Alberghin. *in Man. cap. 4. num. 1.* Farinacc. *qu. 178. §. 1. num. 15.*
+
+**9** Propriè autem Hæresiarcha dicitur ille, qui gignit errorem, & qui docet errorem, quem ipse gignit, & sequitur, vel publicè defendit, Repert. Inquisit. *versic. Hæresiarcha,* Farinacc. *loco cit.* Alberghin. *loco cit.* P. del Bene *de officio Sanct. Inquisit. par. 1. dubit. 163. num. 1.*
+
+Sed in Suprema, & Vniuersali Inquisitione Hæresiarchæ sunt illi:
+
+Primò, qui nouas inueniunt Hæreses.
+
+Secundò, qui extinctas suscitant, & de his duobus loquitur Textus *in cap. Qui aliorum 24. qu. 3.*
+
+Tertiò, qui in Academijs sua praua dogmata profitentur.
+
+Quartò, qui ex munere sibi iniuncto docere debent sanam doctrinam, quales sunt Episcopi in hæresim lapsi, qui suos Greges inficiunt, iuxta Constitutionem Pauli Quarti *Cum ex Apostolatus Officio*, allegatam à s. mem. Papa Vrbano, dùm tractabatur causa Marci Antonij de Dominis Archiepiscopi Spalatensis.
+
+**10** An autem, qui docet errorem, quem non inuenit, dicatur Hæresiarcha, affirmatiuam tenet opinionem Pegna *par. 2. comm. 65.* Paramus *lib. 3. q. 9. nu. 134.* Carena *par. 2. tit. 1. §. 33. num. 1.*
+
+**11** Sed in hac Suprema, & Vniuersali Inquisitione vocatur iste Dogmatista, non Hæresiarcha, *cap. Qui aliorum 24. quæst. 3.* Sousa *in Aphorism. lib. 1. cap. 9. num. 1. & 3.* Alberghin. *loco cit. num. 2.* Card. de Lugo *dicta disput. 24. sect. 2. num. 64.* P. Baldell. *de fide, & infidelit. lib. 1. disp. 38. nu. 24.*
+
+Cum istis tamen eodem modo proceditur, quamuis Hæresiarcha in primo, Dogmatista verò in secundo Hæreticorum gradu reponantur, vt voluere Sousa, & Alberghin. *locis citatis.* [...]
+
+An autem si inquisitus de Hæresi, pendente processu moriatur, eius memoria damnari possit.
+
+**14** Negat Anan. *in cap. Firmissimè, de Hæret. & in cap. Si quis Episcopus num. 10. extr. eodem.*
+
+Sed verior opinio est contra mortuum, pendente processu, posse procedi ad eius memoriam damnandam, Decian. *lib. 5. cap. 57. num. 6.* Farinacc. *dicta quæst. 197. num. 100.* [...]
+
+{p. 94} **16** Vidi tamen in hoc casu diuersimodè actum in Suprema, & Vniuersali Inquisitione: Nàm *anno Iubilæi 1625.* damnata fuit memoria Marci Antonij de Dominis Archiepiscopi Spalaten. qui pendente processu sui relapsus, obierat in carceribus.
+
+Priùs tamen *anno 1624.* contra memoriam cuiusdam Nobilis Florentini, qui pendente processu obierat, non fuit processum. [...]
+
+## BLOCK G — Cap. XXI, n. 37 (printed 121–122)
+
+**37** Hæc tamen conclusio non habet locum in crimine læsæ Maiestatis Diuinæ, & humanæ, [...] Et propterea in crimine hæresis proceditur contra Hæreticos mortuos, eorumque ossa exhumantur, & igni adiudicantur; vt me vidente, *anno Iubilæi 1625.* exhumata fuerunt ossa impij Hæresiarchæ Archiepiscopi Spalaten. qui licèt benignè ab Ecclesia receptus post eius apostasiam à fide, adhùc tamen in hæresibus {p. 122} persistebat, & pendente processu mortuus, damnatus fuit post mortem, & vt dixi, ossa eius exhumata, & igni tradita vna cum eius imagine.
 
 ## Sic-notes
 

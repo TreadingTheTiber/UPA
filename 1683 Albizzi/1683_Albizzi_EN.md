@@ -1,6 +1,6 @@
-# On Inconstancy, whether to be admitted in law or not — Tract I, On Inconstancy in Faith, Chapter X On Schismatics: selected loci (Argument and Summary 1–12; nn. 1–12; n. 21; n. 32; n. 36)
+# On Inconstancy, whether to be admitted in law or not — Tract I, On Inconstancy in Faith, Chapter X On Schismatics: selected loci (Argument and Summary 1–12; nn. 1–12; n. 21; n. 32; n. 36); Chapter XVII, nn. 8–11, 14 and 16; Chapter XXI, n. 37
 
-**Cardinal Francesco Albizzi, Cardinal Priest of the title of St. Praxedes, formerly Assessor of the Holy Inquisition — Amsterdam, at the expense of Jean-Antoine Huguetan, 1683; printed pp. 45–47, 49, 50, 51**
+**Cardinal Francesco Albizzi, Cardinal Priest of the title of St. Praxedes, formerly Assessor of the Holy Inquisition — Amsterdam, at the expense of Jean-Antoine Huguetan, 1683; printed pp. 45–47, 49, 50, 51, 93–94, 121–122**
 
 *Translated 1:1 from the diplomatic transcription. Column breaks* [col. b] *and marginal paragraph numbers (bold) are kept. Sic-notes follow the text.*
 
@@ -87,6 +87,44 @@ Since, therefore, schismatics are almost always heretics, and if they are not fo
 Now into this excommunication there fall not only schismatics who elect another pseudo-pontiff, since these are called schismatics by antonomasia, but also those who, without the election of another Pontiff, separate themselves from obedience to the true Pontiff, Cardinal de Lugo *dicta disput. 24. sect. 3. num. 37. vers. His breuiter,* P. Thesaur. *loc. cit. vers. Prima excommunicatio.*
 
 Nay more, Cardinal de Lugo adds that he believes there are comprehended also those who, cunningly trying to veil their malice, say that they do not deny obedience to the Apostolic See, but to this person for particular reasons, while nevertheless they will afterwards render obedience to his Successor: and that for this reason those words were added: *Who withdraw themselves from obedience to us and to any Pontiff for the time being.*
+
+## BLOCK F — Cap. XVII, nn. 8–11, 14 and 16 (printed 93–94)
+
+*Blocks F and G were transcribed and translated on January 1, 2027, by AI (claude-opus-5-6) from the page images, and checked by two adversarial readers working separately. In them the e with a tail is given as æ, {p. N} marks the start of a printed page, and cuts are marked [...]. Albizzi puts the condemnation of de Dominis in the Jubilee year 1625 and speaks of bones dug up; the contemporary accounts put the sentence and the burning on 21 December 1624, and say that the body had been kept in its coffin.*
+
+**8** Now one is called a heresiarch as being, so to say, the prince of heretics, the etymology being taken from *heresy* and *archi-*, as Alberghini says, *in Man. cap. 4. num. 1.* Farinacci *qu. 178. §. 1. num. 15.*
+
+**9** But properly he is called a heresiarch who begets an error, and who teaches an error that he himself begets and follows, or publicly defends, Repertorium Inquisitorum *versic. Hæresiarcha,* Farinacci *loco cit.* Alberghini *loco cit.* Fr. del Bene *de officio Sanct. Inquisit. par. 1. dubit. 163. num. 1.*
+
+But in the Supreme and Universal Inquisition the following are heresiarchs:
+
+First, those who invent new heresies.
+
+Second, those who revive extinct ones; and of these two the text speaks *in cap. Qui aliorum 24. qu. 3.*
+
+Third, those who profess their perverse doctrines in the Academies.
+
+Fourth, those who by the office laid upon them ought to teach sound doctrine, such as Bishops who have fallen into heresy, who infect their flocks, according to the Constitution of Paul the Fourth *Cum ex Apostolatus Officio*, cited by Pope Urban of holy memory while the case of Marco Antonio de Dominis, Archbishop of Split, was being treated.
+
+**10** But whether one who teaches an error that he did not invent is called a heresiarch: Peña holds the affirmative opinion, *par. 2. comm. 65.* Páramo *lib. 3. q. 9. nu. 134.* Carena *par. 2. tit. 1. §. 33. num. 1.*
+
+**11** But in this Supreme and Universal Inquisition such a one is called a dogmatist, not a heresiarch, *cap. Qui aliorum 24. quæst. 3.* Sousa *in Aphorism. lib. 1. cap. 9. num. 1. & 3.* Alberghini *loco cit. num. 2.* Cardinal de Lugo *dicta disput. 24. sect. 2. num. 64.* Fr. Baldelli *de fide, & infidelit. lib. 1. disp. 38. nu. 24.*
+
+Yet these are proceeded against in the same way, although the heresiarch is placed in the first grade of heretics, and the dogmatist in the second, as Sousa and Alberghini would have it, *locis citatis.* [...]
+
+But whether, if one under inquiry for heresy dies while the process is pending, his memory can be condemned.
+
+**14** Giovanni d'Anagni denies it, *in cap. Firmissimè, de Hæret. & in cap. Si quis Episcopus num. 10. extr. eodem.*
+
+But the truer opinion is that one can proceed against a dead man, while the process is pending, to condemn his memory, Deciani *lib. 5. cap. 57. num. 6.* Farinacci *dicta quæst. 197. num. 100.* [...]
+
+{p. 94} **16** Yet I have seen it done in different ways in this case in the Supreme and Universal Inquisition: for *in the year of the Jubilee 1625* the memory was condemned of Marco Antonio de Dominis, Archbishop of Split, who, while the process of his relapse was pending, had died in prison.
+
+But earlier, *in the year 1624*, there was no process against the memory of a certain Florentine nobleman who had died while the process was pending. [...]
+
+## BLOCK G — Cap. XXI, n. 37 (printed 121–122)
+
+**37** But this conclusion [that punishment ends with the death of the guilty man] has no place in the crime of treason against the Divine Majesty, and the human, [...] And therefore in the crime of heresy one proceeds against dead heretics, and their bones are dug up and condemned to the fire; as, in my sight, *in the year of the Jubilee 1625*, the bones were dug up of the impious heresiarch, the Archbishop of Split, who, although kindly received by the Church after his apostasy from the faith, still {p. 122} persisted in heresies, and, having died while the process was pending, was condemned after death, and, as I have said, his bones dug up and given to the fire, together with his image.
 
 ## Sic-notes
 
